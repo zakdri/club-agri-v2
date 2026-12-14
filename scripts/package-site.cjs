@@ -9,6 +9,7 @@ fs.mkdirSync(output, { recursive: true });
 for (const retired of ['club-data.js', 'club-view.js', 'club-app.js']) {
   fs.rmSync(path.join(output, 'assets', retired), { force: true });
 }
+fs.rmSync(path.join(output, 'experiences.html'), { force: true });
 for (const page of globalThis.ClubData.navigation) {
   fs.copyFileSync(path.join(root, page.file), path.join(output, page.file));
 }
@@ -17,4 +18,4 @@ for (const asset of ['club-react.js', 'club-react.js.LEGAL.txt', 'club-styles.cs
   fs.cpSync(path.join(root, 'assets', asset), path.join(output, 'assets', asset), { recursive: true });
 }
 fs.writeFileSync(path.join(output, '.nojekyll'), '');
-console.log('Packaged static client preview in dist/ (10 HTML files and local assets).');
+console.log(`Packaged static client preview in dist/ (${globalThis.ClubData.navigation.length} HTML files and local assets).`);

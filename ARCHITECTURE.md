@@ -4,11 +4,11 @@
 
 Independent static website at `D:\Club Agri`. FOS-Agri is a read-only design reference. Do not edit its site or add the Club link until the client asks after completion.
 
-V2 contains the complete homepage and nine secondary pages after the client's explicit 2026-12-14 approval. The website remains static and independent of FOS-Agri.
+V2 contains the complete homepage and eight secondary pages after the client's explicit 2026-12-14 approval. The Expériences page was subsequently removed at the client's request. The website remains static and independent of FOS-Agri.
 
 ## Technology
 
-All ten pages use React 19.3 following the user's migration request on 2026-10-12. React and React DOM provide shared components, state and hydration; esbuild compiles JSX at build time. HTML files are prerendered build output, not hand-authored page implementations. The output remains static, with no backend, database, registration, payment or booking system. Relative paths support GitHub Pages subdirectory hosting and opening index.html directly. No runtime CDN is required.
+All nine pages use React 19.3 following the user's migration request on 2026-10-12. React and React DOM provide shared components, state and hydration; esbuild compiles JSX at build time. HTML files are prerendered build output, not hand-authored page implementations. The output remains static, with no backend, database, registration, payment or booking system. Relative paths support GitHub Pages subdirectory hosting and opening index.html directly. No runtime CDN is required.
 
 ## Files
 
@@ -18,7 +18,6 @@ le-club.html                Club overview
 packs.html                  Three packs and annual price table
 prestations.html            Services
 cours-plannings.html        Code-native weekly timetables
-experiences.html            Family activities
 ecoles-enfants.html         Sports schools
 galerie.html                Photo gallery
 reglements.html             Pending-rules notice
@@ -49,7 +48,7 @@ qa/                         Local verification evidence (ignored by Git)
 
 Each item has one stable ID and explicit French, Arabic and Amazigh labels/content. There are no independent language-specific item arrays and no French translation fallback. Brand and pack names remain unchanged.
 
-The Node build prerenders complete French HTML for every route from the same React component tree used in the browser. React hydrates that tree and updates language/UI state without replacing the page or restarting video elements on language changes. Images, timeline, statistics and all 14 activities remain available without JavaScript on the homepage. The nine V2 secondary pages render through V2Page.
+The Node build prerenders complete French HTML for every route from the same React component tree used in the browser. React hydrates that tree and updates language/UI state without replacing the page or restarting video elements on language changes. Images, timeline, statistics and all 14 activities remain available without JavaScript on the homepage. The eight V2 secondary pages render through V2Page.
 
 Menu routes, filters, packs, schools and media come from the shared data file. Edit source files, then run `node scripts/build-pages.cjs`; do not hand-edit generated HTML.
 
@@ -75,7 +74,7 @@ The V2 preview is maintained in the separate public repository `zakdri/club-agri
 
 `npm ci` installs the three approved packages using the lockfile.
 
-`node scripts/build-pages.cjs` generates the ten pages and bundles the React homepage. `npm run build` invokes it.
+`node scripts/build-pages.cjs` generates the nine pages and bundles the React homepage. `npm run build` invokes it.
 
 `node scripts/serve.cjs 4180` starts an optional localhost preview. The site also opens directly using index.html; no server is necessary for normal use.
 

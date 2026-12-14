@@ -7,11 +7,45 @@
     { id: 'packs', file: 'packs.html', label: l('Nos Packs', 'باقاتنا', 'ⵜⵉⴽⵎⵎⵉⵍⵉⵏ ⵏⵏⵖ') },
     { id: 'services', file: 'prestations.html', label: l('Prestations', 'الخدمات', 'ⵜⵉⵎⵙⵙⵓⵔⵉⵏ') },
     { id: 'schedules', file: 'cours-plannings.html', label: l('Cours et plannings', 'الدروس والبرامج', 'ⵜⵉⵎⵙⵉⵔⵉⵏ ⴷ ⵉⵖⴰⵡⴰⵙⵏ') },
-    { id: 'experiences', file: 'experiences.html', label: l('Expériences', 'تجارب', 'ⵜⵉⵔⵎⵉⵜⵉⵏ') },
     { id: 'children', file: 'ecoles-enfants.html', label: l('Écoles & Enfants', 'المدارس والأطفال', 'ⵜⵉⵏⵎⵍ ⴷ ⵉⴼⵔⴰⵅⵏ') },
     { id: 'gallery', file: 'galerie.html', label: l('Galerie', 'معرض الصور', 'ⴰⵙⴽⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ') },
     { id: 'rules', file: 'reglements.html', label: l('Règlements', 'الأنظمة', 'ⵉⵍⵓⴳⵏ') },
     { id: 'membership', file: 'adhesion.html', label: l('Adhésion', 'الانخراط', 'ⴰⵎⵓⵏ') }
+  ];
+  const mainMenu = [
+    { id: 'packs', file: 'packs.html', label: l('PACKS', 'الباقات', 'ⵜⵉⴽⵎⵎⵉⵍⵉⵏ'), children: [
+      { id: 'fitness', file: 'packs.html', label: l('Pack Fitness', 'باقة اللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵜⴷⵓⵙⵉ') },
+      { id: 'aqua', file: 'packs.html', label: l('Pack Aqua', 'باقة الأنشطة المائية', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ') },
+      { id: 'aqua-fitness', file: 'packs.html', label: l('Pack Aqua & Fitness', 'باقة الماء واللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ ⴷ ⵜⴷⵓⵙⵉ') },
+      { id: 'tarifs', file: 'packs.html', label: l('Tarifs', 'الأسعار', 'ⵜⵉⵎⵣⵔⵉⵏ') }
+    ] },
+    { id: 'infrastructures', file: 'prestations.html', label: l('INFRASTRUCTURES', 'البنيات التحتية', 'ⵉⴷⵖⴰⵔⵏ'), children: [
+      { id: 'outdoor', file: 'index.html#activites', label: l('Sports de plein air', 'رياضات الهواء الطلق', 'ⵜⵓⵏⵏⵓⵏⵉⵏ ⴳ ⵓⴳⴰⵎⴰ') },
+      { id: 'indoor', file: 'index.html#activites', label: l('Espaces intérieurs', 'الفضاءات الداخلية', 'ⵉⴷⵖⴰⵔⵏ ⵏ ⴷⴰⵅⵍ') },
+      { id: 'other', file: 'prestations.html', label: l('Autres équipements', 'تجهيزات أخرى', 'ⵉⵎⴰⵙⵙⵏ ⵏⵏⵉⴹⵏ') }
+    ] },
+    { id: 'activities', file: 'index.html#activites', label: l('ACTIVITÉS', 'الأنشطة', 'ⵜⵉⵔⵎⵉⵜⵉⵏ'), children: [
+      { id: 'tennis', file: 'index.html#activites', label: l('Tennis', 'التنس', 'ⵜⵉⵏⵉⵙ') },
+      { id: 'padel', file: 'index.html#activites', label: l('Padel', 'البادل', 'ⴱⴰⴷⵍ') },
+      { id: 'swim', file: 'index.html#activites', label: l('Natation', 'السباحة', 'ⴰⵙⵙⵓⵙ') },
+      { id: 'football', file: 'index.html#activites', label: l('Football et mini-foot', 'كرة القدم وكرة القدم المصغرة', 'ⵜⴰⴽⵓⵔⵜ ⴷ ⵜⴰⵎⵥⵥⵢⴰⵏⵜ') },
+      { id: 'fitness', file: 'index.html#activites', label: l('Fitness et spinning', 'اللياقة والسبينينغ', 'ⵜⴰⴷⵓⵙⵉ ⴷ ⵙⴱⵉⵏⵉⵏⴳ') },
+      { id: 'aqua-fitness', file: 'index.html#activites', label: l('Aqua-fitness', 'اللياقة المائية', 'ⵜⴰⴷⵓⵙⵉ ⵏ ⵡⴰⵎⴰⵏ') },
+      { id: 'schools', file: 'ecoles-enfants.html', label: l('Écoles', 'المدارس', 'ⵜⵉⵏⵎⵍ') }
+    ] }
+  ];
+  const footerMap = [
+    { id: 'services', file: 'prestations.html', label: l('SERVICES', 'الخدمات', 'ⵜⵉⵎⵙⵙⵓⵔⵉⵏ') },
+    { id: 'tarifs', file: 'packs.html', label: l('TARIFS', 'الأسعار', 'ⵜⵉⵎⵣⵔⵉⵏ') },
+    { id: 'infos', file: 'index.html#informations-pratiques', label: l('INFOS PRATIQUES', 'معلومات عملية', 'ⵜⴰⵍⵖⵓⵜ ⵜⴰⵎⵙⵙⵉⵡⵍⵜ') },
+    { id: 'schools', file: 'ecoles-enfants.html', label: l('ÉCOLES', 'المدارس', 'ⵜⵉⵏⵎⵍ') },
+    { id: 'schedules', file: 'cours-plannings.html', label: l('PLANNINGS', 'البرامج', 'ⵉⵖⴰⵡⴰⵙⵏ') },
+    { id: 'rules', file: 'reglements.html', label: l('RÈGLEMENTS', 'الأنظمة', 'ⵉⵍⵓⴳⵏ') },
+    { id: 'news', label: l('ACTUALITÉS', 'الأخبار', 'ⵉⵏⵖⵎⵉⵙⵏ') },
+    { id: 'gallery', file: 'galerie.html', label: l('GALERIE', 'معرض الصور', 'ⴰⵙⴽⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ') },
+    { id: 'club', file: 'le-club.html', label: l('LE CLUB', 'النادي', 'ⴰⵏⴰⴷⵉ') },
+    { id: 'contact', file: 'index.html#informations-pratiques', label: l('CONTACT', 'الاتصال', 'ⴰⵎⵢⴰⵡⴰⴹ') },
+    { id: 'legal', label: l('MENTIONS LÉGALES', 'معلومات قانونية', 'ⵜⴰⵍⵖⵓⵜ ⵜⴰⵣⵔⴼⴰⵏⵜ') }
   ];
   const text = {
     clubName: l('Club de l’Agriculture', 'نادي الفلاحة', 'ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ'),
@@ -22,6 +56,21 @@
     navigation: l('Navigation principale', 'التنقل الرئيسي', 'ⴰⵏⴰⵡ ⴰⵎⵥⵡⴰⵔⵓ'),
     menu: l('Ouvrir le menu', 'فتح القائمة', 'ⵕⵥⵎ ⵜⴰⴱⴷⴰⵔⵜ'),
     close: l('Fermer', 'إغلاق', 'ⵔⴳⵍ'),
+    submenu: l('Afficher le sous-menu', 'عرض القائمة الفرعية', 'ⵙⵙⴽⵏ ⵜⴰⴱⴷⴰⵔⵜ'),
+    search: l('Rechercher', 'بحث', 'ⵔⵣⵓ'),
+    searchPlaceholder: l('Rechercher une rubrique…', 'ابحث عن قسم…', 'ⵔⵣⵓ ⵖⴼ ⵜⴰⵎⴰ…'),
+    noResults: l('Aucun résultat', 'لا توجد نتائج', 'ⵓⵔ ⵉⵍⵍⵉ ⵓⴼⴰⵢ'),
+    login: l('SE CONNECTER', 'تسجيل الدخول', 'ⴰⵙⴽⵛⵎ'),
+    loginPending: l('Espace adhérent à venir.', 'فضاء المنخرطين قريباً.', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ ⴰⴷ ⵢⴰⵙ.'),
+    joinClub: l('Rejoindre le club', 'الانضمام إلى النادي', 'ⴰⵎⵓⵏ ⵖⵔ ⵓⵏⴰⴷⵉ'),
+    siteMap: l('Plan du site', 'خريطة الموقع', 'ⴰⵖⴰⵡⴰⵙ ⵏ ⵓⵙⵎⵍ'),
+    contact: l('Contact', 'اتصل بنا', 'ⴰⵎⵢⴰⵡⴰⴹ'),
+    pending: l('à venir', 'قريباً', 'ⴰⴷ ⵢⴰⵙ'),
+    addressPending: l('Rabat, Maroc · adresse à confirmer', 'الرباط، المغرب · العنوان في انتظار التأكيد', 'ⵕⵕⴱⴰⵟ، ⵍⵎⵖⵔⵉⴱ · ⵜⴰⵏⵙⴰ ⴰⴷ ⵜⵜⵓⵙⵏⵜⴰ'),
+    phonePending: l('Numéro à confirmer', 'الرقم في انتظار التأكيد', 'ⵓⵟⵟⵓⵏ ⴰⴷ ⵉⵜⵜⵓⵙⵏⵜⴰ'),
+    socials: l('Réseaux sociaux', 'شبكات التواصل', 'ⵉⵥⴹⵡⴰⵏ ⵉⵏⴰⵎⵓⵏⵏ'),
+    socialsPending: l('Liens officiels à confirmer', 'الروابط الرسمية في انتظار التأكيد', 'ⵉⵙⵖⵡⴰⵏ ⵓⵏⵚⵉⴱⵏ ⴰⴷ ⵜⵜⵓⵙⵏⵜⴰⵏ'),
+    memberSpace: l('Espace adhérent', 'فضاء المنخرطين', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ'),
     pauseVideo: l('Mettre la vidéo en pause', 'إيقاف الفيديو مؤقتًا', 'ⵙⴱⴷⴷ ⴰⵙⴼⵉⵍⵎ'),
     playVideo: l('Lire la vidéo', 'تشغيل الفيديو', 'ⵙⵙⵍⴽⵎ ⴰⵙⴼⵉⵍⵎ'),
     heroVideo: l('Vidéo de présentation du Club', 'فيديو تعريفي بالنادي', 'ⴰⵙⴼⵉⵍⵎ ⵏ ⵓⵙⵙⵏ ⵏ ⵓⵏⴰⴷⵉ'),
@@ -131,5 +180,5 @@
     l('Se renseigner sur les conditions', 'الاستفسار عن الشروط', 'ⴰⵙⵇⵙⵉ ⵖⴼ ⵜⵉⵡⵜⵜⴰⵙ'),
     l('Préparer son inscription', 'الاستعداد للتسجيل', 'ⴰⵙⵡⵊⴷ ⵏ ⵓⵙⵙⵊⵍ')
   ];
-  root.ClubData = { navigation, text, stats, filters, activities, packs, schools, gallery, steps, languages: ['fr','ar','zgh'] };
+  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, schools, gallery, steps, languages: ['fr','ar','zgh'] };
 })(globalThis);
