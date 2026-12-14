@@ -2,21 +2,24 @@ import React, { useEffect, useRef, useState } from 'react';
 import { data, LanguageProvider, T, Text, useLanguage } from './language.jsx';
 import { Counter, scrollToSection, useMotion } from './motion.jsx';
 import { VideoBackground } from './video-background.jsx';
-import { EmptyPage } from './pages/empty-page.jsx';
+import { V2Page } from './pages/v2-page.jsx';
 
 const Icon = ({ name = 'fa-arrow-right' }) => <i className={`fa-solid ${name}`} aria-hidden="true" />;
 const Image = ({ item, ...props }) => { const { tr } = useLanguage(); return <img src={`assets/images/${item.file}`} alt={tr(item.title)} width="1024" height="768" loading="lazy" decoding="async" {...props} />; };
 const Eyebrow = ({ id }) => <span className="eyebrow"><T id={id} /></span>;
 
-export function Brand() {
+export function Brand({ hero = false }) {
   const { t } = useLanguage();
-  return <a className="brand" href="index.html" aria-label={t('homeLabel')}><span className="wordmark" dir="ltr">club<span>AGRI<span className="brand-dot">.</span></span></span><span className="brand-sub"><T id="clubName" /></span></a>;
+  return <a className="brand" href="index.html" aria-label={t('homeLabel')}><img src={hero ? 'assets/logo/logo hero section.svg' : 'assets/logo/logo general.svg'} alt="" width="164" height="45" /></a>;
 }
 
 export function Header({ page, openMenu }) {
   const { language, changeLanguage, tr, t } = useLanguage();
-  return <><a className="skip" href="#main"><T id="skip" /></a><header className="site-header"><div className="container header-inner"><Brand />
-    <nav className="desktop-nav" aria-label={t('navigation')}>{['club', 'services', 'packs', 'children'].map(id => { const item = data.navigation.find(n => n.id === id); return <a key={id} href={item.file} aria-current={page === id ? 'page' : undefined}>{tr(item.label)}</a>; })}</nav>
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => { const onScroll = () => setScrolled(window.scrollY > 36); onScroll(); window.addEventListener('scroll', onScroll, { passive: true }); return () => window.removeEventListener('scroll', onScroll); }, []);
+  const overlay = page === 'home' && !scrolled;
+  return <><a className="skip" href="#main"><T id="skip" /></a><header className={`site-header ${overlay ? 'header-overlay' : ''}`}><div className="container header-inner"><Brand hero={overlay} />
+    <nav className="desktop-nav" aria-label={t('navigation')}>{data.navigation.filter(n=>n.id!=='membership').map(item => <a key={item.id} href={item.file} aria-current={page === item.id ? 'page' : undefined}>{tr(item.label)}</a>)}</nav>
     <div className="header-actions"><label className="language-select"><span className="sr-only"><T id="language" /></span><select data-language value={language} onChange={event => changeLanguage(event.target.value)}><option value="fr">FR</option><option value="ar">العربية</option><option value="zgh">ⵜⵎⵣⵉⵖⵜ</option></select></label>
       <a className="button button-small" href="index.html#adhesion">{tr(data.navigation[9].label)}</a><button className="icon-button menu-toggle" onClick={openMenu} aria-haspopup="dialog" aria-controls="navigation-dialog" aria-label={t('menu')}><Icon name="fa-bars" /></button></div>
   </div></header></>;
@@ -24,8 +27,8 @@ export function Header({ page, openMenu }) {
 
 export function Footer() {
   const { t } = useLanguage();
-  const links = [['le-club', 'natureKicker'], ['activites', 'allActivities'], ['packs', 'discoverPacks'], ['ecoles-enfants', 'schoolsKicker'], ['galerie', 'galleryKicker']];
-  return <footer className="site-footer"><div className="container footer-grid"><div><Brand /><p><T id="footerIntro" /></p><span className="filiation"><T id="filiation" /></span></div><div><h2><T id="quickLinks" /></h2><nav aria-label={t('quickLinks')}>{links.map(([id, label]) => <a href={`index.html#${id}`} key={id}><T id={label} /></a>)}</nav></div><div id="informations-pratiques"><h2><T id="locationTitle" /></h2><p><T id="locationIntro" /></p><span className="location-line"><Icon name="fa-location-dot" /><T id="rabat" /></span></div></div><div className="container footer-bottom"><span dir="ltr">© {new Date().getFullYear()} Club AGRI</span><a href="#top" className="back-top"><T id="top" /><Icon name="fa-arrow-up" /></a></div></footer>;
+  const links = [['le-club.html', 'natureKicker'], ['experiences.html', 'allActivities'], ['packs.html', 'discoverPacks'], ['ecoles-enfants.html', 'schoolsKicker'], ['galerie.html', 'galleryKicker']];
+  return <footer className="site-footer"><div className="container footer-grid"><div><Brand /><p><T id="footerIntro" /></p><span className="filiation"><T id="filiation" /></span></div><div><h2><T id="quickLinks" /></h2><nav aria-label={t('quickLinks')}>{links.map(([id, label]) => <a href={id} key={id}><T id={label} /></a>)}</nav></div><div id="informations-pratiques"><h2><T id="locationTitle" /></h2><p><T id="locationIntro" /></p><span className="location-line"><Icon name="fa-location-dot" /><T id="rabat" /></span></div></div><div className="container footer-bottom"><span dir="ltr">© {new Date().getFullYear()} Club AGRI</span><a href="#top" className="back-top"><T id="top" /><Icon name="fa-arrow-up" /></a></div></footer>;
 }
 
 function SectionHeading({ prefix }) {
@@ -63,7 +66,7 @@ function Homepage({ selectPack, selectedPack, openGallery }) {
     <Activities />
     <section className="section packs-section packs-video-section" id="packs">
       <VideoBackground id="packs-video" file="assets/videos/football.mp4" />
-      <div className="packs-shade" /><div className="container"><SectionHeading prefix="packs" /><div className="pack-grid">{data.packs.map((item, index) => <article key={item.id} className={`pack-card pack-${item.color}`} data-reveal data-delay={index * 80}><div className="pack-visual"><span className="pack-index"><bdi dir="ltr">{String(index + 1).padStart(2, '0')}</bdi></span><Icon name={item.icon} /></div><div className="pack-content"><span className="pack-label"><T id="packLabel" /></span><h3 dir="ltr">{item.name}</h3><a className="pack-action" data-select-pack={item.id} href="#adhesion" aria-label={`${t('packCta')} — ${item.name}`} onClick={() => selectPack(item.id)}><T id="packCta" /><Icon /></a></div></article>)}</div></div>
+      <div className="packs-shade" /><div className="container"><SectionHeading prefix="packs" /><div className="pack-grid">{data.packs.map((item, index) => <article key={item.id} className={`pack-card pack-${item.color}`} data-reveal data-delay={index * 80}><div className="pack-visual"><span className="pack-index"><bdi dir="ltr">{String(index + 1).padStart(2, '0')}</bdi></span><Icon name={item.icon} /></div><div className="pack-content"><span className="pack-label"><T id="packLabel" /></span><h3>{tr(item.title)}</h3><a className="pack-action" data-select-pack={item.id} href="packs.html" aria-label={`${t('packCta')} — ${tr(item.title)}`}><T id="packCta" /><Icon /></a></div></article>)}</div></div>
     </section>
     <section className="section schools-section" id="ecoles-enfants"><div className="container schools-grid"><div className="section-copy" data-reveal><Eyebrow id="schoolsKicker" /><h2><T id="schoolsTitle" /></h2><p><T id="schoolsIntro" /></p><div className="school-facts"><span><Icon name="fa-child-reaching" /><T id="age" /></span><span><Icon name="fa-calendar-days" /><T id="sessions" /></span></div><a className="text-button schools-cta" href="#informations-pratiques"><T id="schoolsCta" /><Icon /></a></div><div className="school-list">{data.schools.map((item, index) => <article key={item.id} data-reveal data-delay={index * 80}><span className="school-icon"><Icon name={item.icon} /></span><div><h3>{tr(item.title)}</h3><p>{tr(item.description)}</p></div></article>)}</div></div></section>
     <section className="section gallery-section" id="galerie"><div className="container"><SectionHeading prefix="gallery" /><div className="gallery-grid">{data.gallery.map((item, index) => <a className="gallery-photo" href={`assets/images/${item.file}`} key={item.id} data-gallery={index} aria-label={`${t('enlarge')} — ${tr(item.title)}`} onClick={event => { event.preventDefault(); openGallery(index, event.currentTarget); }}><Image item={item} /><span className="gallery-caption">{tr(item.title)}<span className="gallery-enlarge"><Icon name="fa-expand" /></span></span></a>)}</div></div></section>
@@ -97,7 +100,7 @@ function PageShell({ page }) {
   const item = data.gallery[galleryIndex];
   return <div ref={root} onClick={anchorClick}>
     <Header page={page} openMenu={() => openDialog(menu)} />
-    {page === 'home' ? <Homepage selectPack={selectPack} selectedPack={selectedPack} openGallery={(index, trigger) => { setGalleryIndex(index); openDialog(gallery, trigger); }} /> : <EmptyPage page={page} />}
+    {page === 'home' ? <Homepage selectPack={selectPack} selectedPack={selectedPack} openGallery={(index, trigger) => { setGalleryIndex(index); openDialog(gallery, trigger); }} /> : <V2Page page={page} />}
     <Footer />
     <dialog id="navigation-dialog" className="menu-dialog" ref={menu} aria-labelledby="menu-title" onClose={closeDialog} onClick={backdropClick}><div className="menu-heading"><h2 id="menu-title" dir="ltr">Club AGRI</h2><button className="icon-button" onClick={() => menu.current.close()} aria-label={t('close')}><Icon name="fa-xmark" /></button></div><nav aria-label={t('navigation')}>{data.navigation.map((n, index) => <a key={n.id} data-nav-id={n.id} href={n.file} aria-current={page === n.id ? 'page' : undefined}><span className="menu-number"><bdi dir="ltr">{String(index + 1).padStart(2, '0')}</bdi></span>{tr(n.label)}<Icon /></a>)}</nav></dialog>
     {page === 'home' && <dialog className="gallery-dialog" id="gallery-dialog" ref={gallery} aria-label={t('galleryTitle')} onClose={closeDialog} onClick={backdropClick} onKeyDown={event => { if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return; event.preventDefault(); nextImage((event.key === 'ArrowRight' ? 1 : -1) * (language === 'ar' ? -1 : 1)); }}><button className="icon-button gallery-close" onClick={() => gallery.current.close()} aria-label={t('close')}><Icon name="fa-xmark" /></button><figure><Image item={item} id="lightbox-image" loading="eager" /><figcaption id="lightbox-caption">{tr(item.title)}</figcaption></figure><div className="gallery-controls"><button className="icon-button" onClick={() => nextImage(-1)} aria-label={t('previous')}><Icon name="fa-arrow-left" /></button><span id="gallery-position" dir="ltr" aria-live="polite">{galleryIndex + 1} / {data.gallery.length}</span><button className="icon-button" onClick={() => nextImage(1)} aria-label={t('next')}><Icon /></button></div></dialog>}

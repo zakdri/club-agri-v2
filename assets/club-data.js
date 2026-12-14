@@ -53,7 +53,7 @@
     mosque: l('Mosquée', 'مسجد', 'ⵜⵉⵎⵣⴳⵉⴷⴰ'),
     packsKicker: l('Les formules du Club', 'صيغ النادي', 'ⵜⵉⴽⵎⵎⵉⵍⵉⵏ ⵏ ⵓⵏⴰⴷⵉ'),
     packsTitle: l('Votre prochaine parenthèse commence ici.', 'لحظاتكم القادمة تبدأ هنا.', 'ⵜⵉⵡⵏⴰⴷⵉⵏ ⵏⵏⵓⵏ ⵜⵜⵉⵣⵡⵉⵔⵏⵜ ⴷⴰ.'),
-    packsIntro: l('Quatre packs à découvrir pour préparer votre adhésion au Club AGRI.', 'أربع باقات لاكتشافها استعدادًا لانخراطكم في Club AGRI.', 'ⴽⴽⵓⵥ ⵏ ⵜⴽⵎⵎⵉⵍⵉⵏ ⵉ ⵓⵙⵡⵊⴷ ⵏ ⵓⵎⵓⵏ ⴳ Club AGRI.'),
+    packsIntro: l('Trois formules pour vivre le Club à votre rythme.', 'ثلاث باقات للاستمتاع بالنادي وفق إيقاعكم.', 'ⴽⵕⴰⴹ ⵏ ⵜⴽⵎⵎⵉⵍⵉⵏ ⵉ ⵜⵓⴷⵔⵜ ⴳ ⵓⵏⴰⴷⵉ ⵙ ⵓⵙⵓⵔⵙ ⵏⵏⵓⵏ.'),
     packLabel: l('Pack', 'باقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ'),
     packCta: l('Se renseigner', 'الاستفسار', 'ⵙⵇⵙⴰ'),
     packSelected: l('Le pack qui vous intéresse', 'الباقة التي تهمكم', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵍⵍⵉ ⵜⵔⴰⵎ'),
@@ -77,7 +77,7 @@
     locationIntro: l('Un lieu dédié au sport, à la détente et aux moments partagés.', 'مكان للرياضة والاسترخاء واللحظات المشتركة.', 'ⴰⴷⵖⴰⵔ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵙⵓⵏⴼⵓ ⴷ ⵓⵎⵓⵏ.'),
     footerIntro: l('Sport, nature et convivialité au cœur de Rabat.', 'الرياضة والطبيعة واللقاء في قلب الرباط.', 'ⵜⵓⵏⵏⵓⵏⵜ، ⴰⴳⴰⵎⴰ ⴷ ⵓⵎⵓⵏ ⴳ ⵡⵓⵍ ⵏ ⵕⵕⴱⴰⵟ.'),
     quickLinks: l('Explorer le Club', 'استكشاف النادي', 'ⵙⵙⵏ ⴰⵏⴰⴷⵉ'),
-    filiation: l('Dans la famille FOS-Agri', 'ضمن عائلة FOS-Agri', 'ⴳ ⵜⵡⴰⵛⵓⵏⵜ ⵏ FOS-Agri'),
+    filiation: l('Club AGRI · Rabat', 'Club AGRI · الرباط', 'Club AGRI · ⵕⵕⴱⴰⵟ'),
     top: l('Retour en haut', 'العودة إلى الأعلى', 'ⵓⵖⵓⵍ ⵖⵔ ⵓⴼⵍⵍⴰ'),
     description: l('Découvrez le Club de l’Agriculture à Rabat : sport, bien-être, écoles sportives et moments en famille.', 'اكتشفوا نادي الفلاحة بالرباط: رياضة ورفاهية ومدارس رياضية ولحظات مع العائلة.', 'ⵙⵙⵏⴰⵜ ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ ⴳ ⵕⵕⴱⴰⵟ: ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵙⵓⵏⴼⵓ ⴷ ⵜⵡⴰⵛⵓⵏⵜ.')
   };
@@ -110,10 +110,9 @@
     { id: 'meetings', categories: ['business'], icon: 'fa-people-roof', title: l('Salles de réunion', 'قاعات اجتماعات', 'ⵉⴷⵖⴰⵔⵏ ⵏ ⵓⵎⵓⵏ'), description: l('Des espaces pour vos rencontres professionnelles.', 'فضاءات للقاءاتكم المهنية.', 'ⵉⴷⵖⴰⵔⵏ ⵉ ⵓⵎⵓⵏ ⵏ ⵜⵎⵙⵙⵓⵔⵜ.') }
   ];
   const packs = [
-    { id: 'astragal', name: 'Astragal', icon: 'fa-leaf', color: 'sage' },
-    { id: 'rhodiola', name: 'Rhodiola', icon: 'fa-seedling', color: 'coral' },
-    { id: 'ginseng', name: 'Ginseng', icon: 'fa-tree', color: 'teal' },
-    { id: 'spiruline', name: 'Spiruline', icon: 'fa-water', color: 'gold' }
+    { id: 'fitness', name: 'Fitness', icon: 'fa-dumbbell', color: 'sage', title: l('Fitness', 'اللياقة البدنية', 'ⵜⴰⴷⵓⵙⵉ ⵏ ⵜⴼⴳⴳⴰ') },
+    { id: 'aqua', name: 'Aqua', icon: 'fa-water', color: 'teal', title: l('Aqua', 'الأنشطة المائية', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏ ⵡⴰⵎⴰⵏ') },
+    { id: 'aqua-fitness', name: 'Aqua & Fitness', icon: 'fa-person-swimming', color: 'gold', title: l('Aqua & Fitness', 'الأنشطة المائية واللياقة', 'ⴰⵎⴰⵏ ⴷ ⵜⴰⴷⵓⵙⵉ') }
   ];
   const schools = [
     { id: 'football', icon: 'fa-futbol', title: l('École de football', 'مدرسة كرة القدم', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⴽⵓⵔⵜ'), description: l('Le jeu collectif et le plaisir de jouer ensemble.', 'اللعب الجماعي ومتعة المشاركة.', 'ⴰⵔⴰⵔ ⴰⴳⵔⴰⵡⴰⵏ ⴷ ⵜⴰⴷⵓⵙⵉ ⵏ ⵓⵎⵓⵏ.') },

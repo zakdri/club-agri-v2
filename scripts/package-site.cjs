@@ -13,7 +13,7 @@ for (const page of globalThis.ClubData.navigation) {
   fs.copyFileSync(path.join(root, page.file), path.join(output, page.file));
 }
 // Allowlist deployment files: never publish source briefs, QA, or project notes.
-for (const asset of ['club-react.js', 'club-react.js.LEGAL.txt', 'club-styles.css', 'homepage.css', 'fonts', 'icons', 'images', 'videos']) {
+for (const asset of ['club-react.js', 'club-react.js.LEGAL.txt', 'club-styles.css', 'homepage.css', 'fonts', 'icons', 'images', 'videos', 'logo']) {
   fs.cpSync(path.join(root, 'assets', asset), path.join(output, 'assets', asset), { recursive: true });
 }
 fs.writeFileSync(path.join(output, '.nojekyll'), '');

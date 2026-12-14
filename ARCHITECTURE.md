@@ -4,7 +4,7 @@
 
 Independent static website at `D:\Club Agri`. FOS-Agri is a read-only design reference. Do not edit its site or add the Club link until the client asks after completion.
 
-Phase 1 contains a complete homepage for design/content review and nine secondary pages with a translated title, shared header and footer only. Their editorial bodies remain empty until homepage approval.
+V2 contains the complete homepage and nine secondary pages after the client's explicit 2026-12-14 approval. The website remains static and independent of FOS-Agri.
 
 ## Technology
 
@@ -14,18 +14,18 @@ All ten pages use React 19.3 following the user's migration request on 2026-10-1
 
 ```text
 index.html                  Generated complete homepage
-le-club.html                Empty secondary page
-packs.html                  Empty secondary page
-prestations.html            Empty secondary page
-cours-plannings.html        Empty secondary page
-experiences.html            Empty secondary page
-ecoles-enfants.html         Empty secondary page
-galerie.html                Empty secondary page
-reglements.html             Empty secondary page
-adhesion.html               Empty secondary page
+le-club.html                Club overview
+packs.html                  Three packs and annual price table
+prestations.html            Services
+cours-plannings.html        Code-native weekly timetables
+experiences.html            Family activities
+ecoles-enfants.html         Sports schools
+galerie.html                Photo gallery
+reglements.html             Pending-rules notice
+adhesion.html               Membership information
 assets/club-data.js          Shared IDs, FR/AR/ZGH content, activity metadata
 src/club.jsx                React homepage and reusable header/footer/page shell
-src/pages/empty-page.jsx    Shared React title-only secondary page
+src/pages/v2-page.jsx       Code-native secondary content and schedule tables
 src/language.jsx            Shared translation context and bidi-safe text
 src/motion.jsx              Accessible reveal, counter and scrolling helpers
 src/video-background.jsx    Direct muted autoplay/loop video without images or controls
@@ -49,7 +49,7 @@ qa/                         Local verification evidence (ignored by Git)
 
 Each item has one stable ID and explicit French, Arabic and Amazigh labels/content. There are no independent language-specific item arrays and no French translation fallback. Brand and pack names remain unchanged.
 
-The Node build prerenders complete French HTML for every route from the same React component tree used in the browser. React hydrates that tree and updates language/UI state without replacing the page or restarting video elements on language changes. Images, timeline, statistics and all 14 activities remain available without JavaScript on the homepage. The nine secondary pages use EmptyPage, which renders only a translated title between the shared header/footer. Their editorial scope is unchanged.
+The Node build prerenders complete French HTML for every route from the same React component tree used in the browser. React hydrates that tree and updates language/UI state without replacing the page or restarting video elements on language changes. Images, timeline, statistics and all 14 activities remain available without JavaScript on the homepage. The nine V2 secondary pages render through V2Page.
 
 Menu routes, filters, packs, schools and media come from the shared data file. Edit source files, then run `node scripts/build-pages.cjs`; do not hand-edit generated HTML.
 

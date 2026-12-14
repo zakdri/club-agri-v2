@@ -1,22 +1,22 @@
 # Club AGRI — V2 Design System
 
-Use this guide with `AGENTS.md` when changing the V2 website. It records the visual direction already implemented for Club AGRI; it does not introduce a new brand identity. The section structure follows the user-provided [awesome-design-md collection](https://github.com/voltagent/awesome-design-md). All Club AGRI values below are derived from this project's current styles and shared components.
+Use this guide with `AGENTS.md` when changing the V2 website. The section structure follows the user-provided [awesome-design-md collection](https://github.com/voltagent/awesome-design-md). Club AGRI values come from the supplied V2 brief and the two SVG logos in `logo/SVG/`.
 
 The implementation remains the source of truth for exact details: `assets/club-styles.css`, `assets/homepage.css`, `src/club.jsx` and `assets/club-data.js`. Keep this guide aligned when an approved design change is made.
 
 ## 1. Visual theme and atmosphere
 
-Present Club AGRI as a welcoming Rabat sports, nature and leisure club. Use an editorial, photographic feel with generous white space, calm green surfaces and a clear teal action color. The interface should feel active and family-friendly while staying credible and easy to scan.
+Present Club AGRI as an independent Rabat sports, nature and leisure club. Use an editorial, photographic feel with generous white space, deep green surfaces and restrained golden accents.
 
-Keep shapes simple and corners modest. Use the supplied hero and packs videos with a dark readability overlay. The videos are decorative, muted, inline, autoplaying and looping; do not add playback controls or replace them with a hero photograph. Use the Club wordmark already in the project; do not invent a badge, crest or secondary logo.
+Keep shapes simple and corners modest. Use the supplied hero and packs videos with a dark readability overlay. The videos are decorative, muted, inline, autoplaying and looping. Use `logo hero section.svg` over the transparent video header and `logo general.svg` on solid backgrounds. Do not reproduce the FOS-Agri branding appearing in source schedules.
 
 ## 2. Color palette and roles
 
 | Token | Value | Role |
 | --- | --- | --- |
-| `--green` | `#153f32` | Club identity, membership surface and deep accent |
-| `--teal` | `#087681` | Primary actions, links, focus and interactive accents |
-| `--coral` | `#bd5143` | Small highlights and editorial markers |
+| `--green` | `#04423d` | Club identity, membership surface and deep accent |
+| `--teal` | `#04423d` | Primary actions, links, focus and interactive accents |
+| `--coral` | `#e3c227` | Small highlights and editorial markers |
 | `--text` | `#20352e` | Main text on light backgrounds |
 | `--muted` | `#65716c` | Supporting text |
 | `--line` | `#dbe4df` | Borders and separators |
@@ -37,12 +37,12 @@ Fonts are stored locally under `assets/fonts/`. Keep the existing clear hierarch
 
 ## 4. Component styling
 
-- Header: white, compact, with the existing Club wordmark, desktop navigation, language selector, teal membership action and menu control. Preserve the shared React header on all routes.
+- Header: transparent over the homepage hero video, white after scrolling and on secondary pages. Swap between the supplied SVG variants. Show all navigation links and no burger on desktop; keep the burger on mobile.
 - Hero: full-width video background, dark overlay, white copy, two clear actions and the existing scroll cue. Keep copy aligned with the current language direction.
 - Sections: alternate white and pale neutral backgrounds. Use a small coral eyebrow marker, simple heading hierarchy and the current centered content container.
 - Statistics: three-column desktop strip with restrained separators and prominent green figures.
 - Activity cards: white, thin neutral border, modest radius and pale-green icon tile. Keep icons subordinate to translated labels.
-- Pack cards: four columns on wide screens and two on narrower screens, with white surfaces and restrained borders. Over the video section, retain enough contrast and the existing soft shadow.
+- Pack cards: three official packs (Fitness, Aqua, Aqua & Fitness), three columns on wide screens and one on narrow screens. Over the video section, retain enough contrast and the existing soft shadow.
 - Membership: deep-green band with white text, subtle separators and a clear teal primary action.
 - Gallery: image-led grid with concise captions. Use the native dialog pattern for the enlarged image and keep dialog content translated.
 - Buttons and controls: teal for primary actions, simple square-corner geometry, and at least 44px control targets (primary buttons are at least 48px high).
@@ -67,7 +67,7 @@ Do:
 - Keep French, Arabic and Amazigh copy explicit in the shared data model, including labels and accessibility text.
 - Use CSS logical properties and correct `dir` behavior for Arabic; keep numeric and Latin sequences readable.
 - Respect reduced-motion preferences for interface animation while preserving the requested decorative video playback.
-- Keep the nine secondary pages as translated title shells with the shared header and footer until homepage approval.
+- Keep the nine secondary V2 pages code-native; the user explicitly approved building them on 2026-12-14. Keep schedules and tariffs traceable to supplied documents, with no fabricated calendar events.
 - Keep all edits inside the independent Club AGRI V2 project.
 
 Don't:
@@ -77,11 +77,11 @@ Don't:
 - Add French fallbacks for missing Arabic or Amazigh strings.
 - Add new photos without provenance and publication rights.
 - Turn decorative motion into essential information or hide content until an animation runs.
-- build an admin dashboard, backend or editorial secondary pages as part of a visual-only change.
+- Build an admin dashboard, backend, authentication or booking without separate scope and source approval.
 
 ## 8. Responsive and accessibility behavior
 
-- At 1250px and below, use the existing compact navigation/menu pattern.
+- At 980px and below, use the compact navigation/menu pattern; above that, show desktop links without a burger.
 - At 900px and below, reduce multi-column activity, pack and gallery grids to two columns.
 - At 600px and below, use the single-column content layouts already defined for activity and text sections; keep pack/gallery grids compact and readable.
 - Keep interactive targets at least 44px, visible keyboard focus, semantic buttons/links and usable native dialogs.
