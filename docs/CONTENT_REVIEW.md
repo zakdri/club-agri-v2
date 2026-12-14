@@ -6,7 +6,7 @@ Proposition maquette club.docx, provided by the client. The project follows the 
 
 ## In this preview
 
-The original homepage proposal contained a hero, introduction, activities and four botanical packs. V2 now has three official packs (Fitness, Aqua, Aqua & Fitness) and code-native secondary pages after the client's explicit approval. On 2026-12-14, the client asked to remove the homepage introduction and the packs-section video; new generated illustrations were added for the packs and activities background. French, Arabic and Amazigh drafts remain explicit in the shared model.
+The original homepage proposal contained a hero, introduction, activities and four botanical packs. V2 now has three official packs (Fitness, Aqua, Aqua & Fitness) and code-native secondary pages after the client's explicit approval. On 2026-12-14, the client asked to remove the homepage introduction and packs-section video; generated illustrations were added for the packs and activities background. The activities section was then restyled as a dark photographic feature, its generic introductory sentence removed, and buttons/cards rounded throughout. French, Arabic and Amazigh drafts remain explicit in the shared model.
 
 The client document supplies 8 hectares, more than 10 disciplines, more than 40 years, renovation/inauguration in 2022, four pack names, equipment inventory, children aged 5–14 and two weekly sessions. These are client-provided review facts, not independently verified publication claims.
 

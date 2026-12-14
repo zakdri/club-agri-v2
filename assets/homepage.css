@@ -80,3 +80,37 @@
 .v2-pack-grid .v2-card-copy{padding:24px}
 @media(max-width:700px){.activities-section .section-heading{padding:16px}.packs-section .pack-visual{height:220px}}
 @media(prefers-reduced-motion:reduce){.packs-section .pack-card:hover .pack-visual img{transform:none}}
+/* V2 activity gallery: dark photographic surface, energetic cards, accessible contrast. */
+.activities-section{position:relative;isolation:isolate;overflow:hidden;background:#062c28;color:#fff}
+.activities-section::before{content:"";position:absolute;inset:0;z-index:-2;background:url('images/univers-club-v2.webp') center/cover no-repeat;transform:scale(1.03)}
+.activities-section::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,rgba(1,25,22,.91) 0%,rgba(2,35,30,.76) 48%,rgba(1,25,22,.68) 100%)}
+.activities-section .section-heading,.activities-section .filters,.activities-section .on-site{background:transparent;border:0;border-radius:0;padding:0}
+.activities-section .section-heading{margin-bottom:32px}
+.activities-section .section-heading h2{color:#fff;font-size:clamp(34px,4.8vw,62px);letter-spacing:-.025em;max-width:800px}
+.activities-section .eyebrow{color:#f3d965;font-size:12px}
+.activities-section .filters{gap:10px;margin-bottom:26px;padding:0 0 20px;border-bottom:1px solid #ffffff38}
+.activities-section .filters button{min-height:46px;padding:11px 19px;border:1px solid #ffffff4a;border-radius:999px;background:#ffffff14;color:#fff;backdrop-filter:blur(10px);font-weight:600;transition:background .25s,border-color .25s,transform .25s,color .25s}
+.activities-section .filters button:hover:not([aria-pressed=true]){border-color:#e3c227;background:#ffffff30;transform:translateY(-2px)}
+.activities-section .filters button[aria-pressed=true]{background:#e3c227;color:#073e37;border-color:#e3c227;box-shadow:0 8px 22px #0003}
+.activities-section .activity-grid{gap:18px}
+.activities-section .activity-card{position:relative;min-height:158px;padding:27px 24px;background:linear-gradient(135deg,#063c36eb,#052b28e8);border:1px solid #b8d9cb4a;border-radius:20px;box-shadow:0 10px 24px #001d1a33;backdrop-filter:blur(8px);overflow:hidden}
+.activities-section .activity-card::before{content:attr(data-index);position:absolute;inset-inline-end:19px;bottom:-17px;font-family:Poppins,Arial,sans-serif;font-size:78px;font-weight:600;line-height:1;color:#ffffff16;pointer-events:none}
+.activities-section .activity-card::after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid transparent;pointer-events:none;transition:border-color .25s,box-shadow .25s}
+.activities-section .activity-card:hover{transform:translateY(-7px);border-color:#e3c227;box-shadow:0 24px 38px #001b18a6}
+.activities-section .activity-card:hover::after{box-shadow:inset 0 0 0 1px #e3c22766}
+.activities-section .activity-icon{width:54px;height:54px;border-radius:16px;flex-shrink:0;background:#e3c227;color:#073e37;font-size:23px;transition:transform .28s}
+.activities-section .activity-card:hover .activity-icon{transform:rotate(-6deg) scale(1.06)}
+.activities-section .activity-card h3{font-size:18px;color:#fff}.activities-section .activity-card p{font-size:13px;color:#e3eee8;margin-top:8px}
+.activities-section .section-action .text-button{background:#e3c227;color:#073e37;border:1px solid #e3c227;border-radius:999px;padding-inline:23px}
+.activities-section .section-action .text-button:hover{background:#f0dd75;transform:translateY(-2px)}
+.activities-section .on-site{color:#e3eee8;border-top:1px solid #ffffff38;padding-top:22px;margin-top:34px}
+.activities-section .on-site>span:first-child{color:#fff}
+/* Rounded interaction language across V2 routes, not only the homepage. */
+.button,.button-small,.filters button,.text-button,.icon-button,.language-select select{border-radius:999px}
+.pack-card,.v2-card,.v2-block,.v2-gallery figure,.gallery-photo,.about-photo,.selected-pack,.menu-dialog,.gallery-dialog{border-radius:20px;overflow:hidden}
+.menu-dialog,.gallery-dialog{overflow:auto}
+.school-list article{border:1px solid var(--line);border-radius:18px;background:#fff;padding:20px;margin-bottom:12px}
+.gallery-photo img{border-radius:20px 20px 0 0}
+.v2-page .table-scroll{border-radius:12px}
+@media(max-width:700px){.activities-section .section-heading{margin-bottom:24px}.activities-section .activity-card{min-height:130px;padding:21px}.activities-section .activity-card h3{font-size:17px}.activities-section .filters{gap:7px}.activities-section .filters button{padding-inline:13px}.activities-section::before{background-position:58% center}}
+@media(prefers-reduced-motion:reduce){.activities-section .activity-card:hover,.activities-section .filters button:hover:not([aria-pressed=true]),.activities-section .section-action .text-button:hover{transform:none}.activities-section .activity-card:hover .activity-icon{transform:none}}

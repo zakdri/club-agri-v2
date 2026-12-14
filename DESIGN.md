@@ -6,7 +6,7 @@ The implementation remains the source of truth for exact details: `assets/club-s
 
 ## 1. Visual theme and atmosphere
 
-Present Club AGRI as an independent Rabat sports, nature and leisure club. Use an editorial, photographic feel with generous white space, deep green surfaces and restrained golden accents.
+Present Club AGRI as an independent Rabat sports, nature and leisure club. Use an editorial, photographic feel with generous white space, deep green surfaces and restrained golden accents. The activities section is a dark photographic feature with high-contrast cards and visible imagery.
 
 Keep shapes simple and corners modest. Keep the supplied hero video muted, inline, autoplaying and looping. Use generated illustrative images for the three pack cards and the activities-section background; do not imply they show the actual Club premises. Use `logo hero section.svg` over the transparent video header and `logo general.svg` on solid backgrounds. Do not reproduce the FOS-Agri branding appearing in source schedules.
 
@@ -41,11 +41,11 @@ Fonts are stored locally under `assets/fonts/`. Keep the existing clear hierarch
 - Hero: full-width video background, dark overlay, white copy, two clear actions and the existing scroll cue. Keep copy aligned with the current language direction.
 - Sections: alternate white and pale neutral backgrounds. Use a small coral eyebrow marker, simple heading hierarchy and the current centered content container.
 - Statistics: three-column desktop strip with restrained separators and prominent green figures.
-- Activity cards: white, thin neutral border, modest radius and pale-green icon tile. Keep icons subordinate to translated labels.
+- Activity cards: translucent deep-green surfaces over the visible panorama, rounded corners, golden icon tiles, subtle lift and border glow on hover. Keep titles and descriptions readable in white.
 - Pack cards: three official packs (Fitness, Aqua, Aqua & Fitness), three columns on wide screens and one on narrow screens. Each uses a generated image of Moroccan men; the packs section has a pale background, not a video.
 - Membership: deep-green band with white text, subtle separators and a clear teal primary action.
 - Gallery: image-led grid with concise captions. Use the native dialog pattern for the enlarged image and keep dialog content translated.
-- Buttons and controls: teal for primary actions, simple square-corner geometry, and at least 44px control targets (primary buttons are at least 48px high).
+- Buttons and controls: rounded/pill geometry across routes, Club green or gold for primary actions, and at least 44px control targets (primary buttons are at least 48px high).
 - Keyboard focus: keep the visible 3px teal outline and offset defined in the shared stylesheet; never remove focus indication.
 
 ## 5. Layout principles

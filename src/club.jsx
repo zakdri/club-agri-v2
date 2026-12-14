@@ -43,9 +43,9 @@ function Activities() {
   useEffect(() => setExpanded(false), []);
   const items = data.activities.filter(item => filter === 'all' || item.categories.includes(filter));
   const visible = expanded ? items : items.slice(0, 6);
-  return <section className="section activities-section" id="activites"><div className="container"><SectionHeading prefix="activities" />
+  return <section className="section activities-section" id="activites"><div className="container"><div className="section-heading activity-heading" data-reveal><div><Eyebrow id="activitiesKicker" /><h2><T id="activitiesTitle" /></h2></div></div>
     <div className="filters" role="group" aria-label={t('filters')}>{data.filters.map(item => <button key={item.id} data-filter={item.id} aria-pressed={filter === item.id} onClick={() => { setFilter(item.id); setExpanded(false); }}><Icon name={item.icon} />{tr(item.label)}</button>)}</div>
-    <div id="activity-results"><div className="activity-grid">{visible.map((item, index) => <article key={item.id} className="activity-card" data-activity-id={item.id}><span className={`activity-icon color-${index % 3}`}><Icon name={item.icon} /></span><div><h3>{tr(item.title)}</h3><p>{tr(item.description)}</p></div></article>)}</div>
+    <div id="activity-results"><div className="activity-grid">{visible.map((item, index) => <article key={item.id} className="activity-card" data-activity-id={item.id} data-index={String(index + 1).padStart(2, '0')}><span className={`activity-icon color-${index % 3}`}><Icon name={item.icon} /></span><div><h3>{tr(item.title)}</h3><p>{tr(item.description)}</p></div></article>)}</div>
       {!items.length && <p><T id="empty" /></p>}<p className="sr-only" aria-live="polite"><bdi dir="ltr">{visible.length} / {items.length}</bdi></p>
       {items.length > 6 && <div className="section-action"><button className="text-button" data-expand-activities aria-expanded={expanded} onClick={() => setExpanded(!expanded)}><T id={expanded ? 'fewerActivities' : 'allActivities'} /><Icon name={expanded ? 'fa-minus' : 'fa-plus'} /></button></div>}
     </div><div className="on-site"><span><T id="onSite" /></span><span><Icon name="fa-kit-medical" /><T id="infirmary" /></span><span><Icon name="fa-mosque" /><T id="mosque" /></span></div></div></section>;
