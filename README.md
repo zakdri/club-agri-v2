@@ -2,8 +2,9 @@
 
 Independent website for Club de l'Agriculture, Rabat. Current scope: homepage proposal in French, Arabic and Amazigh, with nine empty secondary pages.
 
-Client preview: https://zakdri.github.io/club-agri/
-Repository: https://github.com/zakdri/club-agri
+V2 client preview: https://zakdri.github.io/club-agri-v2/
+V2 repository: https://github.com/zakdri/club-agri-v2
+V1 reference (kept separate): https://zakdri.github.io/club-agri/
 
 All ten pages use React 19.3, with complete HTML prerendered for static hosting. The `.html` files are generated output, not the source implementation; React code lives in `src/`. Install build dependencies once with `npm ci`, then run `npm run build` and `npm run preview` for http://127.0.0.1:4180/. The generated site requires no production server or installed dependencies. Opening `index.html` directly remains supported.
 

@@ -66,6 +66,8 @@ White backgrounds, deep green for FOS-Agri filiation, teal for primary actions, 
 
 All pages are noindex during review. The user requested a GitHub Pages client preview and confirmed permission to publish the current photos/videos on 2026-10-12. Only generated HTML and required assets enter the Pages deployment artifact. No external registration or invented prices/documents. Actualities are absent until real entries are provided. Secondary pages stay empty. Contact information, future legal pages and Arabic/Amazigh translations still require review before a final production release.
 
+The V2 preview is maintained in the separate public repository `zakdri/club-agri-v2` and published at `https://zakdri.github.io/club-agri-v2/`. The original V1 repository and preview remain independent and unchanged. Future preview work should be committed and pushed from the V2 working branch.
+
 ## Commands
 
 `npm ci` installs the three approved packages using the lockfile.
