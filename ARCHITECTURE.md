@@ -41,6 +41,7 @@ scripts/build-pages.cjs     React prerender, bundle and static HTML generation
 scripts/serve.cjs           Local preview only; not a production backend
 docs/CONTENT_REVIEW.md      Missing data and editorial/translation validation
 docs/MEDIA_SOURCES.md       Photo origin and publication requirements
+DESIGN.md                   V2 visual system for consistent future changes
 qa/                         Local verification evidence (ignored by Git)
 ```
 
@@ -60,7 +61,9 @@ Use native dialog elements for menu/gallery, visible keyboard focus, minimum 44p
 
 ## Visual direction
 
-White backgrounds, deep green for FOS-Agri filiation, teal for primary actions, coral and pale green as secondary accents. Typography uses Poppins, Tajawal and Noto Sans Tifinagh stored locally. Hero and packs use user-supplied autoplaying, looping video with dark overlays for readable text. The background images and viewport/data-saving/reduced-motion video gates were removed at the user's explicit request on 2026-10-12. Section animations retain reduced-motion support. No unofficial Club emblem is invented.
+White backgrounds, deep green for Club identity, teal for primary actions, coral and pale green as secondary accents. Typography uses Poppins, Tajawal and Noto Sans Tifinagh stored locally. Hero and packs use user-supplied autoplaying, looping video with dark overlays for readable text. The background images and viewport/data-saving/reduced-motion video gates were removed at the user's explicit request on 2026-10-12. Section animations retain reduced-motion support. No unofficial Club emblem is invented.
+
+`DESIGN.md` expresses this implemented Club AGRI visual system as agent-readable guidance for the V2 workstream. It is based on the project's own components and CSS, using the structure of the user's supplied DESIGN.md collection; it is not a copied third-party brand design.
 
 ## Approval and publication
 

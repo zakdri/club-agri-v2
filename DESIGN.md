@@ -1,0 +1,93 @@
+# Club AGRI — V2 Design System
+
+Use this guide with `AGENTS.md` when changing the V2 website. It records the visual direction already implemented for Club AGRI; it does not introduce a new brand identity. The section structure follows the user-provided [awesome-design-md collection](https://github.com/voltagent/awesome-design-md). All Club AGRI values below are derived from this project's current styles and shared components.
+
+The implementation remains the source of truth for exact details: `assets/club-styles.css`, `assets/homepage.css`, `src/club.jsx` and `assets/club-data.js`. Keep this guide aligned when an approved design change is made.
+
+## 1. Visual theme and atmosphere
+
+Present Club AGRI as a welcoming Rabat sports, nature and leisure club. Use an editorial, photographic feel with generous white space, calm green surfaces and a clear teal action color. The interface should feel active and family-friendly while staying credible and easy to scan.
+
+Keep shapes simple and corners modest. Use the supplied hero and packs videos with a dark readability overlay. The videos are decorative, muted, inline, autoplaying and looping; do not add playback controls or replace them with a hero photograph. Use the Club wordmark already in the project; do not invent a badge, crest or secondary logo.
+
+## 2. Color palette and roles
+
+| Token | Value | Role |
+| --- | --- | --- |
+| `--green` | `#153f32` | Club identity, membership surface and deep accent |
+| `--teal` | `#087681` | Primary actions, links, focus and interactive accents |
+| `--coral` | `#bd5143` | Small highlights and editorial markers |
+| `--text` | `#20352e` | Main text on light backgrounds |
+| `--muted` | `#65716c` | Supporting text |
+| `--line` | `#dbe4df` | Borders and separators |
+| `--pale` | `#f3f7f5` | Quiet section and statistic backgrounds |
+| white | `#ffffff` | Main page and card surfaces |
+
+Use the tokens by role. Keep text readable over video with the existing dark overlay. Avoid introducing extra bright colors, gradients or dark dashboard-style surfaces without an approved design change.
+
+## 3. Typography
+
+| Language | Typeface | Direction and treatment |
+| --- | --- | --- |
+| French (`fr`) | Poppins | LTR; Club wordmark and Latin display text |
+| Arabic (`ar`) | Tajawal | RTL; set document direction and use logical alignment/spacing |
+| Amazigh (`zgh`) | Noto Sans Tifinagh | LTR; preserve the dedicated Tifinagh face |
+
+Fonts are stored locally under `assets/fonts/`. Keep the existing clear hierarchy: bold, large hero title; compact uppercase-style/eyebrow labels; readable body text with relaxed line height. Respect the language-specific sizing already present in the styles, especially Arabic and Tifinagh on small screens. Isolate numbers and Latin names inside RTL text with the existing bidi-safe components.
+
+## 4. Component styling
+
+- Header: white, compact, with the existing Club wordmark, desktop navigation, language selector, teal membership action and menu control. Preserve the shared React header on all routes.
+- Hero: full-width video background, dark overlay, white copy, two clear actions and the existing scroll cue. Keep copy aligned with the current language direction.
+- Sections: alternate white and pale neutral backgrounds. Use a small coral eyebrow marker, simple heading hierarchy and the current centered content container.
+- Statistics: three-column desktop strip with restrained separators and prominent green figures.
+- Activity cards: white, thin neutral border, modest radius and pale-green icon tile. Keep icons subordinate to translated labels.
+- Pack cards: four columns on wide screens and two on narrower screens, with white surfaces and restrained borders. Over the video section, retain enough contrast and the existing soft shadow.
+- Membership: deep-green band with white text, subtle separators and a clear teal primary action.
+- Gallery: image-led grid with concise captions. Use the native dialog pattern for the enlarged image and keep dialog content translated.
+- Buttons and controls: teal for primary actions, simple square-corner geometry, and at least 44px control targets (primary buttons are at least 48px high).
+- Keyboard focus: keep the visible 3px teal outline and offset defined in the shared stylesheet; never remove focus indication.
+
+## 5. Layout principles
+
+Use the existing centered responsive container, capped at 1320px on very wide displays. Preserve the broad desktop composition and let columns collapse naturally rather than shrinking text or controls excessively. Current section spacing is about 90px vertically on desktop, 65px at tablet widths and 49px on mobile.
+
+Keep section headings, imagery and text aligned to the same container. Prefer a few clear columns over dense dashboard grids. On mobile, keep the content order meaningful and stack text-and-image sections; retain two columns for pack and gallery cards where the existing layout permits.
+
+## 6. Depth and elevation
+
+Use thin borders and surface color to organize most content. Reserve shadows for cards that sit over the packs video and for dialogs. Avoid persistent glass effects, heavy gradients, deep shadows and unnecessary floating panels.
+
+## 7. Design rules
+
+Do:
+
+- Preserve the existing green, teal, coral and neutral roles.
+- Use Club AGRI's existing local photographs and documented video assets in their intended sections.
+- Keep French, Arabic and Amazigh copy explicit in the shared data model, including labels and accessibility text.
+- Use CSS logical properties and correct `dir` behavior for Arabic; keep numeric and Latin sequences readable.
+- Respect reduced-motion preferences for interface animation while preserving the requested decorative video playback.
+- Keep the nine secondary pages as translated title shells with the shared header and footer until homepage approval.
+- Keep all edits inside the independent Club AGRI V2 project.
+
+Don't:
+
+- Copy another brand's identity from the design collection into Club AGRI.
+- Add unconfirmed prices, pack benefits, contacts, dates, legal claims or membership rules.
+- Add French fallbacks for missing Arabic or Amazigh strings.
+- Add new photos without provenance and publication rights.
+- Turn decorative motion into essential information or hide content until an animation runs.
+- build an admin dashboard, backend or editorial secondary pages as part of a visual-only change.
+
+## 8. Responsive and accessibility behavior
+
+- At 1250px and below, use the existing compact navigation/menu pattern.
+- At 900px and below, reduce multi-column activity, pack and gallery grids to two columns.
+- At 600px and below, use the single-column content layouts already defined for activity and text sections; keep pack/gallery grids compact and readable.
+- Keep interactive targets at least 44px, visible keyboard focus, semantic buttons/links and usable native dialogs.
+- Maintain `prefers-reduced-motion` support for section reveals, hover transforms and smooth scrolling.
+- Test the homepage at desktop and mobile widths in French, Arabic and Amazigh; check RTL flow, bidi numbers, focus states and dialog visibility after language changes.
+
+## 9. Agent prompt guide
+
+When implementing a V2 homepage change, follow this design system and `AGENTS.md`. Reuse the existing React components, tokens, local typefaces and shared translation model. Keep the change responsive and accessible, preserve the approved Club AGRI visual language, and update this document only when the visual system itself changes.
