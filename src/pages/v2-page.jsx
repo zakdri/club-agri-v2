@@ -79,7 +79,7 @@ export function V2Page({page}) {
   if(!item) throw Error(`Unknown page ${page}`);
   return <main id="main" className="v2-page"><div className="container"><div className="v2-intro" data-reveal><span className="eyebrow">Club AGRI</span><h1>{tr(item.label)}</h1><p>{tr(words.intro)}</p></div>
     {page==='schedules'?<Schedules tr={tr}/>:null}
-    {page==='packs'?<><div className="v2-card-grid">{data.packs.map(p=><article className="v2-card" key={p.id} data-reveal><h2>{tr(p.title)}</h2><p>{tr(words.contact)}</p></article>)}</div><Prices tr={tr}/></>:null}
+    {page==='packs'?<><div className="v2-card-grid v2-pack-grid">{data.packs.map(p=><article className="v2-card" key={p.id} data-reveal><img src={`assets/images/${p.image}`} alt="" width="1536" height="1024" loading="lazy" decoding="async"/><div className="v2-card-copy"><h2>{tr(p.title)}</h2><p>{tr(words.contact)}</p></div></article>)}</div><p className="visual-note">{tr(data.text.visualNote)}</p><Prices tr={tr}/></>:null}
     {page==='club'?<section className="v2-block" data-reveal><h2>{tr(data.text.natureTitle)}</h2><p>{tr(data.text.natureIntro)}</p><p>{tr(data.text.natureHistory)}</p></section>:null}
     {page==='services'||page==='experiences'?<div className="v2-card-grid">{data.activities.filter(a=>page==='services'?a.categories.includes('business')||a.id==='restaurant'||a.id==='spa':a.categories.includes('family')).map(a=><article className="v2-card" key={a.id} data-reveal><h2>{tr(a.title)}</h2><p>{tr(a.description)}</p></article>)}</div>:null}
     {page==='children'?<div className="v2-card-grid">{data.schools.map(a=><article className="v2-card" key={a.id} data-reveal><h2>{tr(a.title)}</h2><p>{tr(a.description)}</p></article>)}</div>:null}

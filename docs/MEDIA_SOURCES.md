@@ -12,6 +12,19 @@ On 2026-10-12, the user explicitly confirmed permission to publish the current p
 | assets/videos/football.mp4 | D:\Club Agri\football.mp4 | Packs background |
 | assets/images/football-poster.jpg | Frame at 2 seconds from football.mp4 | Packs still-image fallback |
 
+The football clip and poster are retained as source assets but are no longer shown in the V2 packs section after the client's 2026-12-14 revision.
+
+## Generated V2 illustrations, 2026-12-14
+
+The following four images were generated with the built-in image generation tool for V2. They are illustrative concepts, not photographs of Club AGRI facilities or actual members. The three pack cards depict Moroccan men only, per the client's latest direction. The same pack images are reused on the homepage and packs page; the fourth is a decorative background for the activities section. The interface labels them as illustrations where they appear as content cards.
+
+| File | Use |
+| --- | --- |
+| `assets/images/pack-fitness-v2.webp` | Fitness card |
+| `assets/images/pack-aqua-v2.webp` | Aqua card |
+| `assets/images/pack-aqua-fitness-v2.webp` | Aqua & Fitness card |
+| `assets/images/univers-club-v2.webp` | Activities background |
+
 The user explicitly supplied these clips and requested these placements. The originals remain untouched. The football clip shows children playing in a street; it is used as a lifestyle background, not labeled as footage of the Club's facilities or schools. The identity of all locations and public publication rights for both clips have not been independently verified. Confirm those rights and permissions for recognizable people before public publication. Background videos are decorative, muted and have no audio-dependent content.
 
 ## Review photography

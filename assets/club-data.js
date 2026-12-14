@@ -57,6 +57,7 @@
     packLabel: l('Pack', 'باقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ'),
     packCta: l('Se renseigner', 'الاستفسار', 'ⵙⵇⵙⴰ'),
     packSelected: l('Le pack qui vous intéresse', 'الباقة التي تهمكم', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵍⵍⵉ ⵜⵔⴰⵎ'),
+    visualNote: l('Visuels d’illustration', 'صور توضيحية', 'ⵜⵉⵡⵍⴰⴼⵉⵏ ⵏ ⵓⵙⵙⴼⵔⵓ'),
     removePack: l('Retirer le pack sélectionné', 'إلغاء اختيار الباقة', 'ⴽⴽⵙ ⵜⴰⴽⵎⵎⵉⵍⵜ ⵉⵜⵜⵓⴼⵔⵏⵏ'),
     schoolsKicker: l('Grandir par le sport', 'النمو بالرياضة', 'ⴰⴳⵎⵓ ⵙ ⵜⵓⵏⵏⵓⵏⵜ'),
     schoolsTitle: l('Les petites passions font les grands moments.', 'شغف صغير، ولحظات كبيرة.', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵉⵎⵥⵥⵢⴰⵏⵏ ⵜⵜⴰⴽⴽⴰⵏⵜ ⵜⵉⵡⵏⴰⴷⵉⵏ ⵉⵎⵇⵇⵓⵔⵏ.'),
@@ -110,9 +111,9 @@
     { id: 'meetings', categories: ['business'], icon: 'fa-people-roof', title: l('Salles de réunion', 'قاعات اجتماعات', 'ⵉⴷⵖⴰⵔⵏ ⵏ ⵓⵎⵓⵏ'), description: l('Des espaces pour vos rencontres professionnelles.', 'فضاءات للقاءاتكم المهنية.', 'ⵉⴷⵖⴰⵔⵏ ⵉ ⵓⵎⵓⵏ ⵏ ⵜⵎⵙⵙⵓⵔⵜ.') }
   ];
   const packs = [
-    { id: 'fitness', name: 'Fitness', icon: 'fa-dumbbell', color: 'sage', title: l('Fitness', 'اللياقة البدنية', 'ⵜⴰⴷⵓⵙⵉ ⵏ ⵜⴼⴳⴳⴰ') },
-    { id: 'aqua', name: 'Aqua', icon: 'fa-water', color: 'teal', title: l('Aqua', 'الأنشطة المائية', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏ ⵡⴰⵎⴰⵏ') },
-    { id: 'aqua-fitness', name: 'Aqua & Fitness', icon: 'fa-person-swimming', color: 'gold', title: l('Aqua & Fitness', 'الأنشطة المائية واللياقة', 'ⴰⵎⴰⵏ ⴷ ⵜⴰⴷⵓⵙⵉ') }
+    { id: 'fitness', name: 'Fitness', image: 'pack-fitness-v2.webp', icon: 'fa-dumbbell', color: 'sage', title: l('Fitness', 'اللياقة البدنية', 'ⵜⴰⴷⵓⵙⵉ ⵏ ⵜⴼⴳⴳⴰ') },
+    { id: 'aqua', name: 'Aqua', image: 'pack-aqua-v2.webp', icon: 'fa-water', color: 'teal', title: l('Aqua', 'الأنشطة المائية', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏ ⵡⴰⵎⴰⵏ') },
+    { id: 'aqua-fitness', name: 'Aqua & Fitness', image: 'pack-aqua-fitness-v2.webp', icon: 'fa-person-swimming', color: 'gold', title: l('Aqua & Fitness', 'الأنشطة المائية واللياقة', 'ⴰⵎⴰⵏ ⴷ ⵜⴰⴷⵓⵙⵉ') }
   ];
   const schools = [
     { id: 'football', icon: 'fa-futbol', title: l('École de football', 'مدرسة كرة القدم', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⴽⵓⵔⵜ'), description: l('Le jeu collectif et le plaisir de jouer ensemble.', 'اللعب الجماعي ومتعة المشاركة.', 'ⴰⵔⴰⵔ ⴰⴳⵔⴰⵡⴰⵏ ⴷ ⵜⴰⴷⵓⵙⵉ ⵏ ⵓⵎⵓⵏ.') },

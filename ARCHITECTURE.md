@@ -28,11 +28,11 @@ src/club.jsx                React homepage and reusable header/footer/page shell
 src/pages/v2-page.jsx       Code-native secondary content and schedule tables
 src/language.jsx            Shared translation context and bidi-safe text
 src/motion.jsx              Accessible reveal, counter and scrolling helpers
-src/video-background.jsx    Direct muted autoplay/loop video without images or controls
+src/video-background.jsx    Direct muted autoplay/loop hero video without controls
 src/main.jsx                Hydrates every prerendered React page using its stable ID
 assets/club-react.js         Generated production bundle, do not edit manually
-assets/homepage.css          Homepage-only styles, videos and timeline
-assets/videos/              Supplied hero and football background videos
+assets/homepage.css          V2 homepage and shared visual styles
+assets/videos/              Supplied hero video and retained football source
 assets/club-view.js          Retired reference renderer, not built or deployed
 assets/club-app.js           Retired reference behavior, not built or deployed
 assets/club-styles.css       Independent responsive visual system
@@ -61,13 +61,13 @@ Use native dialog elements for menu/gallery, visible keyboard focus, minimum 44p
 
 ## Visual direction
 
-White backgrounds, deep green for Club identity, teal for primary actions, coral and pale green as secondary accents. Typography uses Poppins, Tajawal and Noto Sans Tifinagh stored locally. Hero and packs use user-supplied autoplaying, looping video with dark overlays for readable text. The background images and viewport/data-saving/reduced-motion video gates were removed at the user's explicit request on 2026-10-12. Section animations retain reduced-motion support. No unofficial Club emblem is invented.
+White backgrounds, Club green and gold accents. Typography uses Poppins, Tajawal and Noto Sans Tifinagh stored locally. The hero uses the user-supplied autoplaying, looping video; packs and activities use generated illustrative images after the 2026-12-14 revision. Section animations retain reduced-motion support. No unofficial Club emblem is invented.
 
 `DESIGN.md` expresses this implemented Club AGRI visual system as agent-readable guidance for the V2 workstream. It is based on the project's own components and CSS, using the structure of the user's supplied DESIGN.md collection; it is not a copied third-party brand design.
 
 ## Approval and publication
 
-All pages are noindex during review. The user requested a GitHub Pages client preview and confirmed permission to publish the current photos/videos on 2026-10-12. Only generated HTML and required assets enter the Pages deployment artifact. No external registration or invented prices/documents. Actualities are absent until real entries are provided. Secondary pages stay empty. Contact information, future legal pages and Arabic/Amazigh translations still require review before a final production release.
+All pages are noindex during review. The user requested a GitHub Pages client preview and confirmed permission to publish the current photos/videos on 2026-10-12. Only generated HTML and required assets enter the Pages deployment artifact. No external registration or invented prices/documents. Actualities are absent until real entries are provided. V2 secondary pages contain code-native draft content after explicit approval. Contact information, future legal pages and Arabic/Amazigh translations still require review before a final production release.
 
 The V2 preview is maintained in the separate public repository `zakdri/club-agri-v2` and published at `https://zakdri.github.io/club-agri-v2/`. The original V1 repository and preview remain independent and unchanged. Future preview work should be committed and pushed from the V2 working branch.
 
