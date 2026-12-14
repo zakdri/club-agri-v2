@@ -114,3 +114,75 @@
 .v2-page .table-scroll{border-radius:12px}
 @media(max-width:700px){.activities-section .section-heading{margin-bottom:24px}.activities-section .activity-card{min-height:130px;padding:21px}.activities-section .activity-card h3{font-size:17px}.activities-section .filters{gap:7px}.activities-section .filters button{padding-inline:13px}.activities-section::before{background-position:58% center}}
 @media(prefers-reduced-motion:reduce){.activities-section .activity-card:hover,.activities-section .filters button:hover:not([aria-pressed=true]),.activities-section .section-action .text-button:hover{transform:none}.activities-section .activity-card:hover .activity-icon{transform:none}}
+
+/* Editorial Club AGRI adaptation of the supplied sports-site reference. */
+body{background:#f0f1ee}
+.site-header{inset:16px 20px auto;height:70px;width:calc(100% - 40px);border-radius:999px;border:1px solid #dce7df;box-shadow:0 14px 35px #173a371c}
+.site-header.header-overlay{border-color:transparent}
+.site-header .header-inner{width:min(1320px,calc(100% - 36px))}
+.site-header .brand img{width:156px}
+.site-header .desktop-nav a{border-bottom:0!important;border-radius:999px;padding:9px 12px;min-height:44px}
+.site-header .desktop-nav a:hover,.site-header .desktop-nav a[aria-current]{background:#e3c22725;color:var(--green)}
+.site-header.header-overlay .desktop-nav a:hover,.site-header.header-overlay .desktop-nav a[aria-current]{background:#ffffff27;color:#fff}
+.hero{width:min(1560px,calc(100% - 40px));height:min(760px,calc(100svh - 40px));margin:20px auto 0;border-radius:28px;min-height:570px}
+.hero-video-section .hero-content{justify-content:flex-end;padding-top:130px;padding-bottom:82px}
+.hero h1{font-size:clamp(48px,6.3vw,88px);letter-spacing:-.045em}
+.hero-heading{font-size:clamp(29px,3vw,42px);max-width:650px}
+.hero-kicker{background:#ffffff27;border:1px solid #ffffff60;border-radius:999px;padding:7px 15px;backdrop-filter:blur(8px);width:max-content}
+.hero-kicker:before{display:none}
+.hero-video-section .hero-shade{background:linear-gradient(0deg,rgba(1,27,23,.83),rgba(1,27,23,.17) 70%)}
+[dir=rtl] .hero-video-section .hero-shade{background:linear-gradient(0deg,rgba(1,27,23,.83),rgba(1,27,23,.17) 70%)}
+.stats-band{background:transparent;border:0;padding-block:26px 8px}
+.stats-grid{background:#fff;border-radius:24px;padding:24px 30px;box-shadow:0 16px 42px #133b3210}
+.stats-grid .stat strong{font-size:44px}
+.activities-section{width:min(1560px,calc(100% - 40px));margin:26px auto;border-radius:28px}
+.activities-section .activity-grid{grid-auto-flow:row dense}
+.activities-section .activity-feature-card{grid-column:span 2;min-height:255px;display:flex;align-items:flex-end;background:#082c26;border:1px solid #ffffff59}
+.activities-section .activity-feature-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 43%;z-index:0;transition:transform .45s}
+.activities-section .activity-feature-card::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#062a25ea,#062a2560 65%,#062a2520);border:0;box-shadow:none!important;z-index:1}
+[dir=rtl] .activities-section .activity-feature-card::after{background:linear-gradient(270deg,#062a25ea,#062a2560 65%,#062a2520)}
+.activities-section .activity-feature-card::before{z-index:2}
+.activities-section .activity-feature-card .activity-icon,.activities-section .activity-feature-card>div{position:relative;z-index:2}
+.activities-section .activity-feature-card h3{font-size:28px}
+.activities-section .activity-feature-card p{font-size:15px;max-width:290px}
+.activities-section .activity-feature-card:hover .activity-feature-image{transform:scale(1.045)}
+.activities-section .activity-card:not(.activity-feature-card){background:#073a34eb}
+.activities-section .activity-card:not(.activity-feature-card):nth-child(3n){background:#0b5346eb}
+.activity-visual-note{color:#fff9}
+.packs-section{background:transparent}
+.packs-section .section-heading{display:block;text-align:center;max-width:780px;margin:0 auto 38px}
+.packs-section .section-heading .eyebrow{justify-content:center}
+.packs-section .section-heading h2{max-width:none;font-size:clamp(32px,4vw,54px);letter-spacing:-.035em}
+.packs-section .section-heading>p{margin:14px auto 0;max-width:560px}
+.packs-section .pack-card{min-height:440px;position:relative;display:flex;align-items:flex-end;border:0;border-radius:24px;box-shadow:0 20px 42px #173a3722}
+.packs-section .pack-visual{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.packs-section .pack-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#052f2ad9,#052f2a15 72%)}
+.packs-section .pack-index{z-index:2;top:20px;inset-inline-start:20px;padding:5px 12px;background:#fff;color:var(--green);border-radius:999px;font-weight:600}
+.packs-section .pack-content{position:relative;z-index:1;width:100%;padding:28px;background:transparent;color:#fff}
+.packs-section .pack-label{font-size:12px;color:#fffbd7}
+.packs-section .pack-content h3{font-size:clamp(26px,2.5vw,36px);max-width:280px}
+.packs-section .pack-action{margin-top:18px;border:0;color:#fff;font-size:13px}
+.packs-section .pack-action i{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--green);transition:transform .25s}
+.packs-section .pack-action:hover i{transform:rotate(-35deg)}
+.schools-section{background:transparent;border:0}
+.schools-grid{background:#fff;border-radius:28px;padding:52px;box-shadow:0 14px 36px #123b3410}
+.school-list article{background:#f2f6f1}
+.gallery-section{background:transparent}
+.gallery-section>.container{background:#fff;border-radius:28px;padding:54px;box-shadow:0 14px 36px #123b3410}
+.gallery-section .section-heading{display:block;text-align:center;max-width:740px;margin-inline:auto}
+.gallery-section .section-heading .eyebrow{justify-content:center}
+.gallery-section .section-heading h2{max-width:none}
+.gallery-section .section-heading>p{margin:12px auto 0}
+.gallery-photo{min-height:250px}
+.gallery-photo img{height:100%;min-height:250px;border-radius:20px}
+.gallery-caption{position:absolute;inset:auto 12px 12px;padding:12px 14px;background:#052f2ad9;color:#fff;border-radius:14px;backdrop-filter:blur(8px)}
+.gallery-caption .gallery-enlarge{color:#fff}
+.membership-section{background:transparent;color:#fff;padding-top:20px}
+.membership-grid{background:var(--green);border-radius:28px;padding:58px;box-shadow:0 20px 48px #092f2940}
+.site-footer{background:#f0f1ee;padding:18px 0 0}
+.footer-grid{background:#fff;border-radius:28px;padding:46px 52px;box-shadow:0 14px 36px #123b3410}
+.footer-bottom{margin-top:28px}
+@media(max-width:1100px){.site-header .desktop-nav a{padding-inline:7px}.site-header .brand img{width:136px}.schools-grid,.membership-grid{padding:38px}.gallery-section>.container{padding:38px}}
+@media(max-width:900px){.activities-section .activity-feature-card{grid-column:span 2}.packs-section .pack-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.packs-section .pack-card{min-height:390px}}
+@media(max-width:700px){.site-header{inset:10px 12px auto;width:calc(100% - 24px);height:62px}.site-header .header-inner{width:calc(100% - 24px)}.site-header .brand img{width:129px}.hero{width:calc(100% - 24px);margin-top:10px;min-height:610px;height:calc(100svh - 20px);border-radius:22px}.hero-video-section .hero-content{padding-bottom:100px}.hero h1{font-size:48px}.stats-band{padding-block:15px}.stats-grid{padding:18px 9px;border-radius:18px}.stats-grid .stat strong{font-size:31px}.activities-section{width:calc(100% - 24px);margin:15px auto;border-radius:22px}.activities-section .activity-feature-card{grid-column:auto;min-height:220px}.activities-section .activity-feature-card h3{font-size:22px}.packs-section .pack-grid{grid-template-columns:1fr}.packs-section .pack-card{min-height:380px}.schools-grid,.membership-grid{padding:26px;border-radius:22px}.gallery-section>.container{padding:25px;border-radius:22px}.footer-grid{padding:26px;border-radius:22px}.gallery-photo{min-height:180px}.gallery-photo img{min-height:180px}}
+@media(prefers-reduced-motion:reduce){.activities-section .activity-feature-card:hover .activity-feature-image,.packs-section .pack-action:hover i{transform:none}}

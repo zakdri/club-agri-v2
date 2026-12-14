@@ -24,6 +24,7 @@ The following four images were generated with the built-in image generation tool
 | `assets/images/pack-aqua-v2.webp` | Aqua card |
 | `assets/images/pack-aqua-fitness-v2.webp` | Aqua & Fitness card |
 | `assets/images/univers-club-v2.webp` | Activities background |
+| `assets/images/tennis-feature-v2.webp` | Featured tennis activity card; generated illustration with a Moroccan adult man, not a photograph of the Club |
 
 The user explicitly supplied these clips and requested these placements. The originals remain untouched. The football clip shows children playing in a street; it is used as a lifestyle background, not labeled as footage of the Club's facilities or schools. The identity of all locations and public publication rights for both clips have not been independently verified. Confirm those rights and permissions for recognizable people before public publication. Background videos are decorative, muted and have no audio-dependent content.
 
