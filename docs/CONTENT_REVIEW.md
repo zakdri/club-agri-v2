@@ -16,13 +16,16 @@ On 2026-12-15, the client approved five temporary sample review cards for later 
 
 The eight client-provided screenshots on 2026-12-15 supply pack benefits, entrance fees, age restrictions, annual rates, service capacities, Padel rates, provisional Spinning times and the 2027 promotion. These are now transcribed on V2 and must be validated before production. The promotion is presented as announced for 2027, not active today. The flash band links to three undated articles and three source-based offers. The client supplied the address and phone number separately. The FOS-Agri footer affiliation and link were explicitly requested by the client; the separate FOS website remains untouched.
 
+The client later supplied `Réglement Club arabe modifié.docx` and requested a regulations page. The preview publishes the extracted Arabic text as HTML, with 16 printed chapter headings and 80 article entries. Its original numbering, including repetitions and gaps, is preserved for review. The Word file itself is not published because it contains embedded author metadata. French and Amazigh legal-text translations have not been supplied or validated; the regulations remain visibly Arabic in every interface language. The legal-notices page is a review draft and explicitly marks missing publisher identity and privacy details rather than inventing them.
+
 ## To confirm
 
 - Homepage content, palette and layout.
 - Official Club logo and permission to use published photos or replacement original media.
 - Age/frequency of each children's school and equipment availability/access rules not present in the new posters.
 - Validation of transcribed pack benefits, eligibility, entrance fees, annual prices, Padel tariffs and 2027 promotion terms.
-- Any additional contact numbers, opening times, social links and legal information.
+- Any additional contact numbers, opening times and social links; exact legal publisher identity, registration details, responsible person, privacy disclosures and final hosting information for legal-notice review.
+- Confirmation of the Arabic regulation's numbering/text and validated French/Amazigh legal translations, if they are to be published.
 - French copy and professional Arabic/Amazigh linguistic review.
 - Public use rights and Club authenticity of the two supplied videos (integrated in the hero and packs section on 2026-10-12).
 

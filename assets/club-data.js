@@ -11,6 +11,7 @@
     { id: 'children', file: 'ecoles-enfants.html', label: l('Écoles & Enfants', 'المدارس والأطفال', 'ⵜⵉⵏⵎⵍ ⴷ ⵉⴼⵔⴰⵅⵏ') },
     { id: 'gallery', file: 'galerie.html', label: l('Galerie', 'معرض الصور', 'ⴰⵙⴽⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ') },
     { id: 'rules', file: 'reglements.html', label: l('Règlements', 'الأنظمة', 'ⵉⵍⵓⴳⵏ') },
+    { id: 'legal', file: 'mentions-legales.html', label: l('Mentions légales', 'المعلومات القانونية', 'ⵜⴰⵍⵖⵓⵜ ⵜⴰⵣⵔⴼⴰⵏⵜ') },
     { id: 'membership', file: 'adhesion.html', label: l('Adhésion', 'الانخراط', 'ⴰⵎⵓⵏ') },
     { id: 'news', file: 'actualites.html', label: l('Actualités', 'الأخبار', 'ⵉⵏⵖⵎⵉⵙⵏ') },
     { id: 'offers', file: 'offres.html', label: l('Offres', 'العروض', 'ⵜⵉⵙⵉⵡⵉⵏ') },
@@ -53,7 +54,7 @@
     { id: 'gallery', file: 'galerie.html', label: l('GALERIE', 'معرض الصور', 'ⴰⵙⴽⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ') },
     { id: 'club', file: 'le-club.html', label: l('LE CLUB', 'النادي', 'ⴰⵏⴰⴷⵉ') },
     { id: 'contact', file: 'index.html#informations-pratiques', label: l('CONTACT', 'الاتصال', 'ⴰⵎⵢⴰⵡⴰⴹ') },
-    { id: 'legal', label: l('MENTIONS LÉGALES', 'معلومات قانونية', 'ⵜⴰⵍⵖⵓⵜ ⵜⴰⵣⵔⴼⴰⵏⵜ') }
+    { id: 'legal', file: 'mentions-legales.html', label: l('MENTIONS LÉGALES', 'معلومات قانونية', 'ⵜⴰⵍⵖⵓⵜ ⵜⴰⵣⵔⴼⴰⵏⵜ') }
   ];
   const text = {
     clubName: l('Club de l’Agriculture', 'نادي الفلاحة', 'ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ'),

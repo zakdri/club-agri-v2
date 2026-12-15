@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { data, useLanguage } from '../language.jsx';
+import rulesArabic from '../../assets/rules-ar-2025.json';
 
 const l = (fr, ar, zgh) => ({ fr, ar, zgh });
 const words = {
@@ -46,7 +47,18 @@ const words = {
   active: l('Actif', 'عامل', 'ⴰⵎⵙⵙⵓⵔⵉ'), retired: l('Retraité', 'متقاعد', 'ⴰⵎⵙⵓⴼⴼⵖ'), external: l('Externe', 'خارجي', 'ⴰⴱⵕⵕⴰⵏⵉ'),
   couple: l('Couple', 'زوجان', 'ⴰⵙⵍⵉ ⴷ ⵜⵙⵍⵉⵜ'), adult: l('Adulte', 'بالغ', 'ⴰⵎⵇⵇⵔⴰⵏ'), child: l('Enfant', 'طفل', 'ⴰⴼⵔⵓⵅ'),
   contact: l('Renseignez-vous auprès du Club pour confirmer les modalités.', 'استفسروا لدى النادي لتأكيد الشروط.', 'ⵙⵇⵙⴰⵜ ⴰⵏⴰⴷⵉ ⵉ ⵓⵙⵙⵉⵜⵎ ⵏ ⵜⵉⵡⵜⵜⴰⵙ.'),
-  rules: l('Les règlements officiels ne sont pas encore fournis sous une forme vérifiable.', 'لم تُقدَّم بعد الأنظمة الرسمية بصيغة قابلة للتحقق.', 'ⵓⵔ ⴷ ⵓⵙⵉⵏ ⵉⵍⵓⴳⵏ ⵉⵏⵥⵕⴰⵏ ⴳ ⵓⵎⴰⵜⴰ.'),
+  rulesIntro: l('Consultez le règlement intérieur transmis par le Club, dans sa version arabe de 2025.', 'اطلعوا على النظام الداخلي الذي أرسله النادي، بنسخته العربية لسنة 2025.', 'ⵙⵙⵏⴰⵜ ⵉⵍⵓⴳⵏ ⵏ ⵓⵏⴰⴷⵉ ⵙ ⵜⴰⵄⵕⴰⴱⵜ ⵏ 2025.'),
+  rulesNotice: l('Le texte ci-dessous reprend le document arabe fourni, sans correction de sa numérotation. Les traductions juridiques ne sont pas encore validées.', 'النص أدناه منقول من الوثيقة العربية المقدمة دون تصحيح ترقيمها. لم تُعتمد الترجمات القانونية بعد.', 'ⴰⴹⵕⵉⵚ ⴰⴷ ⵙⴳ ⵜⵙⵎⴽⵜⴰ ⵜⴰⵄⵕⴰⴱⵜ، ⵓⵔ ⵏⵙⵏⴼⵍ ⵓⵟⵟⵓⵏⵏ. ⵜⵓⵜⵜⵔⵊⵎⵉⵏ ⵓⵔ ⵜⵜⵓⵙⵙⵉⵜⵎⵏⵜ.'),
+  legalIntro: l('Informations sur ce site de présentation du Club AGRI.', 'معلومات عن هذا الموقع التعريفي لنادي الفلاحة.', 'ⵜⴰⵍⵖⵓⵜ ⵖⴼ ⴰⵙⵎⵍ ⵏ ⵓⵏⴰⴷⵉ Club AGRI.'),
+  legalPublisherTitle: l('Édition du site', 'إدارة الموقع', 'ⴰⵙⵓⴼⵖ ⵏ ⵓⵙⵎⵍ'),
+  legalPublisher: l('Ce site présente le Club de l’Agriculture, à Rabat, rattaché à FOS-Agri. L’identité juridique de l’éditeur responsable et ses références d’immatriculation restent à confirmer avant la publication définitive.', 'يقدم هذا الموقع نادي الفلاحة بالرباط، التابع لمؤسسة FOS-Agri. هوية الناشر القانونية ومراجع تسجيله ما زالت تحتاج إلى تأكيد قبل النشر النهائي.', 'ⴰⵙⵎⵍ ⴰⴷ ⵉⵙⵙⴽⵏ Club AGRI ⴳ ⵕⵕⴱⴰⵟ، ⵉⵎⵓⵏ ⴰⴽⴷ FOS-Agri. ⵜⴰⵎⴰⴳⵉⵜ ⵜⴰⵣⵔⴼⴰⵏⵜ ⵏ ⵓⵙⵓⴼⵖ ⵜⵔⴰ ⴰⵙⵙⵉⵜⵎ.'),
+  legalContactTitle: l('Contact', 'التواصل', 'ⴰⵎⵢⴰⵡⴰⴹ'),
+  legalHostingTitle: l('Hébergement', 'الاستضافة', 'ⴰⵙⵏⵓⴱⴳ ⵏ ⵓⵙⵎⵍ'),
+  legalHosting: l('Cette version de présentation est publiée sur GitHub Pages. Les coordonnées et modalités d’hébergement définitives seront précisées avant la mise en production.', 'هذه النسخة التعريفية منشورة على GitHub Pages. ستُحدد معلومات الاستضافة النهائية قبل الإطلاق الرسمي.', 'ⵜⴰⵏⵏⴰⵢⵜ ⴰⴷ ⵜⵙⵙⵓⴼⵖ ⴳ GitHub Pages. ⵜⴰⵍⵖⵓⵜ ⵏ ⵓⵙⵏⵓⴱⴳ ⵜⵔⴰ ⴰⵙⵙⵉⵜⵎ.'),
+  legalPrivacyTitle: l('Données personnelles', 'المعطيات الشخصية', 'ⵉⵙⴼⴽⴰ ⵉⵎⴰⵏⵉⵏ'),
+  legalPrivacy: l('Le site mémorise uniquement la langue choisie dans votre navigateur. L’espace adhérent ne fonctionne pas encore et son formulaire ne transmet aucun identifiant. Aucun paiement ou réservation n’est effectué sur ce site.', 'يحتفظ الموقع فقط باللغة المختارة في متصفحكم. فضاء المنخرط غير مفعل بعد، واستمارة الدخول لا ترسل أي بيانات. لا تُنجز أي عملية أداء أو حجز على هذا الموقع.', 'ⴰⵙⵎⵍ ⵉⵙⵎⴰⵢⵏⵓ ⵜⵓⵜⵍⴰⵢⵜ ⵜⵉⵜⵜⵓⴼⵔⵏⵏ ⴳ ⵓⵎⵙⵙⴰⵔⴰ. ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ ⵓⵔ ⵉⵔⵎⵉ ⴰⵙⵙⴰ. ⵓⵔ ⵉⵍⵍⵉ ⵓⴷⴼⵓⵔ ⵏⵖ ⴰⵙⵓⴳⵔ.'),
+  legalMediaTitle: l('Contenus et visuels', 'المحتوى والصور', 'ⴰⴳⴱⵓⵔ ⴷ ⵜⵡⵍⴰⴼⵉⵏ'),
+  legalMedia: l('Les textes, visuels et traductions de cette présentation sont en cours de validation. Les droits de réutilisation des photographies doivent être confirmés avant la publication définitive.', 'نصوص وصور وترجمات هذه النسخة قيد المراجعة. يجب تأكيد حقوق إعادة استعمال الصور قبل النشر النهائي.', 'ⵉⴹⵕⵉⵚⵏ ⴷ ⵜⵡⵍⴰⴼⵉⵏ ⴷ ⵜⵓⵜⵜⵔⵊⵎⵉⵏ ⵜⵜⴰⵙⵙⵉⵜⵎⵏⵜ. ⵉⵣⵔⴼⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ ⵜⵔⴰⵏ ⴰⵙⵙⵉⵜⵎ.'),
   pending: l('Les détails seront publiés après validation par le Club.', 'ستُنشر التفاصيل بعد موافقة النادي.', 'ⵔⴰⴷ ⴷ ⵏⴼⴼⵖ ⵜⵉⵍⵖⴰ ⴹⴰⵕⵜ ⵓⵙⵙⵉⵜⵎ ⵏ ⵓⵏⴰⴷⵉ.'),
   sunday: l('Dimanche : circuit training. Horaire à préciser.', 'الأحد: تدريب دائري. الموعد سيحدد لاحقاً.', 'ⴰⵙⴰⵎⴰⵙ: ⴰⵙⵙⵍⵎⴷ ⴰⵎⴷⵡⵉⵔ. ⴰⵙⵔⴰⴳ ⴰⴷ ⵢⴰⵙ.')
 };
@@ -125,11 +137,25 @@ function LoginPanel({ tr }) {
   return <section className="login-panel" data-reveal><span className="offer-icon"><i className="fa-solid fa-user-lock" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><form onSubmit={event=>{event.preventDefault();event.currentTarget.reset();setNotice(true)}}><label>{tr(words.email)}<input type="email" name="email" autoComplete="username" required/></label><label>{tr(words.password)}<input type="password" name="password" autoComplete="current-password" required/></label><button type="submit">{tr(data.navigation.find(item=>item.id==='login').label)}</button></form>{notice&&<p role="status">{tr(words.unavailable)}</p>}<p>{tr(data.text.loginPending)}</p><a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></section>;
 }
 
+function RulesPage({ tr }) {
+  return <div className="rules-page"><section className="v2-block rules-intro"><p>{tr(words.rulesNotice)}</p></section><nav className="rules-index" aria-label={tr(data.navigation.find(n=>n.id==='rules').label)}>{rulesArabic.chapters.map(chapter=><a key={chapter.id} href={`#${chapter.id}`} onClick={()=>{document.getElementById(chapter.id).open=true}} lang="ar" dir="rtl">{chapter.title}</a>)}</nav><div className="rules-chapters" lang="ar" dir="rtl">{rulesArabic.chapters.map((chapter,index)=><details className="rules-chapter" id={chapter.id} key={chapter.id} open={index===0}><summary>{chapter.title}</summary><div className="rules-chapter-body">{chapter.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}{chapter.articles.map(article=><article className="rules-article" key={article.id} id={article.id}>{article.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</article>)}</div></details>)}</div></div>;
+}
+
+function LegalPage({ tr }) {
+  const sections = [
+    [words.legalPublisherTitle, words.legalPublisher],
+    [words.legalHostingTitle, words.legalHosting],
+    [words.legalPrivacyTitle, words.legalPrivacy],
+    [words.legalMediaTitle, words.legalMedia]
+  ];
+  return <div className="legal-page"><div className="legal-grid">{sections.map(([title,body],index)=><section className="v2-block legal-card" key={index}><h2>{tr(title)}</h2><p>{tr(body)}</p></section>)}</div><section className="v2-block legal-contact"><h2>{tr(words.legalContactTitle)}</h2><p>{tr(data.text.addressPending)}</p><p><a href="tel:+212537670016" dir="ltr">05 37 67 00 16</a></p></section></div>;
+}
+
 export function V2Page({page}) {
   const {tr}=useLanguage();
   const item=data.navigation.find(n=>n.id===page);
   if(!item) throw Error(`Unknown page ${page}`);
-  return <main id="main" className={`v2-page v2-page-${page}`}><div className="container"><div className="v2-intro" data-reveal><span className="eyebrow">Club AGRI</span><h1>{tr(item.label)}</h1><p>{tr(page==='packs'?words.packIntro:page==='schedules'?words.scheduleIntro:page==='news'?words.newsIntro:page==='offers'?words.offersIntro:words.intro)}</p></div>
+  return <main id="main" className={`v2-page v2-page-${page}`}><div className="container"><div className="v2-intro" data-reveal><span className="eyebrow">Club AGRI</span><h1>{tr(item.label)}</h1><p>{tr(page==='packs'?words.packIntro:page==='schedules'?words.scheduleIntro:page==='news'?words.newsIntro:page==='offers'?words.offersIntro:page==='rules'?words.rulesIntro:page==='legal'?words.legalIntro:words.intro)}</p></div>
     {page==='schedules'?<Schedules tr={tr}/>:null}
     {page==='packs'?<PackExperience tr={tr}/>:null}
     {page==='news'?<div className="news-grid">{data.news.map((n,i)=><article className="news-article" id={n.id} key={n.id} data-reveal><img className="news-image" src={`assets/images/${n.image}`} alt="" loading="lazy" decoding="async"/><div className="news-copy"><span className="news-number"><bdi dir="ltr">0{i+1}</bdi></span><h2>{tr(n.title)}</h2><p>{tr(n.body)}</p><p>{tr(n.detail)}</p><a href={n.id==='ecoles'?'ecoles-enfants.html':'index.html#activites'}>{tr(words.discover)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></article>)}</div>:null}
@@ -140,7 +166,8 @@ export function V2Page({page}) {
     {page==='infrastructures'?<div className="infrastructure-groups">{[['outdoor',['tennis','padel','football','omnisport','outdoor-pools','playground','outdoor-gym']],['indoor',['covered-pool','fitness','spa']],['other',['chess','motel','meetings']]].map(([group,ids])=><section className="infrastructure-group" id={group} key={group}><h2>{tr(data.mainMenu.find(m=>m.id==='infrastructures').children.find(c=>c.id===group).label)}</h2><div className="infrastructure-grid">{ids.map(id=>{const activity=data.activities.find(a=>a.id===id);return <article key={id} className="infrastructure-card" data-reveal><img src={`assets/images/${id==='tennis'?'tennis-feature-v2.webp':`activity-${id}-v2.webp`}`} alt="" loading="lazy" decoding="async"/><div><i className={`fa-solid ${activity.icon}`} aria-hidden="true"/><h3>{tr(activity.title)}</h3><p>{tr(activity.description)}</p></div></article>})}</div>{group==='other'&&<p className="infrastructure-support"><i className="fa-solid fa-kit-medical" aria-hidden="true"/> {tr(data.text.infirmary)} <span aria-hidden="true">·</span> <i className="fa-solid fa-mosque" aria-hidden="true"/> {tr(data.text.mosque)}</p>}</section>)}</div>:null}
     {page==='children'?<><div className="v2-card-grid">{data.schools.map(a=><article className="v2-card" key={a.id} data-reveal><h2>{tr(a.title)}</h2><p>{tr(a.description)}</p></article>)}</div><section className="v2-block" data-reveal><p>{tr(words.schoolInfo)}</p><h2>{tr(words.eventsTitle)}</h2><p>{tr(words.eventsIntro)}</p><a href="actualites.html">{tr(data.navigation.find(n=>n.id==='news').label)}</a> · <a href="cours-plannings.html">{tr(data.navigation.find(n=>n.id==='schedules').label)}</a></section></>:null}
     {page==='gallery'?<div className="v2-gallery">{data.gallery.map(a=><figure key={a.id} data-reveal><img src={`assets/images/${a.file}`} alt={tr(a.title)} loading="lazy"/><figcaption>{tr(a.title)}</figcaption></figure>)}</div>:null}
-    {page==='rules'?<section className="v2-block"><p>{tr(words.rules)}</p></section>:null}
+    {page==='rules'?<RulesPage tr={tr}/>:null}
+    {page==='legal'?<LegalPage tr={tr}/>:null}
     {page==='membership'?<><section className="v2-block membership-pricing" data-reveal><h2>{tr(words.entrance)}</h2><div className="pack-price-grid">{data.entranceFees.map((tier,row)=><article key={tier.id}><h3>{tr([words.couple,words.adult,words.child][row])}</h3><dl>{tier.prices.map((value,col)=><React.Fragment key={col}><dt>{tr([words.active,words.retired,words.external][col])}</dt><dd><bdi dir="ltr">{value.toLocaleString('fr-FR')} DH</bdi></dd></React.Fragment>)}</dl></article>)}</div></section><section className="v2-block membership-terms" data-reveal><h2>{tr(data.text.membershipTitle)}</h2><p>{tr(words.annualTerms)}</p><p>{tr(words.descendantTerms)}</p><p>{tr(words.sourceRates)}</p><p><i className="fa-solid fa-location-dot" aria-hidden="true"/> {tr(data.text.addressPending)}</p><p><i className="fa-solid fa-phone" aria-hidden="true"/> <a href="tel:+212537670016" dir="ltr">05 37 67 00 16</a></p></section></>:null}
   </div></main>;
 }

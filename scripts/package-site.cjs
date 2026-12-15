@@ -10,6 +10,8 @@ for (const retired of ['club-data.js', 'club-view.js', 'club-app.js']) {
   fs.rmSync(path.join(output, 'assets', retired), { force: true });
 }
 fs.rmSync(path.join(output, 'experiences.html'), { force: true });
+// Refresh the generated document folder so removed source files cannot linger in a reused package.
+fs.rmSync(path.join(output, 'assets', 'docs'), { recursive: true, force: true });
 for (const page of globalThis.ClubData.navigation) {
   fs.copyFileSync(path.join(root, page.file), path.join(output, page.file));
 }
