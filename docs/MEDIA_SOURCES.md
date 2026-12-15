@@ -46,6 +46,8 @@ These photos are genuine photographs of the Club according to that article, not 
 | club-cafe.jpg | CLUB-AGRICULTURE-DSC_2558-1024x895.jpg |
 | club-walkway.jpg | CLUB-AGRICULTURE-DSC_2585-1024x745.jpg |
 
+The gallery serves optimized `club-entrance.webp`, `club-pool.webp`, `club-fitness.webp` and `club-cafe.webp` derivatives of the corresponding JPEGs above. The original JPEGs are retained for provenance; optimization does not change their source or reuse rights. On 2026-12-15, the generated V2 activity, pack and background WebP assets were recompressed for faster loading without changing their subjects.
+
 Poppins, Tajawal and Noto Sans Tifinagh are served locally from their Google Fonts distribution. Their OFL license files are included in assets/fonts.
 
 Font Awesome Free 6.5.2 is the same icon library already used by FOS-Agri. Its CSS/font assets are vendored for independent offline operation; no package dependency is installed. See assets/icons/LICENSE.txt.

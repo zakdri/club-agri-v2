@@ -170,10 +170,10 @@
     { id: 'tennis', icon: 'fa-baseball', title: l('École de tennis', 'مدرسة التنس', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⵉⵏⵉⵙ'), description: l('Découvrir le jeu et progresser sur le court.', 'اكتشاف اللعب والتقدم في الملعب.', 'ⴰⵙⵙⵏ ⵏ ⵡⴰⵔⴰⵔ ⴷ ⵓⴳⵎⵓ ⴳ ⵓⵏⵔⴰⵔ.') }
   ];
   const gallery = [
-    { id: 'entrance', file: 'club-entrance.jpg', title: l('L’entrée du Club', 'مدخل النادي', 'ⴰⵏⴳⴳⵯⵔ ⵏ ⵓⵏⴰⴷⵉ') },
-    { id: 'pool', file: 'club-pool.jpg', title: l('La piscine couverte', 'المسبح المغطى', 'ⴰⵎⵙⵙⵓⵙ ⵉⵜⵜⵓⴷⵍⵏ') },
-    { id: 'fitness', file: 'club-fitness.jpg', title: l('La salle de fitness', 'قاعة اللياقة البدنية', 'ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ ⵏ ⵜⴼⴳⴳⴰ') },
-    { id: 'cafe', file: 'club-cafe.jpg', title: l('La cafétéria de la piscine plein air', 'مقهى المسبح الخارجي', 'ⴰⵙⴰⵔⴰⵎ ⵏ ⵓⵎⵙⵙⵓⵙ ⴳ ⵓⴳⴰⵎⴰ') }
+    { id: 'entrance', file: 'club-entrance.webp', title: l('L’entrée du Club', 'مدخل النادي', 'ⴰⵏⴳⴳⵯⵔ ⵏ ⵓⵏⴰⴷⵉ') },
+    { id: 'pool', file: 'club-pool.webp', title: l('La piscine couverte', 'المسبح المغطى', 'ⴰⵎⵙⵙⵓⵙ ⵉⵜⵜⵓⴷⵍⵏ') },
+    { id: 'fitness', file: 'club-fitness.webp', title: l('La salle de fitness', 'قاعة اللياقة البدنية', 'ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ ⵏ ⵜⴼⴳⴳⴰ') },
+    { id: 'cafe', file: 'club-cafe.webp', title: l('La cafétéria de la piscine plein air', 'مقهى المسبح الخارجي', 'ⴰⵙⴰⵔⴰⵎ ⵏ ⵓⵎⵙⵙⵓⵙ ⴳ ⵓⴳⴰⵎⴰ') }
   ];
   const steps = [
     l('Découvrir les packs', 'اكتشاف الباقات', 'ⴰⵙⵙⵏ ⵏ ⵜⴽⵎⵎⵉⵍⵉⵏ'),

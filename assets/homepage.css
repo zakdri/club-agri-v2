@@ -138,7 +138,7 @@ body{background:#f0f1ee}
 .activities-section{width:min(1560px,calc(100% - 40px));margin:26px auto;border-radius:28px}
 .activities-section .activity-grid{grid-auto-flow:row dense}
 .activities-section .activity-feature-card{grid-column:span 2;min-height:255px;display:flex;align-items:flex-end;background:#082c26;border:1px solid #ffffff59}
-.activities-section .activity-feature-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 43%;z-index:0;transition:transform .45s}
+.activities-section .activity-feature-image{position:absolute;inset-block:0;inset-inline-end:0;width:62%;height:100%;object-fit:cover;object-position:center;z-index:0;transition:transform .45s}
 .activities-section .activity-feature-card::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#062a25ea,#062a2560 65%,#062a2520);border:0;box-shadow:none!important;z-index:1}
 [dir=rtl] .activities-section .activity-feature-card::after{background:linear-gradient(270deg,#062a25ea,#062a2560 65%,#062a2520)}
 .activities-section .activity-feature-card::before{z-index:2}
@@ -234,4 +234,4 @@ body{background:#f0f1ee}
 .activities-section .activity-feature-card .activity-description{font-size:15px;max-width:330px}
 .activities-section .activity-feature-card .activity-icon{position:relative;z-index:2}
 .activities-section .activity-feature-card .activity-feature-image{pointer-events:none}
-@media(max-width:700px){.activities-section .activity-feature-card .activity-title{font-size:22px}}
+@media(max-width:700px){.activities-section .activity-feature-card .activity-title{font-size:22px}.activities-section .activity-feature-image{width:100%;object-position:center}}
