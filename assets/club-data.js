@@ -37,7 +37,7 @@
       { id: 'fitness', file: 'packs.html#pack-fitness', label: l('Pack Fitness', 'باقة اللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵜⴷⵓⵙⵉ') },
       { id: 'aqua', file: 'packs.html#pack-aqua', label: l('Pack Aqua', 'باقة الأنشطة المائية', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ') },
       { id: 'aqua-fitness', file: 'packs.html#pack-aqua-fitness', label: l('Pack Aqua & Fitness', 'باقة الماء واللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ ⴷ ⵜⴷⵓⵙⵉ') },
-      { id: 'tarifs', file: 'packs.html#tarifs', label: l('Tarifs', 'الأسعار', 'ⵜⵉⵎⵣⵔⵉⵏ') }
+      { id: 'tarifs', file: 'packs.html#pack-fitness', label: l('Tarifs', 'الأسعار', 'ⵜⵉⵎⵣⵔⵉⵏ') }
     ] }
   ];
   const footerMap = [
@@ -149,7 +149,7 @@
   ];
   const quickLinks = [
     { id:'packs', file:'packs.html', title:l('PACKS','الباقات','ⵜⵉⴽⵎⵎⵉⵍⵉⵏ'), detail:l('Avantages & formules','المزايا والباقات','ⵜⵉⵡⵉⵙⵉⵏ ⴷ ⵜⴽⵎⵎⵉⵍⵉⵏ'), icon:'fa-layer-group' },
-    { id:'tarifs', file:'packs.html#tarifs', title:l('TARIFS','الأسعار','ⵜⵉⵎⵣⵔⵉⵏ'), detail:l('Grilles à consulter','جداول الأسعار','ⵜⵉⴼⵍⵡⵉⵏ ⵏ ⵜⵎⵣⵔⵉⵏ'), icon:'fa-table-list' },
+    { id:'tarifs', file:'packs.html#pack-fitness', title:l('TARIFS','الأسعار','ⵜⵉⵎⵣⵔⵉⵏ'), detail:l('Tarifs par formule','الأسعار حسب الباقة','ⵜⵉⵎⵣⵔⵉⵏ ⵙ ⵜⴰⴽⵎⵎⵉⵍⵜ'), icon:'fa-table-list' },
     { id:'activites', file:'index.html#activites', title:l('ACTIVITÉS','الأنشطة','ⵜⵉⵔⵎⵉⵜⵉⵏ'), detail:l('Toutes les disciplines','جميع الرياضات','ⵎⴰⵕⵕⴰ ⵜⵓⵏⵏⵓⵏⵉⵏ'), icon:'fa-person-running' },
     { id:'plannings', file:'cours-plannings.html', title:l('PLANNINGS','البرامج','ⵉⵖⴰⵡⴰⵙⵏ'), detail:l('Horaires des cours','مواعيد الدروس','ⵉⵙⵔⴰⴳⵏ ⵏ ⵜⵎⵙⵉⵔⵉⵏ'), icon:'fa-calendar-days' },
     { id:'reglements', file:'reglements.html', title:l('RÈGLEMENTS','الأنظمة','ⵉⵍⵓⴳⵏ'), detail:l('Informations pratiques','معلومات عملية','ⵜⴰⵍⵖⵓⵜ ⵜⴰⵎⵙⵙⵉⵡⵍⵜ'), icon:'fa-file-lines' },

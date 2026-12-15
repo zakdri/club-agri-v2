@@ -12,6 +12,8 @@ Later on 2026-12-14, the client requested a site-map footer, removal of the ExpÃ
 
 The client document supplies 8 hectares, more than 10 disciplines, more than 40 years, renovation/inauguration in 2022, four pack names, equipment inventory, children aged 5â€“14 and two weekly sessions. These are client-provided review facts, not independently verified publication claims.
 
+On 2026-12-15, the client approved five temporary sample review cards for later editing. They are explicitly labelled as demonstration text on the site, with no invented member names or claim of verification. Replace them with consented, attributable reviews before production. The connection form is visual-only: it sends no credentials, clears fields on submission, and explains that sign-in is unavailable. The schedule PDF control opens the browser's print/save-as-PDF flow; it is not a downloadable official Club PDF.
+
 No unverified pack benefits, dated events, PDFs, registration or promotions are invented. Motel capacities and meeting-room capacities are omitted until confirmation. The 2026-12-15 flash band links to three evergreen Club stories based on documented facilities and an offers overview; these are not represented as dated news or discount announcements. The client supplied the address and phone number on 2026-12-15.
 
 ## To confirm
