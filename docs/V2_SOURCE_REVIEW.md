@@ -17,3 +17,10 @@ The client approved building secondary V2 pages and asked that the supplied prom
 - No dated event calendar or validated booking platform was supplied. No event dates, booking flow, or fabricated rules are shown.
 - The annual pack price table was transcribed from the pricing poster in slide 10. Pricing must be reconfirmed by the Club before production use; no 2027 promotion is shown without a clear validity period.
 - French, Arabic and Amazigh remain available, as previously requested. Newly visible interface copy has explicit translations rather than French fallback.
+- The new offers page links to the three established packs, not the 2027 discount posters: their period and Club applicability were not verified. The three news stories are undated editorial summaries of documented facilities, not fabricated events. A real sign-in requires an account service; the static preview only explains that member access is forthcoming. No testimonials were supplied, so none were invented.
+
+## Secondary deck cross-check, 2026-12-15
+
+The client's written instructions take precedence over the PowerPoint. Slide 1's five-item navigation, flash news, search, sign-in, and nine quick links are represented in V2. Slides 2 and 9's three current packs have separate React detail sections and a price table. Slides 4–8's infrastructure, service and activity groups are represented without borrowing FOS-Agri branding. The client supplied the Club address, phone and Instagram separately on 2026-12-15.
+
+Still awaiting authoritative inputs: the four actual regulation PDFs and accueil hours (slide 3), per-pack access conditions (slide 2), competition/event dates and booking process (slide 8), and confirmation that slide 12's Padel tariffs and slide 13's 2027 promotions apply to Club AGRI at publication time. The deck mentions motel and meeting-room capacities, but these remain unpublished pending confirmation. No testimonial quotations are supplied.

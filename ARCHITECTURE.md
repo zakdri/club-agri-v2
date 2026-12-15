@@ -4,11 +4,11 @@
 
 Independent static website at `D:\Club Agri`. FOS-Agri is a read-only design reference. Do not edit its site or add the Club link until the client asks after completion.
 
-V2 contains the complete homepage and eight secondary pages after the client's explicit 2026-12-14 approval. The Expériences page was subsequently removed at the client's request. The website remains static and independent of FOS-Agri.
+V2 contains the homepage and twelve secondary pages after the client's approval and later request for news, offers, infrastructure and member-access routes. The Expériences page was removed. The website remains static and independent of FOS-Agri.
 
 ## Technology
 
-All nine pages use React 19.3 following the user's migration request on 2026-10-12. React and React DOM provide shared components, state and hydration; esbuild compiles JSX at build time. HTML files are prerendered build output, not hand-authored page implementations. The output remains static, with no backend, database, registration, payment or booking system. Relative paths support GitHub Pages subdirectory hosting and opening index.html directly. No runtime CDN is required.
+All thirteen pages use React 19.3 following the user's migration request on 2026-10-12. React and React DOM provide shared components, state and hydration; esbuild compiles JSX at build time. HTML files are prerendered build output, not hand-authored page implementations. The output remains static, with no backend, database, registration, payment or booking system. Relative paths support GitHub Pages subdirectory hosting and opening index.html directly. No runtime CDN is required.
 
 ## Files
 
@@ -22,6 +22,10 @@ ecoles-enfants.html         Sports schools
 galerie.html                Photo gallery
 reglements.html             Pending-rules notice
 adhesion.html               Membership information
+infrastructures.html        Outdoor, indoor and other Club spaces
+actualites.html             Three undated editorial Club stories
+offres.html                 Overview of the three packs
+connexion.html              Member-access information, no account backend
 assets/club-data.js          Shared IDs, FR/AR/ZGH content, activity metadata
 src/club.jsx                React homepage and reusable header/footer/page shell
 src/pages/v2-page.jsx       Code-native secondary content and schedule tables
@@ -48,7 +52,7 @@ qa/                         Local verification evidence (ignored by Git)
 
 Each item has one stable ID and explicit French, Arabic and Amazigh labels/content. There are no independent language-specific item arrays and no French translation fallback. Brand and pack names remain unchanged.
 
-The Node build prerenders complete French HTML for every route from the same React component tree used in the browser. React hydrates that tree and updates language/UI state without replacing the page or restarting video elements on language changes. Images, timeline, statistics and all 14 activities remain available without JavaScript on the homepage. The eight V2 secondary pages render through V2Page.
+The Node build prerenders complete French HTML for every route from the same React component tree used in the browser. React hydrates that tree and updates language/UI state without replacing the page or restarting video elements on language changes. Images, timeline, statistics and all 14 activities remain available without JavaScript on the homepage. The twelve V2 secondary pages render through V2Page.
 
 Menu routes, filters, packs, schools and media come from the shared data file. Edit source files, then run `node scripts/build-pages.cjs`; do not hand-edit generated HTML.
 
@@ -66,7 +70,7 @@ White backgrounds, Club green and gold accents. Typography uses Poppins, Tajawal
 
 ## Approval and publication
 
-All pages are noindex during review. The user requested a GitHub Pages client preview and confirmed permission to publish the current photos/videos on 2026-10-12. Only generated HTML and required assets enter the Pages deployment artifact. No external registration or invented prices/documents. Actualities are absent until real entries are provided. V2 secondary pages contain code-native draft content after explicit approval. Contact information, future legal pages and Arabic/Amazigh translations still require review before a final production release.
+All pages are noindex during review. The user requested a GitHub Pages client preview and confirmed permission to publish the current photos/videos on 2026-10-12. Only generated HTML and required assets enter the Pages deployment artifact. No external registration or invented prices/documents. The three news stories are undated editorial summaries of documented Club spaces, not invented events. V2 secondary pages contain code-native draft content after explicit approval. Additional contacts, future legal pages and Arabic/Amazigh translations still require review before a final production release.
 
 The V2 preview is maintained in the separate public repository `zakdri/club-agri-v2` and published at `https://zakdri.github.io/club-agri-v2/`. The original V1 repository and preview remain independent and unchanged. Future preview work should be committed and pushed from the V2 working branch.
 
@@ -74,7 +78,7 @@ The V2 preview is maintained in the separate public repository `zakdri/club-agri
 
 `npm ci` installs the three approved packages using the lockfile.
 
-`node scripts/build-pages.cjs` generates the nine pages and bundles the React homepage. `npm run build` invokes it.
+`node scripts/build-pages.cjs` generates the thirteen pages and bundles the React site. `npm run build` invokes it.
 
 `node scripts/serve.cjs 4180` starts an optional localhost preview. The site also opens directly using index.html; no server is necessary for normal use.
 

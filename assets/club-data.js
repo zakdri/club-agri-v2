@@ -6,24 +6,24 @@
     { id: 'club', file: 'le-club.html', label: l('Le Club', 'النادي', 'ⴰⵏⴰⴷⵉ') },
     { id: 'packs', file: 'packs.html', label: l('Nos Packs', 'باقاتنا', 'ⵜⵉⴽⵎⵎⵉⵍⵉⵏ ⵏⵏⵖ') },
     { id: 'services', file: 'prestations.html', label: l('Prestations', 'الخدمات', 'ⵜⵉⵎⵙⵙⵓⵔⵉⵏ') },
+    { id: 'infrastructures', file: 'infrastructures.html', label: l('Infrastructures', 'البنيات التحتية', 'ⵉⴷⵖⴰⵔⵏ') },
     { id: 'schedules', file: 'cours-plannings.html', label: l('Cours et plannings', 'الدروس والبرامج', 'ⵜⵉⵎⵙⵉⵔⵉⵏ ⴷ ⵉⵖⴰⵡⴰⵙⵏ') },
     { id: 'children', file: 'ecoles-enfants.html', label: l('Écoles & Enfants', 'المدارس والأطفال', 'ⵜⵉⵏⵎⵍ ⴷ ⵉⴼⵔⴰⵅⵏ') },
     { id: 'gallery', file: 'galerie.html', label: l('Galerie', 'معرض الصور', 'ⴰⵙⴽⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ') },
     { id: 'rules', file: 'reglements.html', label: l('Règlements', 'الأنظمة', 'ⵉⵍⵓⴳⵏ') },
-    { id: 'membership', file: 'adhesion.html', label: l('Adhésion', 'الانخراط', 'ⴰⵎⵓⵏ') }
+    { id: 'membership', file: 'adhesion.html', label: l('Adhésion', 'الانخراط', 'ⴰⵎⵓⵏ') },
+    { id: 'news', file: 'actualites.html', label: l('Actualités', 'الأخبار', 'ⵉⵏⵖⵎⵉⵙⵏ') },
+    { id: 'offers', file: 'offres.html', label: l('Offres', 'العروض', 'ⵜⵉⵙⵉⵡⵉⵏ') },
+    { id: 'login', file: 'connexion.html', label: l('Connexion', 'تسجيل الدخول', 'ⴰⴽⵛⵓⵎ') }
   ];
   const mainMenu = [
-    { id: 'packs', file: 'packs.html', label: l('PACKS', 'الباقات', 'ⵜⵉⴽⵎⵎⵉⵍⵉⵏ'), children: [
-      { id: 'fitness', file: 'packs.html', label: l('Pack Fitness', 'باقة اللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵜⴷⵓⵙⵉ') },
-      { id: 'aqua', file: 'packs.html', label: l('Pack Aqua', 'باقة الأنشطة المائية', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ') },
-      { id: 'aqua-fitness', file: 'packs.html', label: l('Pack Aqua & Fitness', 'باقة الماء واللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ ⴷ ⵜⴷⵓⵙⵉ') },
-      { id: 'tarifs', file: 'packs.html', label: l('Tarifs', 'الأسعار', 'ⵜⵉⵎⵣⵔⵉⵏ') }
+    { id: 'home', file: 'index.html', label: l('ACCUEIL', 'الرئيسية', 'ⴰⵙⵏⵓⴱⴳ'), children: [] },
+    { id: 'infrastructures', file: 'infrastructures.html', label: l('INFRASTRUCTURES', 'البنيات التحتية', 'ⵉⴷⵖⴰⵔⵏ'), children: [
+      { id: 'outdoor', file: 'infrastructures.html#outdoor', label: l('Sports de plein air', 'رياضات الهواء الطلق', 'ⵜⵓⵏⵏⵓⵏⵉⵏ ⴳ ⵓⴳⴰⵎⴰ') },
+      { id: 'indoor', file: 'infrastructures.html#indoor', label: l('Espaces intérieurs', 'الفضاءات الداخلية', 'ⵉⴷⵖⴰⵔⵏ ⵏ ⴷⴰⵅⵍ') },
+      { id: 'other', file: 'infrastructures.html#other', label: l('Autres équipements', 'تجهيزات أخرى', 'ⵉⵎⴰⵙⵙⵏ ⵏⵏⵉⴹⵏ') }
     ] },
-    { id: 'infrastructures', file: 'prestations.html', label: l('INFRASTRUCTURES', 'البنيات التحتية', 'ⵉⴷⵖⴰⵔⵏ'), children: [
-      { id: 'outdoor', file: 'index.html#activites', label: l('Sports de plein air', 'رياضات الهواء الطلق', 'ⵜⵓⵏⵏⵓⵏⵉⵏ ⴳ ⵓⴳⴰⵎⴰ') },
-      { id: 'indoor', file: 'index.html#activites', label: l('Espaces intérieurs', 'الفضاءات الداخلية', 'ⵉⴷⵖⴰⵔⵏ ⵏ ⴷⴰⵅⵍ') },
-      { id: 'other', file: 'prestations.html', label: l('Autres équipements', 'تجهيزات أخرى', 'ⵉⵎⴰⵙⵙⵏ ⵏⵏⵉⴹⵏ') }
-    ] },
+    { id: 'services', file: 'prestations.html', label: l('SERVICES', 'الخدمات', 'ⵜⵉⵎⵙⵙⵓⵔⵉⵏ'), children: [] },
     { id: 'activities', file: 'index.html#activites', label: l('ACTIVITÉS', 'الأنشطة', 'ⵜⵉⵔⵎⵉⵜⵉⵏ'), children: [
       { id: 'tennis', file: 'index.html#activites', label: l('Tennis', 'التنس', 'ⵜⵉⵏⵉⵙ') },
       { id: 'padel', file: 'index.html#activites', label: l('Padel', 'البادل', 'ⴱⴰⴷⵍ') },
@@ -32,16 +32,24 @@
       { id: 'fitness', file: 'index.html#activites', label: l('Fitness et spinning', 'اللياقة والسبينينغ', 'ⵜⴰⴷⵓⵙⵉ ⴷ ⵙⴱⵉⵏⵉⵏⴳ') },
       { id: 'aqua-fitness', file: 'index.html#activites', label: l('Aqua-fitness', 'اللياقة المائية', 'ⵜⴰⴷⵓⵙⵉ ⵏ ⵡⴰⵎⴰⵏ') },
       { id: 'schools', file: 'ecoles-enfants.html', label: l('Écoles', 'المدارس', 'ⵜⵉⵏⵎⵍ') }
+    ] },
+    { id: 'packs', file: 'packs.html', label: l('PACKS', 'الباقات', 'ⵜⵉⴽⵎⵎⵉⵍⵉⵏ'), children: [
+      { id: 'fitness', file: 'packs.html#pack-fitness', label: l('Pack Fitness', 'باقة اللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵜⴷⵓⵙⵉ') },
+      { id: 'aqua', file: 'packs.html#pack-aqua', label: l('Pack Aqua', 'باقة الأنشطة المائية', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ') },
+      { id: 'aqua-fitness', file: 'packs.html#pack-aqua-fitness', label: l('Pack Aqua & Fitness', 'باقة الماء واللياقة', 'ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ ⴷ ⵜⴷⵓⵙⵉ') },
+      { id: 'tarifs', file: 'packs.html#tarifs', label: l('Tarifs', 'الأسعار', 'ⵜⵉⵎⵣⵔⵉⵏ') }
     ] }
   ];
   const footerMap = [
     { id: 'services', file: 'prestations.html', label: l('SERVICES', 'الخدمات', 'ⵜⵉⵎⵙⵙⵓⵔⵉⵏ') },
+    { id: 'infrastructures', file: 'infrastructures.html', label: l('INFRASTRUCTURES', 'البنيات التحتية', 'ⵉⴷⵖⴰⵔⵏ') },
     { id: 'tarifs', file: 'packs.html', label: l('TARIFS', 'الأسعار', 'ⵜⵉⵎⵣⵔⵉⵏ') },
     { id: 'infos', file: 'index.html#informations-pratiques', label: l('INFOS PRATIQUES', 'معلومات عملية', 'ⵜⴰⵍⵖⵓⵜ ⵜⴰⵎⵙⵙⵉⵡⵍⵜ') },
     { id: 'schools', file: 'ecoles-enfants.html', label: l('ÉCOLES', 'المدارس', 'ⵜⵉⵏⵎⵍ') },
     { id: 'schedules', file: 'cours-plannings.html', label: l('PLANNINGS', 'البرامج', 'ⵉⵖⴰⵡⴰⵙⵏ') },
     { id: 'rules', file: 'reglements.html', label: l('RÈGLEMENTS', 'الأنظمة', 'ⵉⵍⵓⴳⵏ') },
-    { id: 'news', label: l('ACTUALITÉS', 'الأخبار', 'ⵉⵏⵖⵎⵉⵙⵏ') },
+    { id: 'news', file: 'actualites.html', label: l('ACTUALITÉS', 'الأخبار', 'ⵉⵏⵖⵎⵉⵙⵏ') },
+    { id: 'offers', file: 'offres.html', label: l('OFFRES', 'العروض', 'ⵜⵉⵙⵉⵡⵉⵏ') },
     { id: 'gallery', file: 'galerie.html', label: l('GALERIE', 'معرض الصور', 'ⴰⵙⴽⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ') },
     { id: 'club', file: 'le-club.html', label: l('LE CLUB', 'النادي', 'ⴰⵏⴰⴷⵉ') },
     { id: 'contact', file: 'index.html#informations-pratiques', label: l('CONTACT', 'الاتصال', 'ⴰⵎⵢⴰⵡⴰⴹ') },
@@ -62,13 +70,16 @@
     noResults: l('Aucun résultat', 'لا توجد نتائج', 'ⵓⵔ ⵉⵍⵍⵉ ⵓⴼⴰⵢ'),
     login: l('SE CONNECTER', 'تسجيل الدخول', 'ⴰⵙⴽⵛⵎ'),
     loginPending: l('Espace adhérent à venir.', 'فضاء المنخرطين قريباً.', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ ⴰⴷ ⵢⴰⵙ.'),
+    flashNews: l('FLASH ACTUALITÉS', 'أخبار النادي', 'ⵉⵏⵖⵎⵉⵙⵏ ⵏ ⵓⵏⴰⴷⵉ'),
+    quickAccess: l('ACCÈS RAPIDES', 'روابط سريعة', 'ⵉⵙⵖⵡⴰⵏ ⵉⵎⵖⵍⴰⵏ'),
     joinClub: l('Rejoindre le club', 'الانضمام إلى النادي', 'ⴰⵎⵓⵏ ⵖⵔ ⵓⵏⴰⴷⵉ'),
     siteMap: l('Plan du site', 'خريطة الموقع', 'ⴰⵖⴰⵡⴰⵙ ⵏ ⵓⵙⵎⵍ'),
     contact: l('Contact', 'اتصل بنا', 'ⴰⵎⵢⴰⵡⴰⴹ'),
     pending: l('à venir', 'قريباً', 'ⴰⴷ ⵢⴰⵙ'),
-    addressPending: l('Rabat, Maroc · adresse à confirmer', 'الرباط، المغرب · العنوان في انتظار التأكيد', 'ⵕⵕⴱⴰⵟ، ⵍⵎⵖⵔⵉⴱ · ⵜⴰⵏⵙⴰ ⴰⴷ ⵜⵜⵓⵙⵏⵜⴰ'),
+    addressPending: l("Club de l'Agriculture, Belarbi El Alaoui, Av Abderrahim Bouabid, Rabat", "نادي الفلاحة، بلعربي العلوي، شارع عبد الرحيم بوعبيد، الرباط", "ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ، Belarbi El Alaoui، Av Abderrahim Bouabid، ⵕⵕⴱⴰⵟ"),
     phonePending: l('Numéro à confirmer', 'الرقم في انتظار التأكيد', 'ⵓⵟⵟⵓⵏ ⴰⴷ ⵉⵜⵜⵓⵙⵏⵜⴰ'),
     socials: l('Réseaux sociaux', 'شبكات التواصل', 'ⵉⵥⴹⵡⴰⵏ ⵉⵏⴰⵎⵓⵏⵏ'),
+    instagramLabel: l("Instagram du Club de l'Agriculture", 'إنستغرام نادي الفلاحة', 'Instagram ⵏ ⵓⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ'),
     socialsPending: l('Liens officiels à confirmer', 'الروابط الرسمية في انتظار التأكيد', 'ⵉⵙⵖⵡⴰⵏ ⵓⵏⵚⵉⴱⵏ ⴰⴷ ⵜⵜⵓⵙⵏⵜⴰⵏ'),
     memberSpace: l('Espace adhérent', 'فضاء المنخرطين', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ'),
     pauseVideo: l('Mettre la vidéo en pause', 'إيقاف الفيديو مؤقتًا', 'ⵙⴱⴷⴷ ⴰⵙⴼⵉⵍⵎ'),
@@ -131,6 +142,22 @@
     top: l('Retour en haut', 'العودة إلى الأعلى', 'ⵓⵖⵓⵍ ⵖⵔ ⵓⴼⵍⵍⴰ'),
     description: l('Découvrez le Club de l’Agriculture à Rabat : sport, bien-être, écoles sportives et moments en famille.', 'اكتشفوا نادي الفلاحة بالرباط: رياضة ورفاهية ومدارس رياضية ولحظات مع العائلة.', 'ⵙⵙⵏⴰⵜ ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ ⴳ ⵕⵕⴱⴰⵟ: ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵙⵓⵏⴼⵓ ⴷ ⵜⵡⴰⵛⵓⵏⵜ.')
   };
+  const news = [
+    { id: 'espaces', icon: 'fa-tree', title: l('Un Club pour bouger et se retrouver', 'نادٍ للحركة واللقاء', 'ⴰⵏⴰⴷⵉ ⵉ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ'), body: l('Au cœur de Rabat, le Club réunit espaces de sport, de détente et de rencontre sur huit hectares.', 'في قلب الرباط، يجمع النادي فضاءات الرياضة والاسترخاء واللقاء على مساحة ثمانية هكتارات.', 'ⴳ ⵡⵓⵍ ⵏ ⵕⵕⴱⴰⵟ، ⵉⵎⵓⵏ ⵓⵏⴰⴷⵉ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵙⵓⵏⴼⵓ ⴳ 8 ⵏ ⵀⵉⴽⵜⴰⵕⵏ.') },
+    { id: 'activites', icon: 'fa-person-running', title: l('Des activités pour chaque envie', 'أنشطة لكل رغبة', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵉ ⴽⵓ ⵢⴰⵏ'), body: l('Tennis, padel, natation, fitness et bien d’autres disciplines composent les univers du Club.', 'التنس والبادل والسباحة واللياقة وغيرها من الرياضات تشكل عوالم النادي.', 'ⵜⵉⵏⵉⵙ، ⴱⴰⴷⵍ، ⴰⵙⵙⵓⵙ ⴷ ⵜⴷⵓⵙⵉ ⴷ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏⵏⵉⴹⵏ ⵜⵜⵉⴳⵏⵜ ⵉⵎⴰⴹⴰⵍⵏ ⵏ ⵓⵏⴰⴷⵉ.') },
+    { id: 'ecoles', icon: 'fa-child-reaching', title: l('Grandir par le sport', 'النمو عبر الرياضة', 'ⴰⴳⵎⵓ ⵙ ⵜⵓⵏⵏⵓⵏⵜ'), body: l('Les écoles de football, de natation et de tennis invitent les enfants à apprendre et à jouer ensemble.', 'تدعو مدارس كرة القدم والسباحة والتنس الأطفال إلى التعلم واللعب معاً.', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⴽⵓⵔⵜ ⴷ ⵓⵙⵙⵓⵙ ⴷ ⵜⵉⵏⵉⵙ ⵜⵜⴰⵡⵙⵏⵜ ⵉⴼⵔⴰⵅⵏ ⴰⴷ ⵍⵎⴷⵏ ⴷ ⴰⴷ ⵓⵔⴰⵔⵏ.') }
+  ];
+  const quickLinks = [
+    { id:'packs', file:'packs.html', title:l('PACKS','الباقات','ⵜⵉⴽⵎⵎⵉⵍⵉⵏ'), detail:l('Avantages & formules','المزايا والباقات','ⵜⵉⵡⵉⵙⵉⵏ ⴷ ⵜⴽⵎⵎⵉⵍⵉⵏ'), icon:'fa-layer-group' },
+    { id:'tarifs', file:'packs.html#tarifs', title:l('TARIFS','الأسعار','ⵜⵉⵎⵣⵔⵉⵏ'), detail:l('Grilles à consulter','جداول الأسعار','ⵜⵉⴼⵍⵡⵉⵏ ⵏ ⵜⵎⵣⵔⵉⵏ'), icon:'fa-table-list' },
+    { id:'activites', file:'index.html#activites', title:l('ACTIVITÉS','الأنشطة','ⵜⵉⵔⵎⵉⵜⵉⵏ'), detail:l('Toutes les disciplines','جميع الرياضات','ⵎⴰⵕⵕⴰ ⵜⵓⵏⵏⵓⵏⵉⵏ'), icon:'fa-person-running' },
+    { id:'plannings', file:'cours-plannings.html', title:l('PLANNINGS','البرامج','ⵉⵖⴰⵡⴰⵙⵏ'), detail:l('Horaires des cours','مواعيد الدروس','ⵉⵙⵔⴰⴳⵏ ⵏ ⵜⵎⵙⵉⵔⵉⵏ'), icon:'fa-calendar-days' },
+    { id:'reglements', file:'reglements.html', title:l('RÈGLEMENTS','الأنظمة','ⵉⵍⵓⴳⵏ'), detail:l('Informations pratiques','معلومات عملية','ⵜⴰⵍⵖⵓⵜ ⵜⴰⵎⵙⵙⵉⵡⵍⵜ'), icon:'fa-file-lines' },
+    { id:'services', file:'prestations.html', title:l('SERVICES','الخدمات','ⵜⵉⵎⵙⵙⵓⵔⵉⵏ'), detail:l('Confort & prestations','الراحة والخدمات','ⴰⵙⵓⵏⴼⵓ ⴷ ⵜⵎⵙⵙⵓⵔⵉⵏ'), icon:'fa-spa' },
+    { id:'ecoles', file:'ecoles-enfants.html', title:l('ÉCOLES','المدارس','ⵜⵉⵏⵎⵍ'), detail:l('Formation & encadrement','التكوين والتأطير','ⴰⵙⵙⵍⵎⴷ ⴷ ⵓⵙⴱⴷⴷ'), icon:'fa-child-reaching' },
+    { id:'infrastructures', file:'infrastructures.html', title:l('INFRASTRUCTURES','البنيات التحتية','ⵉⴷⵖⴰⵔⵏ'), detail:l('Espaces & équipements','الفضاءات والتجهيزات','ⵉⴷⵖⴰⵔⵏ ⴷ ⵉⵎⴰⵙⵙⵏ'), icon:'fa-building' },
+    { id:'adhesion', file:'adhesion.html', title:l('ADHÉSION','الانخراط','ⴰⵎⵓⵏ'), detail:l("Comment s'inscrire",'كيفية الانخراط','ⵎⴰⵎⴽ ⴰⵙⵙⵊⵍ'), icon:'fa-user-plus' }
+  ];
   const stats = [
     { value: '8', unit: l('hectares', 'هكتارات', 'ⵀⵉⴽⵜⴰⵕⵏ'), label: l('de nature et de vie', 'من الطبيعة والحياة', 'ⵏ ⵓⴳⴰⵎⴰ ⴷ ⵜⵓⴷⵔⵜ') },
     { value: '10+', unit: l('disciplines', 'رياضات', 'ⵜⵓⵏⵏⵓⵏⵉⵏ'), label: l('pour trouver votre rythme', 'لتجدوا إيقاعكم', 'ⵉ ⵓⴼⴰ ⵏ ⵓⵙⵓⵔⵙ ⵏⵏⵓⵏ') },
@@ -180,5 +207,5 @@
     l('Se renseigner sur les conditions', 'الاستفسار عن الشروط', 'ⴰⵙⵇⵙⵉ ⵖⴼ ⵜⵉⵡⵜⵜⴰⵙ'),
     l('Préparer son inscription', 'الاستعداد للتسجيل', 'ⴰⵙⵡⵊⴷ ⵏ ⵓⵙⵙⵊⵍ')
   ];
-  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, schools, gallery, steps, languages: ['fr','ar','zgh'] };
+  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, schools, gallery, steps, news, quickLinks, languages: ['fr','ar','zgh'] };
 })(globalThis);
