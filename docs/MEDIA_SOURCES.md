@@ -32,6 +32,8 @@ The user explicitly supplied these clips and requested these placements. The ori
 
 ## Review photography
 
+The footer's FOS-Agri emblem at `assets/logo/fos-agri.png` was retrieved from the exact logo URL supplied by the client on 2026-12-15 (`https://srv1451411.hstgr.cloud/assets/images/logo.png`). The footer links to `https://fos-agri.ma/` as expressly requested; no FOS-Agri site files are modified.
+
 Local review photography comes from A+E Magazine's article about the renovation of the actual Club de l'Agriculture in Rabat:
 
 https://aemagazine.ma/reamenagement-du-projet-club-dagriculture-a-rabat-aziza-lahrech-architecte/

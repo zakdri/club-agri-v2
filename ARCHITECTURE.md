@@ -15,16 +15,16 @@ All thirteen pages use React 19.3 following the user's migration request on 2026
 ```text
 index.html                  Generated complete homepage
 le-club.html                Club overview
-packs.html                  Three packs and annual price table
+packs.html                  Three packs, source benefits and annual prices
 prestations.html            Services
-cours-plannings.html        Code-native weekly timetables
+cours-plannings.html        Code-native weekly timetables and branded PDF
 ecoles-enfants.html         Sports schools
 galerie.html                Photo gallery
 reglements.html             Pending-rules notice
 adhesion.html               Membership information
 infrastructures.html        Outdoor, indoor and other Club spaces
 actualites.html             Three undated editorial Club stories
-offres.html                 Overview of the three packs
+offres.html                 Three source-based offers (including 2027 announcement)
 connexion.html              Member-access information, no account backend
 assets/club-data.js          Shared IDs, FR/AR/ZGH content, activity metadata
 src/club.jsx                React homepage and reusable header/footer/page shell
@@ -41,6 +41,7 @@ assets/club-app.js           Retired reference behavior, not built or deployed
 assets/club-styles.css       Independent responsive visual system
 assets/images/              Local photographs, documented provenance
 scripts/build-pages.cjs     React prerender, bundle and static HTML generation
+scripts/build-schedule-pdf.cjs  Headless print of the shared timetable to PDF
 scripts/serve.cjs           Local preview only; not a production backend
 docs/CONTENT_REVIEW.md      Missing data and editorial/translation validation
 docs/MEDIA_SOURCES.md       Photo origin and publication requirements

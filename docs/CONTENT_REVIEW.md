@@ -12,18 +12,18 @@ Later on 2026-12-14, the client requested a site-map footer, removal of the ExpÃ
 
 The client document supplies 8 hectares, more than 10 disciplines, more than 40 years, renovation/inauguration in 2022, four pack names, equipment inventory, children aged 5â€“14 and two weekly sessions. These are client-provided review facts, not independently verified publication claims.
 
-On 2026-12-15, the client approved five temporary sample review cards for later editing. They are explicitly labelled as demonstration text on the site, with no invented member names or claim of verification. Replace them with consented, attributable reviews before production. The connection form is visual-only: it sends no credentials, clears fields on submission, and explains that sign-in is unavailable. The schedule PDF control opens the browser's print/save-as-PDF flow; it is not a downloadable official Club PDF.
+On 2026-12-15, the client approved five temporary sample review cards with Moroccan first names for later editing. A short note marks them provisional; they must be replaced with consented, attributable reviews before production. The connection form is visual-only: it sends no credentials, clears fields on submission, and explains that sign-in is unavailable. The schedule control downloads a site-generated, four-page PDF with the Club logo, based on the same timetable data as the webpage; it is not an official Club-issued source PDF.
 
-No unverified pack benefits, dated events, PDFs, registration or promotions are invented. Motel capacities and meeting-room capacities are omitted until confirmation. The 2026-12-15 flash band links to three evergreen Club stories based on documented facilities and an offers overview; these are not represented as dated news or discount announcements. The client supplied the address and phone number on 2026-12-15.
+The eight client-provided screenshots on 2026-12-15 supply pack benefits, entrance fees, age restrictions, annual rates, service capacities, Padel rates, provisional Spinning times and the 2027 promotion. These are now transcribed on V2 and must be validated before production. The promotion is presented as announced for 2027, not active today. The flash band links to three undated articles and three source-based offers. The client supplied the address and phone number separately. The FOS-Agri footer affiliation and link were explicitly requested by the client; the separate FOS website remains untouched.
 
 ## To confirm
 
 - Homepage content, palette and layout.
 - Official Club logo and permission to use published photos or replacement original media.
-- Age/frequency of each children's school and equipment availability/access rules.
-- Pack advantages, eligibility, fees and actual PDF documents.
+- Age/frequency of each children's school and equipment availability/access rules not present in the new posters.
+- Validation of transcribed pack benefits, eligibility, entrance fees, annual prices, Padel tariffs and 2027 promotion terms.
 - Any additional contact numbers, opening times, social links and legal information.
 - French copy and professional Arabic/Amazigh linguistic review.
 - Public use rights and Club authenticity of the two supplied videos (integrated in the hero and packs section on 2026-10-12).
 
-All pages remain noindex. No link is added to the FOS-Agri site yet.
+All pages remain noindex. The preview footer links to FOS-Agri at the client's request; no FOS page was edited.

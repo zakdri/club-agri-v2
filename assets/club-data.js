@@ -121,7 +121,9 @@
     removePack: l('Retirer le pack sélectionné', 'إلغاء اختيار الباقة', 'ⴽⴽⵙ ⵜⴰⴽⵎⵎⵉⵍⵜ ⵉⵜⵜⵓⴼⵔⵏⵏ'),
     schoolsKicker: l('Grandir par le sport', 'النمو بالرياضة', 'ⴰⴳⵎⵓ ⵙ ⵜⵓⵏⵏⵓⵏⵜ'),
     schoolsTitle: l('Les petites passions font les grands moments.', 'شغف صغير، ولحظات كبيرة.', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵉⵎⵥⵥⵢⴰⵏⵏ ⵜⵜⴰⴽⴽⴰⵏⵜ ⵜⵉⵡⵏⴰⴷⵉⵏ ⵉⵎⵇⵇⵓⵔⵏ.'),
-    schoolsIntro: l('Football, natation et tennis : les écoles sportives du Club invitent les enfants à découvrir le plaisir d’apprendre et de jouer ensemble.', 'كرة القدم والسباحة والتنس: تدعو مدارس النادي الرياضية الأطفال لاكتشاف متعة التعلم واللعب معًا.', 'ⵜⴰⴽⵓⵔⵜ، ⴰⵙⵙⵓⵙ ⴷ ⵜⵉⵏⵉⵙ: ⵜⵉⵏⵎⵍ ⵏ ⵓⵏⴰⴷⵉ ⵜⵜⴰⵡⵙⵏⵜ ⵉⴼⵔⴰⵅⵏ ⴰⴷ ⵍⵎⴷⵏ ⴷ ⴰⴷ ⵓⵔⴰⵔⵏ ⵉⵎⵓⵏⵏ.'),
+    schoolsIntro: l('Football, natation, tennis et padel : quatre écoles pour découvrir le sport et progresser ensemble.', 'كرة القدم والسباحة والتنس والبادل: أربع مدارس لاكتشاف الرياضة والتقدم معاً.', 'ⵜⴰⴽⵓⵔⵜ، ⴰⵙⵙⵓⵙ، ⵜⵉⵏⵉⵙ ⴷ ⴱⴰⴷⵍ: ⴽⴽⵓⵥ ⵏ ⵜⵉⵏⵎⵍ ⵉ ⵓⵍⵎⵎⵓⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ.'),
+    schoolsCount: l('4 écoles sportives', '4 مدارس رياضية', '4 ⵏ ⵜⵉⵏⵎⵍ ⵏ ⵜⵓⵏⵏⵓⵏⵜ'),
+    schoolsDetails: l('Programmes et inscriptions à l’accueil', 'البرامج والتسجيل لدى الاستقبال', 'ⵉⵖⴰⵡⴰⵙⵏ ⴷ ⵓⵙⵙⵊⵍ ⴳ ⵜⵉⴳⵎⵎⵉ'),
     age: l('5 à 14 ans', 'من 5 إلى 14 سنة', 'ⵙⴳ 5 ⴰⵔ 14 ⵏ ⵉⵙⴳⴳⵯⴰⵙⵏ'),
     sessions: l('2 séances par semaine', 'حصتان في الأسبوع', '2 ⵏ ⵜⵎⵙⵉⵔⵉⵏ ⴳ ⵉⵎⴰⵍⴰⵙⵙ'),
     galleryKicker: l('En images', 'بالصور', 'ⵙ ⵜⵡⵍⴰⴼⵉⵏ'),
@@ -139,13 +141,15 @@
     footerIntro: l('Sport, nature et convivialité au cœur de Rabat.', 'الرياضة والطبيعة واللقاء في قلب الرباط.', 'ⵜⵓⵏⵏⵓⵏⵜ، ⴰⴳⴰⵎⴰ ⴷ ⵓⵎⵓⵏ ⴳ ⵡⵓⵍ ⵏ ⵕⵕⴱⴰⵟ.'),
     quickLinks: l('Explorer le Club', 'استكشاف النادي', 'ⵙⵙⵏ ⴰⵏⴰⴷⵉ'),
     filiation: l('Club AGRI · Rabat', 'Club AGRI · الرباط', 'Club AGRI · ⵕⵕⴱⴰⵟ'),
+    quickMore: l('Voir tous les accès', 'عرض جميع الروابط', 'ⵙⴽⵏ ⵎⴰⵕⵕⴰ ⵉⴱⵔⵉⴷⵏ'),
+    quickLess: l('Voir moins', 'عرض أقل', 'ⵙⵏⵇⵙ'),
     top: l('Retour en haut', 'العودة إلى الأعلى', 'ⵓⵖⵓⵍ ⵖⵔ ⵓⴼⵍⵍⴰ'),
     description: l('Découvrez le Club de l’Agriculture à Rabat : sport, bien-être, écoles sportives et moments en famille.', 'اكتشفوا نادي الفلاحة بالرباط: رياضة ورفاهية ومدارس رياضية ولحظات مع العائلة.', 'ⵙⵙⵏⴰⵜ ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ ⴳ ⵕⵕⴱⴰⵟ: ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵙⵓⵏⴼⵓ ⴷ ⵜⵡⴰⵛⵓⵏⵜ.')
   };
   const news = [
-    { id: 'espaces', icon: 'fa-tree', title: l('Un Club pour bouger et se retrouver', 'نادٍ للحركة واللقاء', 'ⴰⵏⴰⴷⵉ ⵉ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ'), body: l('Au cœur de Rabat, le Club réunit espaces de sport, de détente et de rencontre sur huit hectares.', 'في قلب الرباط، يجمع النادي فضاءات الرياضة والاسترخاء واللقاء على مساحة ثمانية هكتارات.', 'ⴳ ⵡⵓⵍ ⵏ ⵕⵕⴱⴰⵟ، ⵉⵎⵓⵏ ⵓⵏⴰⴷⵉ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵙⵓⵏⴼⵓ ⴳ 8 ⵏ ⵀⵉⴽⵜⴰⵕⵏ.') },
-    { id: 'activites', icon: 'fa-person-running', title: l('Des activités pour chaque envie', 'أنشطة لكل رغبة', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵉ ⴽⵓ ⵢⴰⵏ'), body: l('Tennis, padel, natation, fitness et bien d’autres disciplines composent les univers du Club.', 'التنس والبادل والسباحة واللياقة وغيرها من الرياضات تشكل عوالم النادي.', 'ⵜⵉⵏⵉⵙ، ⴱⴰⴷⵍ، ⴰⵙⵙⵓⵙ ⴷ ⵜⴷⵓⵙⵉ ⴷ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏⵏⵉⴹⵏ ⵜⵜⵉⴳⵏⵜ ⵉⵎⴰⴹⴰⵍⵏ ⵏ ⵓⵏⴰⴷⵉ.') },
-    { id: 'ecoles', icon: 'fa-child-reaching', title: l('Grandir par le sport', 'النمو عبر الرياضة', 'ⴰⴳⵎⵓ ⵙ ⵜⵓⵏⵏⵓⵏⵜ'), body: l('Les écoles de football, de natation et de tennis invitent les enfants à apprendre et à jouer ensemble.', 'تدعو مدارس كرة القدم والسباحة والتنس الأطفال إلى التعلم واللعب معاً.', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⴽⵓⵔⵜ ⴷ ⵓⵙⵙⵓⵙ ⴷ ⵜⵉⵏⵉⵙ ⵜⵜⴰⵡⵙⵏⵜ ⵉⴼⵔⴰⵅⵏ ⴰⴷ ⵍⵎⴷⵏ ⴷ ⴰⴷ ⵓⵔⴰⵔⵏ.') }
+    { id: 'espaces', icon: 'fa-tree', image: 'club-entrance.webp', title: l('Un Club pour bouger et se retrouver', 'نادٍ للحركة واللقاء', 'ⴰⵏⴰⴷⵉ ⵉ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ'), body: l('Au cœur de Rabat, le Club réunit espaces de sport, de détente et de rencontre sur huit hectares.', 'في قلب الرباط، يجمع النادي فضاءات الرياضة والاسترخاء واللقاء على مساحة ثمانية هكتارات.', 'ⴳ ⵡⵓⵍ ⵏ ⵕⵕⴱⴰⵟ، ⵉⵎⵓⵏ ⵓⵏⴰⴷⵉ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵙⵓⵏⴼⵓ ⴳ 8 ⵏ ⵀⵉⴽⵜⴰⵕⵏ.'), detail: l('Entre courts, bassins et espaces verts, chacun peut trouver son rythme. Le Club rassemble sport, repos et rencontres au même endroit.', 'بين الملاعب والمسابح والمساحات الخضراء يجد كل شخص إيقاعه. يجمع النادي الرياضة والراحة واللقاء في مكان واحد.', 'ⴳⵔ ⵉⵏⵔⴰⵔⵏ ⴷ ⵉⵎⵙⵙⵓⵙⵏ ⴷ ⵉⴷⵖⴰⵔⵏ ⵉⵣⴳⵣⴰⵡⵏ، ⵉⵍⵍⴰ ⵓⴷⵖⴰⵔ ⵉ ⴽⵓ ⵢⴰⵏ.') },
+    { id: 'activites', icon: 'fa-person-running', image: 'activity-padel-v2.webp', title: l('Des activités pour chaque envie', 'أنشطة لكل رغبة', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵉ ⴽⵓ ⵢⴰⵏ'), body: l('Tennis, padel, natation, fitness et bien d’autres disciplines composent les univers du Club.', 'التنس والبادل والسباحة واللياقة وغيرها من الرياضات تشكل عوالم النادي.', 'ⵜⵉⵏⵉⵙ، ⴱⴰⴷⵍ، ⴰⵙⵙⵓⵙ ⴷ ⵜⴷⵓⵙⵉ ⴷ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏⵏⵉⴹⵏ ⵜⵜⵉⴳⵏⵜ ⵉⵎⴰⴹⴰⵍⵏ ⵏ ⵓⵏⴰⴷⵉ.'), detail: l('La pratique s’étend des terrains de plein air à la piscine couverte et à la salle de fitness. Consultez les plannings pour choisir vos créneaux.', 'تمتد الممارسة من الملاعب الخارجية إلى المسبح المغطى وقاعة اللياقة. اطلعوا على البرامج لاختيار الأوقات.', 'ⵜⵓⵏⵏⵓⵏⵜ ⴳ ⵉⵏⵔⴰⵔⵏ ⴷ ⵓⵎⵙⵙⵓⵙ ⴷ ⵓⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ.') },
+    { id: 'ecoles', icon: 'fa-child-reaching', image: 'activity-football-v2.webp', title: l('Grandir par le sport', 'النمو عبر الرياضة', 'ⴰⴳⵎⵓ ⵙ ⵜⵓⵏⵏⵓⵏⵜ'), body: l('Les écoles de football, de natation, de tennis et de padel invitent les enfants à apprendre et à jouer ensemble.', 'تدعو مدارس كرة القدم والسباحة والتنس والبادل الأطفال إلى التعلم واللعب معاً.', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⴽⵓⵔⵜ ⴷ ⵓⵙⵙⵓⵙ ⴷ ⵜⵉⵏⵉⵙ ⴷ ⴱⴰⴷⵍ ⵜⵜⴰⵡⵙⵏⵜ ⵉⴼⵔⴰⵅⵏ.'), detail: l('Quatre écoles sportives sont présentées dans la structuration du Club. Les programmes et conditions d’inscription sont à demander à l’accueil.', 'تُعرض أربع مدارس رياضية ضمن هيكلة النادي. يمكن طلب البرامج وشروط التسجيل لدى الاستقبال.', 'ⴽⴽⵓⵥ ⵏ ⵜⵉⵏⵎⵍ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴳ ⵓⵏⴰⴷⵉ. ⵙⵇⵙⴰⵜ ⵖⴼ ⵉⵖⴰⵡⴰⵙⵏ ⴳ ⵜⵉⴳⵎⵎⵉ.') }
   ];
   const quickLinks = [
     { id:'packs', file:'packs.html', title:l('PACKS','الباقات','ⵜⵉⴽⵎⵎⵉⵍⵉⵏ'), detail:l('Avantages & formules','المزايا والباقات','ⵜⵉⵡⵉⵙⵉⵏ ⴷ ⵜⴽⵎⵎⵉⵍⵉⵏ'), icon:'fa-layer-group' },
@@ -157,6 +161,51 @@
     { id:'ecoles', file:'ecoles-enfants.html', title:l('ÉCOLES','المدارس','ⵜⵉⵏⵎⵍ'), detail:l('Formation & encadrement','التكوين والتأطير','ⴰⵙⵙⵍⵎⴷ ⴷ ⵓⵙⴱⴷⴷ'), icon:'fa-child-reaching' },
     { id:'infrastructures', file:'infrastructures.html', title:l('INFRASTRUCTURES','البنيات التحتية','ⵉⴷⵖⴰⵔⵏ'), detail:l('Espaces & équipements','الفضاءات والتجهيزات','ⵉⴷⵖⴰⵔⵏ ⴷ ⵉⵎⴰⵙⵙⵏ'), icon:'fa-building' },
     { id:'adhesion', file:'adhesion.html', title:l('ADHÉSION','الانخراط','ⴰⵎⵓⵏ'), detail:l("Comment s'inscrire",'كيفية الانخراط','ⵎⴰⵎⴽ ⴰⵙⵙⵊⵍ'), icon:'fa-user-plus' }
+  ];
+  const offers = [
+    {id:'padel', icon:'fa-table-tennis-paddle-ball', image:'activity-padel-v2.webp', title:l('Padel : jouer à votre rythme','البادل: العب على إيقاعك','ⴱⴰⴷⵍ: ⵓⵔⴰⵔ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⴽ'), summary:l('Séances, carnets et cours sur les terrains du Club.','حصص ودفاتر ودروس في ملاعب النادي.','ⵜⵉⵎⵍⵉⵍⵉⵏ ⴷ ⵜⵎⵙⵉⵔⵉⵏ ⴳ ⵉⵏⵔⴰⵔⵏ ⵏ ⵓⵏⴰⴷⵉ.')},
+    {id:'aqua', icon:'fa-person-swimming', image:'pack-aqua-v2.webp', title:l('Pack Aqua','باقة أكوا','ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ'), summary:l('La piscine couverte et les espaces de plein air dans une formule.','المسبح المغطى والفضاءات الخارجية في باقة واحدة.','ⴰⵎⵙⵙⵓⵙ ⴷ ⵉⴷⵖⴰⵔⵏ ⵏ ⴱⵕⵕⴰ ⴳ ⵢⴰⵜ ⵜⴰⴽⵎⵎⵉⵍⵜ.')},
+    {id:'packs-2027', icon:'fa-tags', image:'pack-aqua-fitness-v2.webp', title:l('Formules 2027 annoncées','باقات 2027 المعلنة','ⵜⵉⴽⵎⵎⵉⵍⵉⵏ ⵏ 2027'), summary:l('Une annonce pour 2027, sous réserve de validation des conditions.','إعلان لسنة 2027 رهين بتأكيد الشروط.','ⵜⴰⵍⵖⵓⵜ ⵏ 2027 ⵙ ⵓⵙⵙⵉⵜⵎ ⵏ ⵜⵡⵜⵜⴰⵙ.')}
+  ];
+  const offerFacts = {
+    padel: [
+      l('Séance : 50 DH (adhérents FOS-Agri), 65 DH (adhérents Club), 100 DH (externes).','الحصة: 50 درهماً لمنخرطي FOS-Agri، و65 لمنخرطي النادي، و100 للزوار.','ⵜⴰⵎⵍⵉⵍⵜ: 50 DH (FOS-Agri), 65 DH (ⵉⵎⵓⵏⵏ ⵏ ⵓⵏⴰⴷⵉ), 100 DH (ⴱⵕⵕⴰ).'),
+      l('Carnets : 20 séances à 1 500 DH ; 100 séances à 6 000 DH.','دفتر 20 حصة بـ1500 درهم؛ و100 حصة بـ6000 درهم.','ⵉⴼⵔⴰⵏ: 20 ⵏ ⵜⵎⵍⵉⵍⵉⵏ = 1 500 DH; 100 = 6 000 DH.'),
+      l('Du lundi au vendredi, de 9 h 30 à 17 h, hors jours fériés : réduction annoncée de 40 %.','من الاثنين إلى الجمعة، من 9:30 إلى 17:00، باستثناء العطل: تخفيض معلن قدره 40٪.','ⵙⴳ ⵓⵢⵏⴰⵙ ⴰⵔ ⵓⵙⵉⵎⵡⴰⵙ, 9:30–17:00: -40 % ⴱⵕⵕⴰ ⵉⵙⵓⵙⵎⵏ.'),
+      l('Cours 1 h : individuel 300 DH ; binôme 200 DH/personne ; trois personnes 150 DH/personne.','دروس ساعة: فردي 300 درهم؛ ثنائي 200 درهم للشخص؛ ثلاثة أشخاص 150 درهماً للشخص.','ⵜⵉⵎⵙⵉⵔⵉⵏ 1 h: 300 DH; 2 ⵏ ⵎⵉⴷⴷⵏ 200 DH/ⵢⴰⵏ; 3 ⵏ ⵎⵉⴷⴷⵏ 150 DH/ⵢⴰⵏ.'),
+      l('Cours 1 h 30 : individuel 400 DH ; binôme 250 DH/personne ; trois personnes 200 DH/personne.','دروس ساعة ونصف: فردي 400 درهم؛ ثنائي 250 درهماً للشخص؛ ثلاثة أشخاص 200 درهم للشخص.','ⵜⵉⵎⵙⵉⵔⵉⵏ 1 h 30: 400 DH; 2 ⵏ ⵎⵉⴷⴷⵏ 250 DH/ⵢⴰⵏ; 3 ⵏ ⵎⵉⴷⴷⵏ 200 DH/ⵢⴰⵏ.'),
+      l('Cours annoncés tous les jours de 9 h à 18 h 30, avec 20 % de réduction pour les adhérents FOS-Agri.','الدروس معلنة يومياً من 9:00 إلى 18:30، مع تخفيض 20٪ لمنخرطي FOS-Agri.','ⵜⵉⵎⵙⵉⵔⵉⵏ ⴽⵓ ⴰⵙⵙ 9:00–18:30; -20 % ⵉ ⵉⵎⵓⵏⵏ ⵏ FOS-Agri.')
+    ],
+    aqua: [
+      l('Pack Aqua : piscine couverte 3 séances/semaine, piscine plein air et jeux enfants.','باقة أكوا: المسبح المغطى ثلاث حصص أسبوعياً، والمسبح الخارجي وألعاب الأطفال.','ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ: 3 ⵏ ⵜⵎⵍⵉⵍⵉⵏ ⴳ ⵓⵎⵙⵙⵓⵙ; ⴰⵎⵙⵙⵓⵙ ⵏ ⴱⵕⵕⴰ ⴷ ⵓⵔⴰⵔⵏ ⵏ ⵉⴼⵔⴰⵅⵏ.'),
+      l('Voir les tarifs détaillés et les conditions du Pack Aqua.','اطلعوا على أسعار وشروط باقة أكوا بالتفصيل.','ⵙⴽⵏ ⵜⵉⵎⵣⵔⵉⵏ ⴷ ⵜⵡⵜⵜⴰⵙ ⵏ ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ.')
+    ],
+    'packs-2027': [
+      l('Annonce 2027 pour la formule Aqua & Fitness : –30 % retraités, –20 % actifs, –10 % externes.','إعلان 2027 لباقة أكوا واللياقة: تخفيض 30٪ للمتقاعدين، و20٪ للنشيطين، و10٪ للخارجيين.','ⵜⴰⵍⵖⵓⵜ 2027 ⵉ Aqua & Fitness: -30 % ⵉ ⵉⵎⵙⵓⴼⴼⵖⵏ, -20 % ⵉ ⵉⵎⵙⵙⵓⵔⵉⵏ, -10 % ⵉ ⵉⴱⵕⵕⴰⵏⵉⵏ.'),
+      l('Paiement en deux tranches, réductions pour règlement anticipé et jusqu’à quatre mois offerts selon la date d’inscription : modalités annoncées pour 2027.','الأداء على دفعتين، وتخفيضات للأداء المبكر، وحتى أربعة أشهر مجانية حسب تاريخ التسجيل: شروط معلنة لسنة 2027.','ⴰⴷⴼⵓⵔ ⵙ ⵙⵉⵏ ⵓⵎⵔⴰⴷⵏ, ⵜⵉⵎⵣⵔⵉⵏ ⵉⵏⵇⵇⵙⵏ ⴷ ⴰⵔ 4 ⵉⵢⵢⵉⵔⵏ ⵉⴱⵍⴰⵛ ⴳ 2027.'),
+      l('Offre annoncée pour 2027 ; dates et conditions d’application à confirmer auprès du Club.','عرض معلن لسنة 2027؛ تُؤكد تواريخه وشروطه لدى النادي.','ⵜⴰⵍⵖⵓⵜ ⵏ 2027; ⵙⵇⵙⴰⵜ ⴰⵏⴰⴷⵉ ⵖⴼ ⵜⵡⵜⵜⴰⵙ.')
+    ]
+  };
+  const serviceGroups = [
+    {id:'hospitality', icon:'fa-utensils', title:l('Restauration & hébergement','المطعم والإقامة','ⴰⵙⴰⵔⴰⵎ ⴷ ⵓⵙⵏⵙⵓ'), items:[
+      {id:'restaurant', text:l('Restaurant ouvert au public','مطعم مفتوح للعموم','ⴰⵙⴰⵔⴰⵎ ⵉⵕⵥⵎⵏ ⵉ ⵎⴰⵕⵕⴰ')},
+      {id:'motel', text:l('Motel : 13 chambres et 6 suites','موتيل: 13 غرفة و6 أجنحة','ⵎⵓⵜⵉⵍ: 13 ⵏ ⵜⵖⵎⵎⵉⵡⵉⵏ ⴷ 6 ⵏ ⵙⵡⵉⵜⵏ')}
+    ]},
+    {id:'meetings', icon:'fa-people-group', title:l('Accueil & réunions','الاستقبال والاجتماعات','ⵜⵉⴳⵎⵎⵉ ⴷ ⵉⵎⵓⵏⵏ'), items:[
+      {id:'room', text:l('Salles de réunion : capacité annoncée de 25 personnes','قاعات الاجتماعات: سعة معلنة تبلغ 25 شخصاً','ⵉⴷⵖⴰⵔⵏ ⵏ ⵓⵎⵓⵏ: 25 ⵏ ⵎⵉⴷⴷⵏ')},
+      {id:'contact', text:l('Informations d’accès et de contact à l’accueil','معلومات الوصول والتواصل لدى الاستقبال','ⵜⴰⵍⵖⵓⵜ ⵏ ⵓⵏⴳⴳⵯⵔ ⴷ ⵓⵎⵢⴰⵡⴰⴹ ⴳ ⵜⵉⴳⵎⵎⵉ')}
+    ]},
+    {id:'additional', icon:'fa-kit-medical', title:l('Services complémentaires','خدمات إضافية','ⵜⵉⵎⵙⵙⵓⵔⵉⵏ ⵏⵏⵉⴹⵏ'), items:[
+      {id:'infirmary', text:l('Infirmerie','مستوصف','ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ')},
+      {id:'mosque', text:l('Mosquée','مسجد','ⵜⴰⵎⵣⴳⵉⴷⴰ')}
+    ]}
+  ];
+  const reviews = [
+    {id:'youssef', name:l('Youssef','يوسف','ⵢⵓⵙⴼ'), quote:l('Un lieu où l’on aime bouger et se retrouver.','مكان نحب فيه الحركة واللقاء.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ.')},
+    {id:'hamza', name:l('Hamza','حمزة','ⵃⴰⵎⵣⴰ'), quote:l('Des moments sportifs à partager en famille.','لحظات رياضية نتقاسمها مع العائلة.','ⵜⵉⴳⴰⵡⵉⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴰⴽⴷ ⵜⵡⴰⵛⵓⵏⵜ.')},
+    {id:'amine', name:l('Amine','أمين','ⴰⵎⵉⵏ'), quote:l('Chaque visite donne envie de revenir.','كل زيارة تجعلنا نرغب في العودة.','ⴽⵓ ⵜⵉⵔⵣⵉⵜ ⵜⵙⵙⴱⴷⴰⴷ ⴰⵏⵖ ⴰⴷ ⵏⵓⵖⴰⵍ.')},
+    {id:'rachid', name:l('Rachid','رشيد','ⵔⴰⵛⵉⴷ'), quote:l('Un cadre agréable pour découvrir de nouvelles activités.','فضاء جميل لاكتشاف أنشطة جديدة.','ⴰⴷⵖⴰⵔ ⵉⵥⵉⵍⵏ ⵉ ⵓⵙⵙⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ.')},
+    {id:'nabil', name:l('Nabil','نبيل','ⵏⴰⴱⵉⵍ'), quote:l('Le plaisir de pratiquer à son rythme.','متعة ممارسة الرياضة على وتيرتنا.','ⴰⵙⵙⴼⵍⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⵖ.')}
   ];
   const stats = [
     { value: '8', unit: l('hectares', 'هكتارات', 'ⵀⵉⴽⵜⴰⵕⵏ'), label: l('de nature et de vie', 'من الطبيعة والحياة', 'ⵏ ⵓⴳⴰⵎⴰ ⴷ ⵜⵓⴷⵔⵜ') },
@@ -191,10 +240,31 @@
     { id: 'aqua', name: 'Aqua', image: 'pack-aqua-v2.webp', icon: 'fa-water', color: 'teal', title: l('Aqua', 'الأنشطة المائية', 'ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏ ⵡⴰⵎⴰⵏ') },
     { id: 'aqua-fitness', name: 'Aqua & Fitness', image: 'pack-aqua-fitness-v2.webp', icon: 'fa-person-swimming', color: 'gold', title: l('Aqua & Fitness', 'الأنشطة المائية واللياقة', 'ⴰⵎⴰⵏ ⴷ ⵜⴰⴷⵓⵙⵉ') }
   ];
+  const packBenefits = {
+    outdoorPool: l('Piscine plein air','مسبح خارجي','ⴰⵎⵙⵙⵓⵙ ⵏ ⴱⵕⵕⴰ'),
+    playground: l('Jeux enfants','ألعاب الأطفال','ⵓⵔⴰⵔⵏ ⵏ ⵉⴼⵔⴰⵅⵏ'),
+    tennis: l('Tennis : 2 séances/semaine de 1 h, sans coach','التنس: حصتان أسبوعياً من ساعة دون مدرب','ⵜⵉⵏⵉⵙ: 2 ⵏ ⵜⵎⵍⵉⵍⵉⵏ ⴳ ⵉⵎⴰⵍⴰⵙⵙ، 1 h ⴱⵍⴰ ⵓⵙⵍⵎⴰⴷ'),
+    football: l('Football : 2 séances/semaine de 1 h, sans coach','كرة القدم: حصتان أسبوعياً من ساعة دون مدرب','ⵜⴰⴽⵓⵔⵜ: 2 ⵏ ⵜⵎⵍⵉⵍⵉⵏ ⴳ ⵉⵎⴰⵍⴰⵙⵙ، 1 h ⴱⵍⴰ ⵓⵙⵍⵎⴰⴷ'),
+    spinningOne: l('Spinning : 1 séance/semaine','سبينينغ: حصة أسبوعياً','ⵙⴱⵉⵏⵉⵏⴳ: 1 ⵜⴰⵎⵍⵉⵍⵜ ⴳ ⵉⵎⴰⵍⴰⵙⵙ'),
+    spinningTwo: l('Spinning : 2 séances/semaine','سبينينغ: حصتان أسبوعياً','ⵙⴱⵉⵏⵉⵏⴳ: 2 ⵏ ⵜⵎⵍⵉⵍⵉⵏ ⴳ ⵉⵎⴰⵍⴰⵙⵙ'),
+    gym: l('Salle de gym : accès illimité + 3 séances de cours/semaine','قاعة الرياضة: دخول غير محدود + 3 حصص أسبوعياً','ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ: ⴰⴽⵛⵓⵎ ⴱⵍⴰ ⵉⵙⴽⵔⵏ + 3 ⵏ ⵜⵎⵍⵉⵍⵉⵏ ⴳ ⵉⵎⴰⵍⴰⵙⵙ'),
+    indoorPool: l('Piscine couverte : 3 séances/semaine','مسبح مغطى: 3 حصص أسبوعياً','ⴰⵎⵙⵙⵓⵙ ⵉⵜⵜⵓⴷⵍⵏ: 3 ⵏ ⵜⵎⵍⵉⵍⵉⵏ ⴳ ⵉⵎⴰⵍⴰⵙⵙ')
+  };
+  const packDetails = [
+    {id:'fitness', benefits:['outdoorPool','playground','tennis','football','spinningOne','gym'], childAge:'14–26', prices:[[1800,1200,5800],[1200,900,4300],[900,600,2100]]},
+    {id:'aqua', benefits:['outdoorPool','playground','tennis','football','indoorPool'], childAge:'5–26', prices:[[3000,1900,8000],[1950,1500,5950],[1700,1400,3600]]},
+    {id:'aqua-fitness', benefits:['outdoorPool','playground','tennis','football','spinningTwo','gym','indoorPool'], childAge:'14–26', prices:[[3840,2170,11730],[2520,1680,8900],[2080,1540,4760]]}
+  ];
+  const entranceFees = [
+    {id:'couple', prices:[500,400,3000]},
+    {id:'adult', prices:[400,300,2500]},
+    {id:'child', prices:[200,200,1000]}
+  ];
   const schools = [
     { id: 'football', icon: 'fa-futbol', title: l('École de football', 'مدرسة كرة القدم', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⴽⵓⵔⵜ'), description: l('Le jeu collectif et le plaisir de jouer ensemble.', 'اللعب الجماعي ومتعة المشاركة.', 'ⴰⵔⴰⵔ ⴰⴳⵔⴰⵡⴰⵏ ⴷ ⵜⴰⴷⵓⵙⵉ ⵏ ⵓⵎⵓⵏ.') },
     { id: 'swimming', icon: 'fa-person-swimming', title: l('École de natation', 'مدرسة السباحة', 'ⵜⵉⵏⵎⵍ ⵏ ⵓⵙⵙⵓⵙ'), description: l('Découvrir le plaisir de la natation.', 'اكتشاف متعة السباحة.', 'ⴰⵙⵙⵏ ⵏ ⵜⴷⵓⵙⵉ ⵏ ⵓⵙⵙⵓⵙ.') },
-    { id: 'tennis', icon: 'fa-baseball', title: l('École de tennis', 'مدرسة التنس', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⵉⵏⵉⵙ'), description: l('Découvrir le jeu et progresser sur le court.', 'اكتشاف اللعب والتقدم في الملعب.', 'ⴰⵙⵙⵏ ⵏ ⵡⴰⵔⴰⵔ ⴷ ⵓⴳⵎⵓ ⴳ ⵓⵏⵔⴰⵔ.') }
+    { id: 'tennis', icon: 'fa-baseball', title: l('École de tennis', 'مدرسة التنس', 'ⵜⵉⵏⵎⵍ ⵏ ⵜⵉⵏⵉⵙ'), description: l('Découvrir le jeu et progresser sur le court.', 'اكتشاف اللعب والتقدم في الملعب.', 'ⴰⵙⵙⵏ ⵏ ⵡⴰⵔⴰⵔ ⴷ ⵓⴳⵎⵓ ⴳ ⵓⵏⵔⴰⵔ.') },
+    { id: 'padel', icon: 'fa-table-tennis-paddle-ball', title: l('École de padel', 'مدرسة البادل', 'ⵜⵉⵏⵎⵍ ⵏ ⴱⴰⴷⵍ'), description: l('Découvrir le padel et apprendre à jouer ensemble.', 'اكتشاف البادل وتعلم اللعب معاً.', 'ⴰⵙⵙⵏ ⵏ ⴱⴰⴷⵍ ⴷ ⵓⵍⵎⵎⵓⴷ ⵏ ⵡⴰⵔⴰⵔ ⴰⴽⴷ ⵡⵉⵢⵢⴰⴹ.') }
   ];
   const gallery = [
     { id: 'entrance', file: 'club-entrance.webp', title: l('L’entrée du Club', 'مدخل النادي', 'ⴰⵏⴳⴳⵯⵔ ⵏ ⵓⵏⴰⴷⵉ') },
@@ -207,5 +277,5 @@
     l('Se renseigner sur les conditions', 'الاستفسار عن الشروط', 'ⴰⵙⵇⵙⵉ ⵖⴼ ⵜⵉⵡⵜⵜⴰⵙ'),
     l('Préparer son inscription', 'الاستعداد للتسجيل', 'ⴰⵙⵡⵊⴷ ⵏ ⵓⵙⵙⵊⵍ')
   ];
-  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, schools, gallery, steps, news, quickLinks, languages: ['fr','ar','zgh'] };
+  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, packBenefits, packDetails, entranceFees, schools, serviceGroups, gallery, steps, news, offers, offerFacts, quickLinks, reviews, languages: ['fr','ar','zgh'] };
 })(globalThis);

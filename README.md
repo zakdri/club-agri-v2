@@ -16,7 +16,7 @@ The hero plays the supplied Club AGRI video with native muted autoplay and inlin
 
 `npm run package` prepares `dist/` with only the generated pages and required assets. The GitHub Pages workflow builds and publishes that folder on a push to `main`. Project notes, the original Word brief, raw duplicate video inputs, and QA files are excluded from the website artifact. All pages retain `noindex` for client review.
 
-The twelve secondary V2 pages use the same React Header, Footer, LanguageProvider and page shell as the homepage. Schedules and annual pack prices are rendered as HTML from the supplied PDF/PPTX content; source caveats are recorded in `docs/V2_SOURCE_REVIEW.md`. The legacy `assets/club-view.js` and `assets/club-app.js` are retired reference files; neither is used by the build or shipped in fresh deployments.
+The twelve secondary V2 pages use the same React Header, Footer, LanguageProvider and page shell as the homepage. Schedules, pack benefits, entrance fees and annual prices are rendered from shared content transcribed from client-supplied posters; source caveats are recorded in `docs/V2_SOURCE_REVIEW.md`. `npm run build:pdf` generates the branded, four-page schedule PDF from the static schedule page; `npm run package` includes it. The legacy `assets/club-view.js` and `assets/club-app.js` are retired reference files; neither is used by the build or shipped in fresh deployments.
 
 Read ARCHITECTURE.md, AGENTS.md and docs/CONTENT_REVIEW.md before extending the project. The V2 secondary-page exception was explicitly approved by the client; production content, prices, translations and conditions still require review.
 
