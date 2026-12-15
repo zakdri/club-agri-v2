@@ -331,20 +331,19 @@ body{background:#f0f1ee}
 @media(max-width:700px){.pack-detail-image{height:480px}.pack-detail-copy{width:100%;min-height:480px;justify-content:flex-end;padding-bottom:42px}.pack-detail:before,[dir=rtl] .pack-detail:before{background:linear-gradient(0deg,#073c34 8%,#073c34cc 38%,#073c3422 82%)}}
 @media(min-width:981px){.site-header .desktop-nav{display:flex}.site-header .menu-toggle{display:none!important}.site-header .header-login{display:inline-flex}}
 .testimonial-single{display:block;max-width:760px;text-align:center}.testimonial-single blockquote{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}.testimonial-controls{justify-content:center;margin-top:18px}
-.activities-section .activity-card:not(.activity-feature-card) .activity-feature-image{inset:0;width:100%;height:100%;opacity:.76}
-.activities-section .activity-card:not(.activity-feature-card)::after{border:0;background:linear-gradient(90deg,#052e28e8 0%,#052e28bd 48%,#052e2855 100%)}
-[dir=rtl] .activities-section .activity-card:not(.activity-feature-card)::after{background:linear-gradient(270deg,#052e28e8 0%,#052e28bd 48%,#052e2855 100%)}
-.activities-section .activity-card:not(.activity-feature-card)::before{z-index:2}
-.activities-section .activity-card:not(.activity-feature-card) .activity-icon,.activities-section .activity-card:not(.activity-feature-card) .activity-copy{position:relative;z-index:3}
+.activities-section .activity-feature-card{flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px}
+.activities-section .activity-feature-card .activity-description{margin-inline:auto;max-width:440px}
+.activities-section .activity-feature-card .activity-feature-image{object-position:center center}
+.activities-section .activity-feature-card::after,[dir=rtl] .activities-section .activity-feature-card::after{background:linear-gradient(0deg,#062a25bd,#062a2575)}
 .pack-detail-image{height:420px!important}
-.service-group{position:relative;isolation:isolate;overflow:hidden;background:#073c34;color:#fff;border-color:#e9c91c}
+.service-group{position:relative;isolation:isolate;overflow:hidden;background:#073c34;color:#fff;border:0}
 .service-group-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .service-group:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#052e28a6,#052e28ee)}
 .service-group-content{position:relative;z-index:1}
 .service-group h2,.service-group li{color:#fff}
 .service-group li{border-color:#ffffff54}
-.service-group:nth-child(2){border-color:#e9c91c}
-@media(max-width:700px){.pack-detail-image{height:480px!important}.activities-section .activity-card:not(.activity-feature-card)::after,[dir=rtl] .activities-section .activity-card:not(.activity-feature-card)::after{background:linear-gradient(0deg,#052e28e8,#052e2866)}}
+.service-group:nth-child(2){border:0}
+@media(max-width:700px){.pack-detail-image{height:480px!important}}
 .activity-routes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.activity-routes a{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:10px 17px;border:1px solid #ffffff70;border-radius:999px;color:#fff;font-size:12px;font-weight:700}.activity-routes a:hover{background:#e9c91c;color:#073c34;border-color:#e9c91c}
 .mobile-login{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;margin-top:18px;border:1px solid #b9d1c4;border-radius:999px;font-size:12px;font-weight:700}
 .day-agenda{margin-bottom:30px}.day-picker{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:thin}.day-picker button{flex:none;min-height:44px;padding:10px 16px;background:#edf3ef;color:#073c34;border-radius:999px;font-size:12px;font-weight:700}.day-picker button[aria-pressed=true]{background:#073c34;color:#fff}.agenda-slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;max-height:300px;overflow:auto}.agenda-slot{display:flex;flex-direction:column;justify-content:center;gap:7px;min-height:78px;padding:13px;border-radius:15px;background:#f1f6f2;border:1px solid #e0ebe3}.agenda-slot bdi{font-size:11px;color:#587368}.agenda-slot strong{font-size:14px;color:#073c34}
