@@ -187,25 +187,25 @@
     ]
   };
   const serviceGroups = [
-    {id:'hospitality', icon:'fa-utensils', title:l('Restauration & hébergement','المطعم والإقامة','ⴰⵙⴰⵔⴰⵎ ⴷ ⵓⵙⵏⵙⵓ'), items:[
+    {id:'hospitality', icon:'fa-utensils', image:'activity-restaurant-v2.webp', title:l('Restauration & hébergement','المطعم والإقامة','ⴰⵙⴰⵔⴰⵎ ⴷ ⵓⵙⵏⵙⵓ'), items:[
       {id:'restaurant', text:l('Restaurant ouvert au public','مطعم مفتوح للعموم','ⴰⵙⴰⵔⴰⵎ ⵉⵕⵥⵎⵏ ⵉ ⵎⴰⵕⵕⴰ')},
       {id:'motel', text:l('Motel : 13 chambres et 6 suites','موتيل: 13 غرفة و6 أجنحة','ⵎⵓⵜⵉⵍ: 13 ⵏ ⵜⵖⵎⵎⵉⵡⵉⵏ ⴷ 6 ⵏ ⵙⵡⵉⵜⵏ')}
     ]},
-    {id:'meetings', icon:'fa-people-group', title:l('Accueil & réunions','الاستقبال والاجتماعات','ⵜⵉⴳⵎⵎⵉ ⴷ ⵉⵎⵓⵏⵏ'), items:[
+    {id:'meetings', icon:'fa-people-group', image:'activity-meetings-v2.webp', title:l('Accueil & réunions','الاستقبال والاجتماعات','ⵜⵉⴳⵎⵎⵉ ⴷ ⵉⵎⵓⵏⵏ'), items:[
       {id:'room', text:l('Salles de réunion : capacité annoncée de 25 personnes','قاعات الاجتماعات: سعة معلنة تبلغ 25 شخصاً','ⵉⴷⵖⴰⵔⵏ ⵏ ⵓⵎⵓⵏ: 25 ⵏ ⵎⵉⴷⴷⵏ')},
       {id:'contact', text:l('Informations d’accès et de contact à l’accueil','معلومات الوصول والتواصل لدى الاستقبال','ⵜⴰⵍⵖⵓⵜ ⵏ ⵓⵏⴳⴳⵯⵔ ⴷ ⵓⵎⵢⴰⵡⴰⴹ ⴳ ⵜⵉⴳⵎⵎⵉ')}
     ]},
-    {id:'additional', icon:'fa-kit-medical', title:l('Services complémentaires','خدمات إضافية','ⵜⵉⵎⵙⵙⵓⵔⵉⵏ ⵏⵏⵉⴹⵏ'), items:[
+    {id:'additional', icon:'fa-kit-medical', image:'club-entrance.webp', title:l('Services complémentaires','خدمات إضافية','ⵜⵉⵎⵙⵙⵓⵔⵉⵏ ⵏⵏⵉⴹⵏ'), items:[
       {id:'infirmary', text:l('Infirmerie','مستوصف','ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ')},
       {id:'mosque', text:l('Mosquée','مسجد','ⵜⴰⵎⵣⴳⵉⴷⴰ')}
     ]}
   ];
   const reviews = [
-    {id:'youssef', name:l('Youssef','يوسف','ⵢⵓⵙⴼ'), quote:l('Un lieu où l’on aime bouger et se retrouver.','مكان نحب فيه الحركة واللقاء.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ.')},
-    {id:'hamza', name:l('Hamza','حمزة','ⵃⴰⵎⵣⴰ'), quote:l('Des moments sportifs à partager en famille.','لحظات رياضية نتقاسمها مع العائلة.','ⵜⵉⴳⴰⵡⵉⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴰⴽⴷ ⵜⵡⴰⵛⵓⵏⵜ.')},
-    {id:'amine', name:l('Amine','أمين','ⴰⵎⵉⵏ'), quote:l('Chaque visite donne envie de revenir.','كل زيارة تجعلنا نرغب في العودة.','ⴽⵓ ⵜⵉⵔⵣⵉⵜ ⵜⵙⵙⴱⴷⴰⴷ ⴰⵏⵖ ⴰⴷ ⵏⵓⵖⴰⵍ.')},
-    {id:'rachid', name:l('Rachid','رشيد','ⵔⴰⵛⵉⴷ'), quote:l('Un cadre agréable pour découvrir de nouvelles activités.','فضاء جميل لاكتشاف أنشطة جديدة.','ⴰⴷⵖⴰⵔ ⵉⵥⵉⵍⵏ ⵉ ⵓⵙⵙⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ.')},
-    {id:'nabil', name:l('Nabil','نبيل','ⵏⴰⴱⵉⵍ'), quote:l('Le plaisir de pratiquer à son rythme.','متعة ممارسة الرياضة على وتيرتنا.','ⴰⵙⵙⴼⵍⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⵖ.')}
+    {id:'youssef', name:l('Y.','ي.','ⵢ.'), quote:l('Un lieu où l’on aime bouger et se retrouver.','مكان نحب فيه الحركة واللقاء.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ.')},
+    {id:'hamza', name:l('H.','ح.','ⵃ.'), quote:l('Des moments sportifs à partager en famille.','لحظات رياضية نتقاسمها مع العائلة.','ⵜⵉⴳⴰⵡⵉⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴰⴽⴷ ⵜⵡⴰⵛⵓⵏⵜ.')},
+    {id:'amine', name:l('A.','أ.','ⴰ.'), quote:l('Chaque visite donne envie de revenir.','كل زيارة تجعلنا نرغب في العودة.','ⴽⵓ ⵜⵉⵔⵣⵉⵜ ⵜⵙⵙⴱⴷⴰⴷ ⴰⵏⵖ ⴰⴷ ⵏⵓⵖⴰⵍ.')},
+    {id:'rachid', name:l('R.','ر.','ⵔ.'), quote:l('Un cadre agréable pour découvrir de nouvelles activités.','فضاء جميل لاكتشاف أنشطة جديدة.','ⴰⴷⵖⴰⵔ ⵉⵥⵉⵍⵏ ⵉ ⵓⵙⵙⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ.')},
+    {id:'nabil', name:l('N.','ن.','ⵏ.'), quote:l('Le plaisir de pratiquer à son rythme.','متعة ممارسة الرياضة على وتيرتنا.','ⴰⵙⵙⴼⵍⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⵖ.')}
   ];
   const stats = [
     { value: '8', unit: l('hectares', 'هكتارات', 'ⵀⵉⴽⵜⴰⵕⵏ'), label: l('de nature et de vie', 'من الطبيعة والحياة', 'ⵏ ⵓⴳⴰⵎⴰ ⴷ ⵜⵓⴷⵔⵜ') },
