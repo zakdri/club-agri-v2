@@ -19,6 +19,11 @@ const words = {
   spinningProvisional: l('Les horaires peuvent évoluer. Confirmez votre séance auprès du Club.', 'قد تتغير المواعيد. تأكدوا من حصتكم لدى النادي.', 'ⵉⵣⴷⴰⵔ ⴰⴷ ⵙⵏⴼⵍⵏ ⵉⵙⵔⴰⴳⵏ. ⵙⵙⵉⵜⵎⴰⵜ ⵜⴰⵎⵍⵉⵍⵜ ⵏⵏⵓⵏ ⴳ ⵓⵏⴰⴷⵉ.'),
   memberContact: l('Pour votre adhésion et les services réservés aux membres, contactez directement l’accueil du Club.', 'للانخراط والخدمات المخصصة للأعضاء، تواصلوا مباشرة مع استقبال النادي.', 'ⵉ ⵓⵎⵓⵏ ⴷ ⵜⵎⵙⵙⵓⵔⵉⵏ ⵏ ⵉⵎⵓⵏⵏ، ⵎⵢⴰⵡⴰⴹⴰⵜ ⴰⴽⴷ ⵜⵉⴳⵎⵎⵉ ⵏ ⵓⵏⴰⴷⵉ.'),
   memberIntro: l('Toutes les informations utiles pour les adhérents du Club.', 'معلومات مفيدة لمنخرطي النادي.', 'ⵜⴰⵍⵖⵓⵜ ⵉ ⵉⵎⵓⵏⵏ ⵏ ⵓⵏⴰⴷⵉ.'),
+  loginEmail: l('Adresse e-mail', 'البريد الإلكتروني', 'ⵜⴰⵏⵙⴰ ⵏ ⵉⵎⴰⵢⵍ'),
+  loginPassword: l('Mot de passe', 'كلمة المرور', 'ⴰⵡⴰⵍ ⵏ ⵓⵣⴰⵔ'),
+  loginSubmit: l('Connexion', 'دخول', 'ⴽⵛⵎ'),
+  loginNotice: l('La connexion en ligne n’est pas activée. Ne saisissez pas votre mot de passe habituel.', 'تسجيل الدخول عبر الموقع غير مفعّل. لا تُدخلوا كلمة مروركم المعتادة.', 'ⵓⵔ ⵉⵔⵎⵉ ⵓⴽⵛⵓⵎ ⵙ ⵓⵏⵜⵔⵏⵉⵜ. ⵓⵔ ⵜⵜⴰⵔⴰⵎ ⴰⵡⴰⵍ ⵏⵏⵓⵏ ⵏ ⵓⵣⴰⵔ.'),
+  loginUnavailable: l('Connexion indisponible. Aucune donnée n’a été envoyée ; contactez l’accueil du Club.', 'تسجيل الدخول غير متاح. لم تُرسل أي بيانات؛ يُرجى الاتصال باستقبال النادي.', 'ⵓⴽⵛⵓⵎ ⵓⵔ ⵉⵙⴽⴰⵔ. ⵓⵔ ⵜⵜⵢⴰⵣⵏⵏ ⵉⵙⴼⴽⴰ؛ ⵎⵢⴰⵡⴰⴹⴰⵜ ⴰⴽⴷ ⵓⵏⴰⴷⵉ.'),
   discover: l('Découvrir la formule', 'اكتشاف الباقة', 'ⵙⵙⵏ ⵜⴰⴽⵎⵎⵉⵍⵜ'),
   newsIntro: l('Trois regards sur la vie du Club.', 'ثلاث نظرات على حياة النادي.', 'ⴽⵕⴰⴹ ⵏ ⵜⵎⵓⵖⵍⵉⵡⵉⵏ ⵖⴼ ⵜⵓⴷⵔⵜ ⵏ ⵓⵏⴰⴷⵉ.'),
   offersIntro: l('Padel, piscine et formules : explorez les possibilités du Club.', 'البادل والمسبح والباقات: اكتشفوا خيارات النادي.', 'ⴱⴰⴷⵍ ⴷ ⵓⵎⵙⵙⵓⵙ ⴷ ⵜⴽⵎⵎⵉⵍⵉⵏ: ⵙⵙⵏⴰⵜ ⴰⵏⴰⴷⵉ.'),
@@ -140,7 +145,9 @@ function PackExperience({ tr }) {
 }
 
 function LoginPanel({ tr }) {
-  return <section className="login-panel" data-reveal><span className="offer-icon"><i className="fa-solid fa-user-group" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><p>{tr(words.memberContact)}</p><p><a href="tel:+212537670016" dir="ltr">05 37 67 00 16</a></p><a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></section>;
+  const [submitted,setSubmitted]=useState(false);
+  const onSubmit=event=>{event.preventDefault();event.currentTarget.reset();setSubmitted(true)};
+  return <section className="login-panel" data-reveal><span className="offer-icon"><i className="fa-solid fa-user-lock" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><p className="login-notice">{tr(words.loginNotice)}</p><form onSubmit={onSubmit} autoComplete="off"><label htmlFor="member-email">{tr(words.loginEmail)}<input id="member-email" name="email" type="email" inputMode="email" autoComplete="off" required/></label><label htmlFor="member-password">{tr(words.loginPassword)}<input id="member-password" name="password" type="password" autoComplete="off" required/></label><button type="submit">{tr(words.loginSubmit)}</button></form>{submitted&&<p role="status" className="login-status">{tr(words.loginUnavailable)}</p>}<a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></section>;
 }
 
 function RulesPage({ tr }) {

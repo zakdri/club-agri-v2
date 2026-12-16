@@ -69,7 +69,7 @@
     search: l('Rechercher', 'بحث', 'ⵔⵣⵓ'),
     searchPlaceholder: l('Rechercher une rubrique…', 'ابحث عن قسم…', 'ⵔⵣⵓ ⵖⴼ ⵜⴰⵎⴰ…'),
     noResults: l('Aucun résultat', 'لا توجد نتائج', 'ⵓⵔ ⵉⵍⵍⵉ ⵓⴼⴰⵢ'),
-    login: l('ESPACE ADHÉRENT', 'فضاء المنخرطين', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ'),
+    login: l('SE CONNECTER', 'تسجيل الدخول', 'ⴽⵛⵎ ⵙ ⵓⵙⵎⴰⵢⵏⵓ'),
     flashNews: l('FLASH ACTUALITÉS', 'أخبار النادي', 'ⵉⵏⵖⵎⵉⵙⵏ ⵏ ⵓⵏⴰⴷⵉ'),
     quickAccess: l('ACCÈS RAPIDES', 'روابط سريعة', 'ⵉⵙⵖⵡⴰⵏ ⵉⵎⵖⵍⴰⵏ'),
     joinClub: l('Rejoindre le club', 'الانضمام إلى النادي', 'ⴰⵎⵓⵏ ⵖⵔ ⵓⵏⴰⴷⵉ'),
