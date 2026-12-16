@@ -276,7 +276,6 @@
     ],
     exploreTitle:l('Préparer votre visite','حضّروا زيارتكم','ⵙⵡⵊⴷⴰⵜ ⵜⵉⵔⵣⵉ ⵏⵏⵓⵏ'),
     exploreIntro:l('Découvrez les installations, consultez les cours et renseignez-vous sur l’adhésion avant de venir.','تعرّفوا على المرافق واطّلعوا على الدروس واستفسروا عن الانخراط قبل الزيارة.','ⵙⵙⵏⴰⵜ ⵉⴷⵖⴰⵔⵏ ⴷ ⵜⵎⵙⵉⵔⵉⵏ ⴷ ⵓⵎⵓⵏ ⴷⴰⵜ ⵜⵉⵔⵣⵉ.'),
-    photoCredit:l('Photos du Club : Mouad Ouardassi / A+E Magazine','صور النادي: معاذ ورداسي / مجلة A+E','ⵜⵉⵡⵍⴰⴼⵉⵏ ⵏ ⵓⵏⴰⴷⵉ: Mouad Ouardassi / A+E Magazine')
   };
   const steps = [
     l('Découvrir les packs', 'اكتشاف الباقات', 'ⴰⵙⵙⵏ ⵏ ⵜⴽⵎⵎⵉⵍⵉⵏ'),

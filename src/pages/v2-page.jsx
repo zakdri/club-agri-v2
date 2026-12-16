@@ -147,7 +147,7 @@ function PackExperience({ tr }) {
 function LoginPanel({ tr }) {
   const [submitted,setSubmitted]=useState(false);
   const onSubmit=event=>{event.preventDefault();event.currentTarget.reset();setSubmitted(true)};
-  return <section className="login-panel" data-reveal><div className="login-art" aria-hidden="true"><i className="fa-solid fa-user-lock"/></div><div className="login-content"><span className="offer-icon"><i className="fa-solid fa-user-lock" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><p className="login-notice">{tr(words.loginNotice)}</p><form onSubmit={onSubmit} autoComplete="off"><label htmlFor="member-email">{tr(words.loginEmail)}<input id="member-email" name="email" type="email" inputMode="email" autoComplete="off" required/></label><label htmlFor="member-password">{tr(words.loginPassword)}<input id="member-password" name="password" type="password" autoComplete="off" required/></label><button type="submit">{tr(words.loginSubmit)}</button></form>{submitted&&<p role="status" className="login-status">{tr(words.loginUnavailable)}</p>}<a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></section>;
+  return <section className="login-panel" data-reveal><div className="login-art" aria-hidden="true"><span/><span/><span/></div><div className="login-content"><span className="offer-icon"><i className="fa-solid fa-user-lock" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><p className="login-notice">{tr(words.loginNotice)}</p><form onSubmit={onSubmit} autoComplete="off"><label htmlFor="member-email">{tr(words.loginEmail)}<input id="member-email" name="email" type="email" inputMode="email" autoComplete="off" required/></label><label htmlFor="member-password">{tr(words.loginPassword)}<input id="member-password" name="password" type="password" autoComplete="off" required/></label><button type="submit">{tr(words.loginSubmit)}</button></form>{submitted&&<p role="status" className="login-status">{tr(words.loginUnavailable)}</p>}<a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></section>;
 }
 
 function ClubStory({tr}) {
@@ -167,7 +167,6 @@ function ClubStory({tr}) {
         <img src={`assets/images/${place.image}`} alt={tr(place.title)} width="1024" height="768" loading="eager" decoding="async"/>
         <figcaption><strong>{tr(place.title)}</strong><span>{tr(place.body)}</span></figcaption>
       </figure>)}</div>
-      <p className="club-story-credit"><a href="https://aemagazine.ma/reamenagement-du-projet-club-dagriculture-a-rabat-aziza-lahrech-architecte/" target="_blank" rel="noopener noreferrer">{tr(story.photoCredit)} <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/></a></p>
     </section>
     <section className="club-story-explore" data-reveal><div><h2>{tr(story.exploreTitle)}</h2><p>{tr(story.exploreIntro)}</p></div><nav aria-label={tr(story.exploreTitle)}>{['infrastructures','schedules','membership'].map(id=>{const item=data.navigation.find(entry=>entry.id===id);return <a key={id} href={item.file}>{tr(item.label)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a>})}</nav></section>
   </div>;
