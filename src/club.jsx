@@ -79,13 +79,25 @@ function Testimonials() {
   const {tr, t} = useLanguage();
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [outgoing, setOutgoing] = useState(null);
+  const [direction, setDirection] = useState(1);
+  const slideTimer = useRef(null);
+  const move = delta => {
+    if (slideTimer.current) window.clearTimeout(slideTimer.current);
+    setOutgoing(index);
+    setDirection(delta);
+    setIndex((index + delta + data.reviews.length) % data.reviews.length);
+    slideTimer.current = window.setTimeout(() => { setOutgoing(null); slideTimer.current = null; }, 420);
+  };
+  useEffect(() => () => window.clearTimeout(slideTimer.current), []);
   useEffect(() => {
     if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const timer = window.setInterval(() => setIndex(value => (value + 1) % data.reviews.length), 5400);
+    const timer = window.setInterval(() => move(1), 3400);
     return () => window.clearInterval(timer);
-  }, [paused]);
+  }, [paused, index]);
   const item = data.reviews[index];
-  return <section className="testimonials-section section" aria-label={tr({fr:'Ce qu’ils disent de nous',ar:'ماذا يقولون عنا',zgh:'ⵎⴰ ⵉⵜⵜⵉⵏⵉⵏ ⵖⴼⵏⵖ'})} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocusCapture={() => setPaused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false); }}><div className="container"><span className="eyebrow">Club AGRI</span><h2>{tr({fr:'Ce qu’ils disent de nous',ar:'ماذا يقولون عنا',zgh:'ⵎⴰ ⵉⵜⵜⵉⵏⵉⵏ ⵖⴼⵏⵖ'})}</h2><div className="testimonial-single" aria-live="polite"><blockquote key={item.id}><Icon name="fa-quote-left"/><p>{tr(item.quote)}</p><cite>{tr(item.name)}</cite></blockquote><div className="testimonial-controls"><button type="button" aria-label={t('previous')} onClick={() => setIndex(value => (value - 1 + data.reviews.length) % data.reviews.length)}><Icon name="fa-arrow-left"/></button><button type="button" aria-label={t('next')} onClick={() => setIndex(value => (value + 1) % data.reviews.length)}><Icon name="fa-arrow-right"/></button></div></div></div></section>;
+  const quote = (review, className, hidden=false) => <blockquote key={review.id} className={className} aria-hidden={hidden || undefined}><Icon name="fa-quote-left"/><p>{tr(review.quote)}</p><cite>{tr(review.name)}</cite></blockquote>;
+  return <section className="testimonials-section section" aria-label={tr({fr:'Ce qu’ils disent de nous',ar:'ماذا يقولون عنا',zgh:'ⵎⴰ ⵉⵜⵜⵉⵏⵉⵏ ⵖⴼⵏⵖ'})} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocusCapture={() => setPaused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false); }}><div className="container"><span className="eyebrow">Club AGRI</span><h2>{tr({fr:'Ce qu’ils disent de nous',ar:'ماذا يقولون عنا',zgh:'ⵎⴰ ⵉⵜⵜⵉⵏⵉⵏ ⵖⴼⵏⵖ'})}</h2><div className="testimonial-single"><div className="testimonial-stage" aria-live="polite">{outgoing !== null && quote(data.reviews[outgoing], `testimonial-out testimonial-${direction > 0 ? 'left' : 'right'}`, true)}{quote(item, outgoing !== null ? `testimonial-in testimonial-${direction > 0 ? 'right' : 'left'}` : '')}</div><div className="testimonial-controls"><button type="button" aria-label={t('previous')} onClick={() => move(-1)}><Icon name="fa-arrow-left"/></button><button type="button" aria-label={t('next')} onClick={() => move(1)}><Icon name="fa-arrow-right"/></button></div></div></div></section>;
 }
 
 function Homepage({ selectPack, selectedPack, openGallery }) {

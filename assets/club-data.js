@@ -202,11 +202,11 @@
     ]}
   ];
   const reviews = [
-    {id:'youssef', name:l('Y.','ي.','ⵢ.'), quote:l('Un lieu où l’on aime bouger et se retrouver.','مكان نحب فيه الحركة واللقاء.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ.')},
-    {id:'hamza', name:l('H.','ح.','ⵃ.'), quote:l('Des moments sportifs à partager en famille.','لحظات رياضية نتقاسمها مع العائلة.','ⵜⵉⴳⴰⵡⵉⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴰⴽⴷ ⵜⵡⴰⵛⵓⵏⵜ.')},
-    {id:'amine', name:l('A.','أ.','ⴰ.'), quote:l('Chaque visite donne envie de revenir.','كل زيارة تجعلنا نرغب في العودة.','ⴽⵓ ⵜⵉⵔⵣⵉⵜ ⵜⵙⵙⴱⴷⴰⴷ ⴰⵏⵖ ⴰⴷ ⵏⵓⵖⴰⵍ.')},
-    {id:'rachid', name:l('R.','ر.','ⵔ.'), quote:l('Un cadre agréable pour découvrir de nouvelles activités.','فضاء جميل لاكتشاف أنشطة جديدة.','ⴰⴷⵖⴰⵔ ⵉⵥⵉⵍⵏ ⵉ ⵓⵙⵙⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ.')},
-    {id:'nabil', name:l('N.','ن.','ⵏ.'), quote:l('Le plaisir de pratiquer à son rythme.','متعة ممارسة الرياضة على وتيرتنا.','ⴰⵙⵙⴼⵍⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⵖ.')}
+    {id:'youssef', name:l('Youssef B.','يوسف ب.','ⵢⵓⵙⵙⴼ ⴱ.'), quote:l('Un lieu où l’on aime bouger et se retrouver.','مكان نحب فيه الحركة واللقاء.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ.')},
+    {id:'hamza', name:l('Hamza E.','حمزة إ.','ⵀⴰⵎⵣⴰ ⵉ.'), quote:l('Des moments sportifs à partager en famille.','لحظات رياضية نتقاسمها مع العائلة.','ⵜⵉⴳⴰⵡⵉⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴰⴽⴷ ⵜⵡⴰⵛⵓⵏⵜ.')},
+    {id:'amine', name:l('Amine T.','أمين ت.','ⴰⵎⵉⵏ ⵜ.'), quote:l('Chaque visite donne envie de revenir.','كل زيارة تجعلنا نرغب في العودة.','ⴽⵓ ⵜⵉⵔⵣⵉⵜ ⵜⵙⵙⴱⴷⴰⴷ ⴰⵏⵖ ⴰⴷ ⵏⵓⵖⴰⵍ.')},
+    {id:'rachid', name:l('Rachid M.','رشيد م.','ⵔⴰⵛⵉⴷ ⵎ.'), quote:l('Un cadre agréable pour découvrir de nouvelles activités.','فضاء جميل لاكتشاف أنشطة جديدة.','ⴰⴷⵖⴰⵔ ⵉⵥⵉⵍⵏ ⵉ ⵓⵙⵙⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ.')},
+    {id:'nabil', name:l('Nabil A.','نبيل أ.','ⵏⴰⴱⵉⵍ ⴰ.'), quote:l('Le plaisir de pratiquer à son rythme.','متعة ممارسة الرياضة على وتيرتنا.','ⴰⵙⵙⴼⵍⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⵖ.')}
   ];
   const stats = [
     { value: '8', unit: l('hectares', 'هكتارات', 'ⵀⵉⴽⵜⴰⵕⵏ'), label: l('de nature et de vie', 'من الطبيعة والحياة', 'ⵏ ⵓⴳⴰⵎⴰ ⴷ ⵜⵓⴷⵔⵜ') },

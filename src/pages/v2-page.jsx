@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
-import { data, useLanguage } from '../language.jsx';
+import React, { useEffect, useState } from 'react';
+import { data, Text, useLanguage } from '../language.jsx';
 import rulesArabic from '../../assets/rules-ar-2025.json';
+import rulesTranslations from '../../assets/rules-translations.json';
 
 const l = (fr, ar, zgh) => ({ fr, ar, zgh });
 const words = {
@@ -47,8 +48,8 @@ const words = {
   active: l('Actif', 'عامل', 'ⴰⵎⵙⵙⵓⵔⵉ'), retired: l('Retraité', 'متقاعد', 'ⴰⵎⵙⵓⴼⴼⵖ'), external: l('Externe', 'خارجي', 'ⴰⴱⵕⵕⴰⵏⵉ'),
   couple: l('Couple', 'زوجان', 'ⴰⵙⵍⵉ ⴷ ⵜⵙⵍⵉⵜ'), adult: l('Adulte', 'بالغ', 'ⴰⵎⵇⵇⵔⴰⵏ'), child: l('Enfant', 'طفل', 'ⴰⴼⵔⵓⵅ'),
   contact: l('Renseignez-vous auprès du Club pour confirmer les modalités.', 'استفسروا لدى النادي لتأكيد الشروط.', 'ⵙⵇⵙⴰⵜ ⴰⵏⴰⴷⵉ ⵉ ⵓⵙⵙⵉⵜⵎ ⵏ ⵜⵉⵡⵜⵜⴰⵙ.'),
-  rulesIntro: l('Consultez le règlement intérieur transmis par le Club, dans sa version arabe de 2025.', 'اطلعوا على النظام الداخلي الذي أرسله النادي، بنسخته العربية لسنة 2025.', 'ⵙⵙⵏⴰⵜ ⵉⵍⵓⴳⵏ ⵏ ⵓⵏⴰⴷⵉ ⵙ ⵜⴰⵄⵕⴰⴱⵜ ⵏ 2025.'),
-  rulesNotice: l('Le texte ci-dessous reprend le document arabe fourni, sans correction de sa numérotation. Les traductions juridiques ne sont pas encore validées.', 'النص أدناه منقول من الوثيقة العربية المقدمة دون تصحيح ترقيمها. لم تُعتمد الترجمات القانونية بعد.', 'ⴰⴹⵕⵉⵚ ⴰⴷ ⵙⴳ ⵜⵙⵎⴽⵜⴰ ⵜⴰⵄⵕⴰⴱⵜ، ⵓⵔ ⵏⵙⵏⴼⵍ ⵓⵟⵟⵓⵏⵏ. ⵜⵓⵜⵜⵔⵊⵎⵉⵏ ⵓⵔ ⵜⵜⵓⵙⵙⵉⵜⵎⵏⵜ.'),
+  rulesIntro: l('Consultez le règlement intérieur transmis par le Club et sa traduction française provisoire.', 'اطلعوا على النظام الداخلي الذي أرسله النادي، بنسخته العربية لسنة 2025.', 'ⵙⵙⵏⴰⵜ ⵉⵍⵓⴳⵏ ⵏ ⵓⵏⴰⴷⵉ ⴷ ⵜⵙⵓⵖⵍⵜ ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵡⵓⵔⵎⴰⵏⵜ.'),
+  rulesNotice: l('Traduction automatique de travail du règlement arabe fourni. Seule la version arabe est la source ; traductions et numérotation à faire valider par le Club.', 'النص العربي أدناه من الوثيقة المقدمة دون تصحيح ترقيمها. الترجمتان الفرنسية والأمازيغية مسودتان آليتان للمراجعة وليستا نسختين معتمدتين.', 'ⵜⴰⵙⵓⵖⵍⵜ ⵜⴰⵡⵓⵔⵎⴰⵏⵜ ⵏ ⵉⵍⵓⴳⵏ ⵉⵄⵕⴰⴱⵏ. ⴰⴹⵕⵉⵚ ⴰⵄⵕⴰⴱ ⴷ ⴰⵙⴰⴳⵎ ⵏⵏⵙ; ⵜⵉⵙⵓⵖⴰⵍ ⴷ ⵓⵟⵟⵓⵏ ⵔⴰⵏ ⴰⵙⵙⵉⵜⵎ ⵏ ⵓⵏⴰⴷⵉ.'),
   legalIntro: l('Informations sur ce site de présentation du Club AGRI.', 'معلومات عن هذا الموقع التعريفي لنادي الفلاحة.', 'ⵜⴰⵍⵖⵓⵜ ⵖⴼ ⴰⵙⵎⵍ ⵏ ⵓⵏⴰⴷⵉ Club AGRI.'),
   legalPublisherTitle: l('Édition du site', 'إدارة الموقع', 'ⴰⵙⵓⴼⵖ ⵏ ⵓⵙⵎⵍ'),
   legalPublisher: l('Ce site présente le Club de l’Agriculture, à Rabat, rattaché à FOS-Agri. L’identité juridique de l’éditeur responsable et ses références d’immatriculation restent à confirmer avant la publication définitive.', 'يقدم هذا الموقع نادي الفلاحة بالرباط، التابع لمؤسسة FOS-Agri. هوية الناشر القانونية ومراجع تسجيله ما زالت تحتاج إلى تأكيد قبل النشر النهائي.', 'ⴰⵙⵎⵍ ⴰⴷ ⵉⵙⵙⴽⵏ Club AGRI ⴳ ⵕⵕⴱⴰⵟ، ⵉⵎⵓⵏ ⴰⴽⴷ FOS-Agri. ⵜⴰⵎⴰⴳⵉⵜ ⵜⴰⵣⵔⴼⴰⵏⵜ ⵏ ⵓⵙⵓⴼⵖ ⵜⵔⴰ ⴰⵙⵙⵉⵜⵎ.'),
@@ -138,7 +139,23 @@ function LoginPanel({ tr }) {
 }
 
 function RulesPage({ tr }) {
-  return <div className="rules-page"><section className="v2-block rules-intro"><p>{tr(words.rulesNotice)}</p></section><nav className="rules-index" aria-label={tr(data.navigation.find(n=>n.id==='rules').label)}>{rulesArabic.chapters.map(chapter=><a key={chapter.id} href={`#${chapter.id}`} onClick={()=>{document.getElementById(chapter.id).open=true}} lang="ar" dir="rtl">{chapter.title}</a>)}</nav><div className="rules-chapters" lang="ar" dir="rtl">{rulesArabic.chapters.map((chapter,index)=><details className="rules-chapter" id={chapter.id} key={chapter.id} open={index===0}><summary>{chapter.title}</summary><div className="rules-chapter-body">{chapter.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}{chapter.articles.map(article=><article className="rules-article" key={article.id} id={article.id}>{article.paragraphs.map((paragraph,i)=><p key={i}>{paragraph}</p>)}</article>)}</div></details>)}</div></div>;
+  const {language}=useLanguage();
+  useEffect(()=>{
+    const openLinkedChapter=()=>{
+      const id=decodeURIComponent(window.location.hash.slice(1));
+      const target=document.getElementById(id);
+      if(target?.classList.contains('rules-chapter')){
+        target.open=true;
+        window.requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+      }
+    };
+    openLinkedChapter();
+    window.addEventListener('hashchange',openLinkedChapter);
+    return ()=>window.removeEventListener('hashchange',openLinkedChapter);
+  },[]);
+  const localized=(key, original)=>language==='ar'?original:rulesTranslations[`${key}:${language==='zgh'?'ber':'fr'}`];
+  const paragraph=(key, original)=><Text>{localized(key,original)}</Text>;
+  return <div className="rules-page"><section className="v2-block rules-intro"><p>{tr(words.rulesNotice)}</p></section><nav className="rules-index" aria-label={tr(data.navigation.find(n=>n.id==='rules').label)}>{rulesArabic.chapters.map(chapter=><a key={chapter.id} href={`#${chapter.id}`} onClick={()=>{document.getElementById(chapter.id).open=true}} lang={language} dir={language==='ar'?'rtl':'ltr'}>{paragraph(`${chapter.id}:title`,chapter.title)}</a>)}</nav><div className="rules-chapters" lang={language} dir={language==='ar'?'rtl':'ltr'}>{rulesArabic.chapters.map((chapter,index)=><details className="rules-chapter" id={chapter.id} key={chapter.id} open={index===0}><summary>{paragraph(`${chapter.id}:title`,chapter.title)}</summary><div className="rules-chapter-body">{chapter.paragraphs.map((text,i)=><p key={i}>{paragraph(`${chapter.id}:paragraph:${i}`,text)}</p>)}{chapter.articles.map(article=><article className="rules-article" key={article.id} id={article.id}>{article.paragraphs.map((text,i)=><p key={i}>{paragraph(`${article.id}:paragraph:${i}`,text)}</p>)}</article>)}</div></details>)}</div></div>;
 }
 
 function LegalPage({ tr }) {

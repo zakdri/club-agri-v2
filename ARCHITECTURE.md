@@ -20,7 +20,7 @@ prestations.html            Services
 cours-plannings.html        Code-native weekly timetables and branded PDF
 ecoles-enfants.html         Sports schools
 galerie.html                Photo gallery
-reglements.html             Full client-supplied Arabic regulation
+reglements.html             Client-supplied Arabic regulation with FR/Tamazight drafts
 mentions-legales.html        Review-stage legal information
 adhesion.html               Membership information
 infrastructures.html        Outdoor, indoor and other Club spaces
@@ -29,6 +29,7 @@ offres.html                 Three source-based offers (including 2027 announceme
 connexion.html              Member-access information, no account backend
 assets/club-data.js          Shared IDs, FR/AR/ZGH content, activity metadata
 assets/rules-ar-2025.json    Extracted Arabic regulation text
+assets/rules-translations.json  FR/Tamazight machine-translation drafts
 src/club.jsx                React homepage and reusable header/footer/page shell
 src/pages/v2-page.jsx       Code-native secondary content and schedule tables
 src/language.jsx            Shared translation context and bidi-safe text
@@ -44,6 +45,7 @@ assets/club-styles.css       Independent responsive visual system
 assets/images/              Local photographs, documented provenance
 scripts/build-pages.cjs     React prerender, bundle and static HTML generation
 scripts/extract-rules.py     Extracts the Arabic regulation from a supplied DOCX
+scripts/translate-rules.py   Generates review-only regulation translations
 scripts/build-schedule-pdf.cjs  Headless print of the shared timetable to PDF
 scripts/serve.cjs           Local preview only; not a production backend
 docs/CONTENT_REVIEW.md      Missing data and editorial/translation validation
