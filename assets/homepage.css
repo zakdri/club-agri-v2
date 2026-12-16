@@ -379,6 +379,6 @@ body{background:#f0f1ee}
 @media(max-width:700px){.club-story-grid{grid-template-columns:1fr}}
 .login-art:before{content:none}
 .login-art span{position:absolute;display:block;aspect-ratio:1;border-radius:50%;background:#e9c91c}
-.login-art span:nth-child(1){width:min(180px,68%);inset-inline-start:13%;top:26%}
-.login-art span:nth-child(2){width:64px;inset-inline-end:8%;top:15%}
-.login-art span:nth-child(3){width:27px;inset-inline-end:15%;bottom:18%}
+.login-art span:nth-child(1){width:min(112px,43%);inset-inline-start:8%;top:36%}
+.login-art span:nth-child(2){width:min(54px,21%);inset-inline-start:60%;top:24%}
+.login-art span:nth-child(3){width:min(24px,10%);inset-inline-start:78%;top:65%}
