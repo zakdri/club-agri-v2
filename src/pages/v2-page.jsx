@@ -126,6 +126,16 @@ function Schedules({ tr }) {
 
 function PackExperience({ tr }) {
   const [open, setOpen] = useState('');
+  useEffect(()=>{
+    if(!open)return;
+    const frame=window.requestAnimationFrame(()=>{
+      document.getElementById(`tarifs-${open}`)?.scrollIntoView({
+        behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',
+        block:'start'
+      });
+    });
+    return ()=>window.cancelAnimationFrame(frame);
+  },[open]);
   return <><div className="pack-intro-links">{data.packs.map(p=><a key={p.id} href={`#pack-${p.id}`}><i className={`fa-solid ${p.icon}`} aria-hidden="true"/>{tr(p.title)}</a>)}</div><div className="pack-detail-list">{data.packs.map((p,index)=>{const detail=data.packDetails[index];return <section className={`pack-detail pack-detail-${p.id}`} id={`pack-${p.id}`} key={p.id} data-reveal><div className="pack-detail-image"><img src={`assets/images/${p.image}`} alt="" width="1200" height="800" loading="lazy" decoding="async"/><span><i className={`fa-solid ${p.icon}`} aria-hidden="true"/></span></div><div className="pack-detail-copy"><span className="pack-number"><bdi dir="ltr">0{index+1} / 03</bdi></span><h2>{tr(p.title)}</h2><p>{tr([words.packFitness,words.packAqua,words.packBoth][index])}</p><div className="pack-detail-actions"><button type="button" aria-expanded={open===p.id} aria-controls={`tarifs-${p.id}`} onClick={()=>setOpen(open===p.id?'':p.id)}>{tr(words.seePrices)} <i className={`fa-solid ${open===p.id?'fa-arrow-up':'fa-arrow-down'}`} aria-hidden="true"/></button><a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></div><div className="pack-benefits"><h3>{tr(words.packIncludes)}</h3><ul>{detail.benefits.map(id=><li key={id}><i className="fa-solid fa-circle-check" aria-hidden="true"/>{tr(data.packBenefits[id])}</li>)}</ul></div>{open===p.id&&<div className="pack-detail-prices" id={`tarifs-${p.id}`}><h3>{tr(words.annual)} — {tr(p.title)}</h3><div className="pack-price-grid">{detail.prices.map((values,row)=><article key={row}><h4>{tr([words.couple,words.adult,words.child][row])}</h4><dl>{values.map((value,col)=><React.Fragment key={col}><dt>{tr([words.active,words.retired,words.external][col])}</dt><dd><bdi dir="ltr">{value.toLocaleString('fr-FR')} DH</bdi></dd></React.Fragment>)}</dl>{row===2&&<small>{tr(words.childAge).replace('{age}',detail.childAge)}</small>}</article>)}</div><p>{tr(words.sourceRates)}</p></div>}</section>})}</div></>;
 }
 
