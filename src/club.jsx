@@ -75,31 +75,6 @@ function Activities() {
     </div><div className="on-site"><span><T id="onSite" /></span><span><Icon name="fa-kit-medical" /><T id="infirmary" /></span><span><Icon name="fa-mosque" /><T id="mosque" /></span></div><div className="activity-routes"><a href="cours-plannings.html">{tr(data.navigation.find(n=>n.id==='schedules').label)} <Icon/></a><a href="infrastructures.html">{tr(data.navigation.find(n=>n.id==='infrastructures').label)} <Icon/></a><a href="ecoles-enfants.html">{tr(data.navigation.find(n=>n.id==='children').label)} <Icon/></a></div></div></section>;
 }
 
-function Testimonials() {
-  const {tr, t} = useLanguage();
-  const [index, setIndex] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const [outgoing, setOutgoing] = useState(null);
-  const [direction, setDirection] = useState(1);
-  const slideTimer = useRef(null);
-  const move = delta => {
-    if (slideTimer.current) window.clearTimeout(slideTimer.current);
-    setOutgoing(index);
-    setDirection(delta);
-    setIndex((index + delta + data.reviews.length) % data.reviews.length);
-    slideTimer.current = window.setTimeout(() => { setOutgoing(null); slideTimer.current = null; }, 420);
-  };
-  useEffect(() => () => window.clearTimeout(slideTimer.current), []);
-  useEffect(() => {
-    if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const timer = window.setInterval(() => move(1), 3400);
-    return () => window.clearInterval(timer);
-  }, [paused, index]);
-  const item = data.reviews[index];
-  const quote = (review, className, hidden=false) => <blockquote key={review.id} className={className} aria-hidden={hidden || undefined}><Icon name="fa-quote-left"/><p>{tr(review.quote)}</p><cite>{tr(review.name)}</cite></blockquote>;
-  return <section className="testimonials-section section" aria-label={tr({fr:'Ce qu’ils disent de nous',ar:'ماذا يقولون عنا',zgh:'ⵎⴰ ⵉⵜⵜⵉⵏⵉⵏ ⵖⴼⵏⵖ'})} onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocusCapture={() => setPaused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false); }}><div className="container"><span className="eyebrow">Club AGRI</span><h2>{tr({fr:'Ce qu’ils disent de nous',ar:'ماذا يقولون عنا',zgh:'ⵎⴰ ⵉⵜⵜⵉⵏⵉⵏ ⵖⴼⵏⵖ'})}</h2><div className="testimonial-single"><div className="testimonial-stage" aria-live="polite">{outgoing !== null && quote(data.reviews[outgoing], `testimonial-out testimonial-${direction > 0 ? 'left' : 'right'}`, true)}{quote(item, outgoing !== null ? `testimonial-in testimonial-${direction > 0 ? 'right' : 'left'}` : '')}</div><div className="testimonial-controls"><button type="button" aria-label={t('previous')} onClick={() => move(-1)}><Icon name="fa-arrow-left"/></button><button type="button" aria-label={t('next')} onClick={() => move(1)}><Icon name="fa-arrow-right"/></button></div></div></div></section>;
-}
-
 function Homepage({ selectPack, selectedPack, openGallery }) {
   const { tr, t } = useLanguage();
   const pack = data.packs.find(item => item.id === selectedPack);
@@ -117,7 +92,6 @@ function Homepage({ selectPack, selectedPack, openGallery }) {
       <div className="container"><SectionHeading prefix="packs" /><div className="pack-grid">{data.packs.map((item, index) => <article key={item.id} className={`pack-card pack-${item.color}`} data-reveal data-delay={index * 80}><div className="pack-visual"><img src={`assets/images/${item.image}`} alt="" width="1536" height="1024" loading="lazy" decoding="async"/><span className="pack-index"><bdi dir="ltr">{String(index + 1).padStart(2, '0')}</bdi></span></div><div className="pack-content"><span className="pack-label"><T id="packLabel" /></span><h3>{tr(item.title)}</h3><a className="pack-action" data-select-pack={item.id} href={`packs.html#pack-${item.id}`} aria-label={`${t('packCta')} — ${tr(item.title)}`}><T id="packCta" /><Icon /></a></div></article>)}</div></div>
     </section>
     <section className="section schools-section" id="ecoles-enfants"><div className="container schools-grid"><div className="section-copy" data-reveal><Eyebrow id="schoolsKicker" /><h2><T id="schoolsTitle" /></h2><p><T id="schoolsIntro" /></p><div className="school-facts"><span><Icon name="fa-child-reaching" /><T id="schoolsCount" /></span><span><Icon name="fa-calendar-days" /><T id="schoolsDetails" /></span></div><a className="text-button schools-cta" href="#informations-pratiques"><T id="schoolsCta" /><Icon /></a></div><div className="school-list">{data.schools.map((item, index) => <article key={item.id} data-reveal data-delay={index * 80}><span className="school-icon"><Icon name={item.icon} /></span><div><h3>{tr(item.title)}</h3><p>{tr(item.description)}</p></div></article>)}</div></div></section>
-    <Testimonials />
     <section className="section gallery-section" id="galerie"><div className="container"><SectionHeading prefix="gallery" /><div className="gallery-grid">{data.gallery.map((item, index) => <a className="gallery-photo" href={`assets/images/${item.file}`} key={item.id} data-gallery={index} aria-label={`${t('enlarge')} — ${tr(item.title)}`} onClick={event => { event.preventDefault(); openGallery(index, event.currentTarget); }}><Image item={item} /><span className="gallery-caption">{tr(item.title)}<span className="gallery-enlarge"><Icon name="fa-expand" /></span></span></a>)}</div></div></section>
     <section className="membership-section" id="adhesion"><div className="container membership-grid" id="membership-content"><div className="membership-copy" data-reveal><Eyebrow id="membershipKicker" /><h2><T id="membershipTitle" /></h2><p><T id="membershipIntro" /></p>{pack && <div className="selected-pack" aria-live="polite"><span><T id="packSelected" /> : <bdi dir="ltr">{pack.name}</bdi></span><button className="icon-button" data-clear-pack aria-label={t('removePack')} onClick={() => { selectPack(''); document.querySelector('#membership-content a').focus({ preventScroll: true }); }}><Icon name="fa-xmark" /></button></div>}<a className="button button-light" href="#packs"><T id="discoverPacks" /><Icon /></a></div><ol className="membership-steps">{data.steps.map((item, index) => <li key={index} data-reveal data-delay={index * 80}><span className="step-number"><bdi dir="ltr">{String(index + 1).padStart(2, '0')}</bdi></span><span>{tr(item)}</span></li>)}</ol></div></section>
   </main>;

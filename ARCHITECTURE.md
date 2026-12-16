@@ -21,12 +21,12 @@ cours-plannings.html        Code-native weekly timetables and branded PDF
 ecoles-enfants.html         Sports schools
 galerie.html                Photo gallery
 reglements.html             Client-supplied Arabic regulation with FR/Tamazight drafts
-mentions-legales.html        Review-stage legal information
+mentions-legales.html        Factual site information; FOS-Agri editor named by client
 adhesion.html               Membership information
 infrastructures.html        Outdoor, indoor and other Club spaces
 actualites.html             Three undated editorial Club stories
 offres.html                 Three source-based offers (including 2027 announcement)
-connexion.html              Member-access information, no account backend
+connexion.html              Member contact information, no account backend
 assets/club-data.js          Shared IDs, FR/AR/ZGH content, activity metadata
 assets/rules-ar-2025.json    Extracted Arabic regulation text
 assets/rules-translations.json  FR/Tamazight machine-translation drafts

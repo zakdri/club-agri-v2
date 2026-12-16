@@ -15,7 +15,7 @@
     { id: 'membership', file: 'adhesion.html', label: l('Adhésion', 'الانخراط', 'ⴰⵎⵓⵏ') },
     { id: 'news', file: 'actualites.html', label: l('Actualités', 'الأخبار', 'ⵉⵏⵖⵎⵉⵙⵏ') },
     { id: 'offers', file: 'offres.html', label: l('Offres', 'العروض', 'ⵜⵉⵙⵉⵡⵉⵏ') },
-    { id: 'login', file: 'connexion.html', label: l('Connexion', 'تسجيل الدخول', 'ⴰⴽⵛⵓⵎ') }
+    { id: 'login', file: 'connexion.html', label: l('Espace adhérent', 'فضاء المنخرطين', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ') }
   ];
   const mainMenu = [
     { id: 'home', file: 'index.html', label: l('ACCUEIL', 'الرئيسية', 'ⴰⵙⵏⵓⴱⴳ'), children: [] },
@@ -69,19 +69,15 @@
     search: l('Rechercher', 'بحث', 'ⵔⵣⵓ'),
     searchPlaceholder: l('Rechercher une rubrique…', 'ابحث عن قسم…', 'ⵔⵣⵓ ⵖⴼ ⵜⴰⵎⴰ…'),
     noResults: l('Aucun résultat', 'لا توجد نتائج', 'ⵓⵔ ⵉⵍⵍⵉ ⵓⴼⴰⵢ'),
-    login: l('SE CONNECTER', 'تسجيل الدخول', 'ⴰⵙⴽⵛⵎ'),
-    loginPending: l('Espace adhérent à venir.', 'فضاء المنخرطين قريباً.', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ ⴰⴷ ⵢⴰⵙ.'),
+    login: l('ESPACE ADHÉRENT', 'فضاء المنخرطين', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ'),
     flashNews: l('FLASH ACTUALITÉS', 'أخبار النادي', 'ⵉⵏⵖⵎⵉⵙⵏ ⵏ ⵓⵏⴰⴷⵉ'),
     quickAccess: l('ACCÈS RAPIDES', 'روابط سريعة', 'ⵉⵙⵖⵡⴰⵏ ⵉⵎⵖⵍⴰⵏ'),
     joinClub: l('Rejoindre le club', 'الانضمام إلى النادي', 'ⴰⵎⵓⵏ ⵖⵔ ⵓⵏⴰⴷⵉ'),
     siteMap: l('Plan du site', 'خريطة الموقع', 'ⴰⵖⴰⵡⴰⵙ ⵏ ⵓⵙⵎⵍ'),
     contact: l('Contact', 'اتصل بنا', 'ⴰⵎⵢⴰⵡⴰⴹ'),
-    pending: l('à venir', 'قريباً', 'ⴰⴷ ⵢⴰⵙ'),
     addressPending: l("Club de l'Agriculture, Belarbi El Alaoui, Av Abderrahim Bouabid, Rabat", "نادي الفلاحة، بلعربي العلوي، شارع عبد الرحيم بوعبيد، الرباط", "ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ، Belarbi El Alaoui، Av Abderrahim Bouabid، ⵕⵕⴱⴰⵟ"),
-    phonePending: l('Numéro à confirmer', 'الرقم في انتظار التأكيد', 'ⵓⵟⵟⵓⵏ ⴰⴷ ⵉⵜⵜⵓⵙⵏⵜⴰ'),
     socials: l('Réseaux sociaux', 'شبكات التواصل', 'ⵉⵥⴹⵡⴰⵏ ⵉⵏⴰⵎⵓⵏⵏ'),
     instagramLabel: l("Instagram du Club de l'Agriculture", 'إنستغرام نادي الفلاحة', 'Instagram ⵏ ⵓⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ'),
-    socialsPending: l('Liens officiels à confirmer', 'الروابط الرسمية في انتظار التأكيد', 'ⵉⵙⵖⵡⴰⵏ ⵓⵏⵚⵉⴱⵏ ⴰⴷ ⵜⵜⵓⵙⵏⵜⴰⵏ'),
     memberSpace: l('Espace adhérent', 'فضاء المنخرطين', 'ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ'),
     pauseVideo: l('Mettre la vidéo en pause', 'إيقاف الفيديو مؤقتًا', 'ⵙⴱⴷⴷ ⴰⵙⴼⵉⵍⵎ'),
     playVideo: l('Lire la vidéo', 'تشغيل الفيديو', 'ⵙⵙⵍⴽⵎ ⴰⵙⴼⵉⵍⵎ'),
@@ -166,7 +162,7 @@
   const offers = [
     {id:'padel', icon:'fa-table-tennis-paddle-ball', image:'activity-padel-v2.webp', title:l('Padel : jouer à votre rythme','البادل: العب على إيقاعك','ⴱⴰⴷⵍ: ⵓⵔⴰⵔ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⴽ'), summary:l('Séances, carnets et cours sur les terrains du Club.','حصص ودفاتر ودروس في ملاعب النادي.','ⵜⵉⵎⵍⵉⵍⵉⵏ ⴷ ⵜⵎⵙⵉⵔⵉⵏ ⴳ ⵉⵏⵔⴰⵔⵏ ⵏ ⵓⵏⴰⴷⵉ.')},
     {id:'aqua', icon:'fa-person-swimming', image:'pack-aqua-v2.webp', title:l('Pack Aqua','باقة أكوا','ⵜⴰⴽⵎⵎⵉⵍⵜ ⵏ ⵡⴰⵎⴰⵏ'), summary:l('La piscine couverte et les espaces de plein air dans une formule.','المسبح المغطى والفضاءات الخارجية في باقة واحدة.','ⴰⵎⵙⵙⵓⵙ ⴷ ⵉⴷⵖⴰⵔⵏ ⵏ ⴱⵕⵕⴰ ⴳ ⵢⴰⵜ ⵜⴰⴽⵎⵎⵉⵍⵜ.')},
-    {id:'packs-2027', icon:'fa-tags', image:'pack-aqua-fitness-v2.webp', title:l('Formules 2027 annoncées','باقات 2027 المعلنة','ⵜⵉⴽⵎⵎⵉⵍⵉⵏ ⵏ 2027'), summary:l('Une annonce pour 2027, sous réserve de validation des conditions.','إعلان لسنة 2027 رهين بتأكيد الشروط.','ⵜⴰⵍⵖⵓⵜ ⵏ 2027 ⵙ ⵓⵙⵙⵉⵜⵎ ⵏ ⵜⵡⵜⵜⴰⵙ.')}
+    {id:'packs-2027', icon:'fa-tags', image:'pack-aqua-fitness-v2.webp', title:l('Formules 2027','باقات 2027','ⵜⵉⴽⵎⵎⵉⵍⵉⵏ ⵏ 2027'), summary:l('Découvrez les avantages annoncés pour 2027.','اكتشفوا المزايا المعلنة لسنة 2027.','ⵙⵙⵏⴰⵜ ⵜⵉⵙⵉⵡⵉⵏ ⵏ 2027.')}
   ];
   const offerFacts = {
     padel: [
@@ -184,7 +180,7 @@
     'packs-2027': [
       l('Annonce 2027 pour la formule Aqua & Fitness : –30 % retraités, –20 % actifs, –10 % externes.','إعلان 2027 لباقة أكوا واللياقة: تخفيض 30٪ للمتقاعدين، و20٪ للنشيطين، و10٪ للخارجيين.','ⵜⴰⵍⵖⵓⵜ 2027 ⵉ Aqua & Fitness: -30 % ⵉ ⵉⵎⵙⵓⴼⴼⵖⵏ, -20 % ⵉ ⵉⵎⵙⵙⵓⵔⵉⵏ, -10 % ⵉ ⵉⴱⵕⵕⴰⵏⵉⵏ.'),
       l('Paiement en deux tranches, réductions pour règlement anticipé et jusqu’à quatre mois offerts selon la date d’inscription : modalités annoncées pour 2027.','الأداء على دفعتين، وتخفيضات للأداء المبكر، وحتى أربعة أشهر مجانية حسب تاريخ التسجيل: شروط معلنة لسنة 2027.','ⴰⴷⴼⵓⵔ ⵙ ⵙⵉⵏ ⵓⵎⵔⴰⴷⵏ, ⵜⵉⵎⵣⵔⵉⵏ ⵉⵏⵇⵇⵙⵏ ⴷ ⴰⵔ 4 ⵉⵢⵢⵉⵔⵏ ⵉⴱⵍⴰⵛ ⴳ 2027.'),
-      l('Offre annoncée pour 2027 ; dates et conditions d’application à confirmer auprès du Club.','عرض معلن لسنة 2027؛ تُؤكد تواريخه وشروطه لدى النادي.','ⵜⴰⵍⵖⵓⵜ ⵏ 2027; ⵙⵇⵙⴰⵜ ⴰⵏⴰⴷⵉ ⵖⴼ ⵜⵡⵜⵜⴰⵙ.')
+      l('Pour les dates et conditions de ces formules, contactez l’accueil du Club.','لمعرفة تواريخ هذه الباقات وشروطها، تواصلوا مع استقبال النادي.','ⵉ ⵉⵙⴳⴳⵯⴰⵙⵏ ⴷ ⵜⵡⵜⵜⴰⵙ ⵏ ⵜⴽⵎⵎⵉⵍⵉⵏ، ⵎⵢⴰⵡⴰⴹⴰⵜ ⴰⴽⴷ ⵜⵉⴳⵎⵎⵉ ⵏ ⵓⵏⴰⴷⵉ.')
     ]
   };
   const serviceGroups = [
@@ -200,13 +196,6 @@
       {id:'infirmary', text:l('Infirmerie','مستوصف','ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ')},
       {id:'mosque', text:l('Mosquée','مسجد','ⵜⴰⵎⵣⴳⵉⴷⴰ')}
     ]}
-  ];
-  const reviews = [
-    {id:'youssef', name:l('Youssef B.','يوسف ب.','ⵢⵓⵙⵙⴼ ⴱ.'), quote:l('Un lieu où l’on aime bouger et se retrouver.','مكان نحب فيه الحركة واللقاء.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ.')},
-    {id:'hamza', name:l('Hamza E.','حمزة إ.','ⵀⴰⵎⵣⴰ ⵉ.'), quote:l('Des moments sportifs à partager en famille.','لحظات رياضية نتقاسمها مع العائلة.','ⵜⵉⴳⴰⵡⵉⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴰⴽⴷ ⵜⵡⴰⵛⵓⵏⵜ.')},
-    {id:'amine', name:l('Amine T.','أمين ت.','ⴰⵎⵉⵏ ⵜ.'), quote:l('Chaque visite donne envie de revenir.','كل زيارة تجعلنا نرغب في العودة.','ⴽⵓ ⵜⵉⵔⵣⵉⵜ ⵜⵙⵙⴱⴷⴰⴷ ⴰⵏⵖ ⴰⴷ ⵏⵓⵖⴰⵍ.')},
-    {id:'rachid', name:l('Rachid M.','رشيد م.','ⵔⴰⵛⵉⴷ ⵎ.'), quote:l('Un cadre agréable pour découvrir de nouvelles activités.','فضاء جميل لاكتشاف أنشطة جديدة.','ⴰⴷⵖⴰⵔ ⵉⵥⵉⵍⵏ ⵉ ⵓⵙⵙⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ.')},
-    {id:'nabil', name:l('Nabil A.','نبيل أ.','ⵏⴰⴱⵉⵍ ⴰ.'), quote:l('Le plaisir de pratiquer à son rythme.','متعة ممارسة الرياضة على وتيرتنا.','ⴰⵙⵙⴼⵍⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⵖ.')}
   ];
   const stats = [
     { value: '8', unit: l('hectares', 'هكتارات', 'ⵀⵉⴽⵜⴰⵕⵏ'), label: l('de nature et de vie', 'من الطبيعة والحياة', 'ⵏ ⵓⴳⴰⵎⴰ ⴷ ⵜⵓⴷⵔⵜ') },
@@ -278,5 +267,5 @@
     l('Se renseigner sur les conditions', 'الاستفسار عن الشروط', 'ⴰⵙⵇⵙⵉ ⵖⴼ ⵜⵉⵡⵜⵜⴰⵙ'),
     l('Préparer son inscription', 'الاستعداد للتسجيل', 'ⴰⵙⵡⵊⴷ ⵏ ⵓⵙⵙⵊⵍ')
   ];
-  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, packBenefits, packDetails, entranceFees, schools, serviceGroups, gallery, steps, news, offers, offerFacts, quickLinks, reviews, languages: ['fr','ar','zgh'] };
+  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, packBenefits, packDetails, entranceFees, schools, serviceGroups, gallery, steps, news, offers, offerFacts, quickLinks, languages: ['fr','ar','zgh'] };
 })(globalThis);

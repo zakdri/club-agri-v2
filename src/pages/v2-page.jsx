@@ -16,10 +16,9 @@ const words = {
   spinningCapacity: l('1 h par séance · 19 places maximum', 'ساعة لكل حصة · 19 مكاناً كحد أقصى', '1 h ⵉ ⴽⵓ ⵜⴰⵎⵍⵉⵍⵜ · 19 ⵏ ⵉⴷⵖⴰⵔⵏ'),
   spinningIntro: l('Séances dans une salle dédiée, encadrées par un coach professionnel.', 'حصص في قاعة مخصصة بإشراف مدرب محترف.', 'ⵜⵉⵎⵍⵉⵍⵉⵏ ⴳ ⵓⴷⵖⴰⵔ ⵉⵥⵍⵉⵏ ⵙ ⵓⵙⵍⵎⴰⴷ ⴰⵎⵙⵙⵏ.'),
   spinningReservation: l('Réservation obligatoire au 05 37 67 00 16 ou à l’administration du Club.', 'الحجز إلزامي على 05 37 67 00 16 أو لدى إدارة النادي.', 'ⴰⵙⵓⴳⵔ ⵉⵙⵙⵏⵜⵉ ⵙ 05 37 67 00 16 ⵏⵖ ⴳ ⵓⵏⴰⴷⵉ.'),
-  spinningProvisional: l('Planning provisoire, sous réserve de modification.', 'البرنامج مؤقت وقابل للتغيير.', 'ⴰⵖⴰⵡⴰⵙ ⵓⵔ ⵉⴽⵎⵉⵍ, ⵉⵣⴷⴰⵔ ⴰⴷ ⵉⵜⵜⵓⵙⵏⴼⵍ.'),
-  email: l('Adresse e-mail', 'البريد الإلكتروني', 'ⵜⴰⵏⵙⴰ ⵏ ⵉⵎⴰⵢⵍ'),
-  password: l('Mot de passe', 'كلمة المرور', 'ⴰⵡⴰⵍ ⵏ ⵓⵣⵣⵔⴰⵢ'),
-  unavailable: l('La connexion n’est pas encore disponible. Aucun identifiant n’a été transmis.', 'تسجيل الدخول غير متاح بعد. لم تُرسل أي بيانات.', 'ⴰⴽⵛⵓⵎ ⵓⵔ ⵉⵍⵍⵉ ⴰⵙⵙⴰ. ⵓⵔ ⵜⵜⵢⴰⵣⵏ ⵡⴰⵍⵓ ⵏ ⵓⵙⵎⴰⴽ.'),
+  spinningProvisional: l('Les horaires peuvent évoluer. Confirmez votre séance auprès du Club.', 'قد تتغير المواعيد. تأكدوا من حصتكم لدى النادي.', 'ⵉⵣⴷⴰⵔ ⴰⴷ ⵙⵏⴼⵍⵏ ⵉⵙⵔⴰⴳⵏ. ⵙⵙⵉⵜⵎⴰⵜ ⵜⴰⵎⵍⵉⵍⵜ ⵏⵏⵓⵏ ⴳ ⵓⵏⴰⴷⵉ.'),
+  memberContact: l('Pour votre adhésion et les services réservés aux membres, contactez directement l’accueil du Club.', 'للانخراط والخدمات المخصصة للأعضاء، تواصلوا مباشرة مع استقبال النادي.', 'ⵉ ⵓⵎⵓⵏ ⴷ ⵜⵎⵙⵙⵓⵔⵉⵏ ⵏ ⵉⵎⵓⵏⵏ، ⵎⵢⴰⵡⴰⴹⴰⵜ ⴰⴽⴷ ⵜⵉⴳⵎⵎⵉ ⵏ ⵓⵏⴰⴷⵉ.'),
+  memberIntro: l('Toutes les informations utiles pour les adhérents du Club.', 'معلومات مفيدة لمنخرطي النادي.', 'ⵜⴰⵍⵖⵓⵜ ⵉ ⵉⵎⵓⵏⵏ ⵏ ⵓⵏⴰⴷⵉ.'),
   discover: l('Découvrir la formule', 'اكتشاف الباقة', 'ⵙⵙⵏ ⵜⴰⴽⵎⵎⵉⵍⵜ'),
   newsIntro: l('Trois regards sur la vie du Club.', 'ثلاث نظرات على حياة النادي.', 'ⴽⵕⴰⴹ ⵏ ⵜⵎⵓⵖⵍⵉⵡⵉⵏ ⵖⴼ ⵜⵓⴷⵔⵜ ⵏ ⵓⵏⴰⴷⵉ.'),
   offersIntro: l('Padel, piscine et formules : explorez les possibilités du Club.', 'البادل والمسبح والباقات: اكتشفوا خيارات النادي.', 'ⴱⴰⴷⵍ ⴷ ⵓⵎⵙⵙⵓⵙ ⴷ ⵜⴽⵎⵎⵉⵍⵉⵏ: ⵙⵙⵏⴰⵜ ⴰⵏⴰⴷⵉ.'),
@@ -48,20 +47,17 @@ const words = {
   active: l('Actif', 'عامل', 'ⴰⵎⵙⵙⵓⵔⵉ'), retired: l('Retraité', 'متقاعد', 'ⴰⵎⵙⵓⴼⴼⵖ'), external: l('Externe', 'خارجي', 'ⴰⴱⵕⵕⴰⵏⵉ'),
   couple: l('Couple', 'زوجان', 'ⴰⵙⵍⵉ ⴷ ⵜⵙⵍⵉⵜ'), adult: l('Adulte', 'بالغ', 'ⴰⵎⵇⵇⵔⴰⵏ'), child: l('Enfant', 'طفل', 'ⴰⴼⵔⵓⵅ'),
   contact: l('Renseignez-vous auprès du Club pour confirmer les modalités.', 'استفسروا لدى النادي لتأكيد الشروط.', 'ⵙⵇⵙⴰⵜ ⴰⵏⴰⴷⵉ ⵉ ⵓⵙⵙⵉⵜⵎ ⵏ ⵜⵉⵡⵜⵜⴰⵙ.'),
-  rulesIntro: l('Consultez le règlement intérieur transmis par le Club et sa traduction française provisoire.', 'اطلعوا على النظام الداخلي الذي أرسله النادي، بنسخته العربية لسنة 2025.', 'ⵙⵙⵏⴰⵜ ⵉⵍⵓⴳⵏ ⵏ ⵓⵏⴰⴷⵉ ⴷ ⵜⵙⵓⵖⵍⵜ ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵡⵓⵔⵎⴰⵏⵜ.'),
-  rulesNotice: l('Traduction automatique de travail du règlement arabe fourni. Seule la version arabe est la source ; traductions et numérotation à faire valider par le Club.', 'النص العربي أدناه من الوثيقة المقدمة دون تصحيح ترقيمها. الترجمتان الفرنسية والأمازيغية مسودتان آليتان للمراجعة وليستا نسختين معتمدتين.', 'ⵜⴰⵙⵓⵖⵍⵜ ⵜⴰⵡⵓⵔⵎⴰⵏⵜ ⵏ ⵉⵍⵓⴳⵏ ⵉⵄⵕⴰⴱⵏ. ⴰⴹⵕⵉⵚ ⴰⵄⵕⴰⴱ ⴷ ⴰⵙⴰⴳⵎ ⵏⵏⵙ; ⵜⵉⵙⵓⵖⴰⵍ ⴷ ⵓⵟⵟⵓⵏ ⵔⴰⵏ ⴰⵙⵙⵉⵜⵎ ⵏ ⵓⵏⴰⴷⵉ.'),
-  legalIntro: l('Informations sur ce site de présentation du Club AGRI.', 'معلومات عن هذا الموقع التعريفي لنادي الفلاحة.', 'ⵜⴰⵍⵖⵓⵜ ⵖⴼ ⴰⵙⵎⵍ ⵏ ⵓⵏⴰⴷⵉ Club AGRI.'),
+  rulesIntro: l('Consultez le règlement intérieur du Club de l’Agriculture.', 'اطلعوا على النظام الداخلي لنادي الفلاحة.', 'ⵙⵙⵏⴰⵜ ⵉⵍⵓⴳⵏ ⵏ ⵓⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ.'),
+  rulesNotice: l('Texte original en arabe. Les traductions française et amazighe sont automatiques et fournies pour la lecture.', 'النص الأصلي بالعربية. الترجمتان الفرنسية والأمازيغية آليتان للقراءة.', 'ⴰⴹⵕⵉⵚ ⴰⵏⴰⵙⵍⵉ ⵙ ⵜⵄⵕⴰⴱⵜ. ⵜⵉⵙⵓⵖⴰⵍ ⵜⵉⴼⵕⴰⵏⵚⵉⵙⵜ ⴷ ⵜⵎⴰⵣⵉⵖⵜ ⵜⵡⵓⵔⵎⴰⵏⵜⵉⵏ ⵉ ⵜⵖⵓⵔⵉ.'),
+  legalIntro: l('Informations relatives au site du Club de l’Agriculture.', 'معلومات تخص موقع نادي الفلاحة.', 'ⵜⴰⵍⵖⵓⵜ ⵖⴼ ⴰⵙⵎⵍ ⵏ ⵓⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ.'),
   legalPublisherTitle: l('Édition du site', 'إدارة الموقع', 'ⴰⵙⵓⴼⵖ ⵏ ⵓⵙⵎⵍ'),
-  legalPublisher: l('Ce site présente le Club de l’Agriculture, à Rabat, rattaché à FOS-Agri. L’identité juridique de l’éditeur responsable et ses références d’immatriculation restent à confirmer avant la publication définitive.', 'يقدم هذا الموقع نادي الفلاحة بالرباط، التابع لمؤسسة FOS-Agri. هوية الناشر القانونية ومراجع تسجيله ما زالت تحتاج إلى تأكيد قبل النشر النهائي.', 'ⴰⵙⵎⵍ ⴰⴷ ⵉⵙⵙⴽⵏ Club AGRI ⴳ ⵕⵕⴱⴰⵟ، ⵉⵎⵓⵏ ⴰⴽⴷ FOS-Agri. ⵜⴰⵎⴰⴳⵉⵜ ⵜⴰⵣⵔⴼⴰⵏⵜ ⵏ ⵓⵙⵓⴼⵖ ⵜⵔⴰ ⴰⵙⵙⵉⵜⵎ.'),
+  legalPublisher: l('FOS-Agri · Club de l’Agriculture, Rabat.', 'FOS-Agri · نادي الفلاحة، الرباط.', 'FOS-Agri · ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ، ⵕⵕⴱⴰⵟ.'),
   legalContactTitle: l('Contact', 'التواصل', 'ⴰⵎⵢⴰⵡⴰⴹ'),
   legalHostingTitle: l('Hébergement', 'الاستضافة', 'ⴰⵙⵏⵓⴱⴳ ⵏ ⵓⵙⵎⵍ'),
-  legalHosting: l('Cette version de présentation est publiée sur GitHub Pages. Les coordonnées et modalités d’hébergement définitives seront précisées avant la mise en production.', 'هذه النسخة التعريفية منشورة على GitHub Pages. ستُحدد معلومات الاستضافة النهائية قبل الإطلاق الرسمي.', 'ⵜⴰⵏⵏⴰⵢⵜ ⴰⴷ ⵜⵙⵙⵓⴼⵖ ⴳ GitHub Pages. ⵜⴰⵍⵖⵓⵜ ⵏ ⵓⵙⵏⵓⴱⴳ ⵜⵔⴰ ⴰⵙⵙⵉⵜⵎ.'),
+  legalHosting: l('Le site est hébergé sur GitHub Pages.', 'يُستضاف الموقع على GitHub Pages.', 'ⴰⵙⵎⵍ ⵉⵜⵜⵓⵙⵏⵓⴱⴳ ⴳ GitHub Pages.'),
   legalPrivacyTitle: l('Données personnelles', 'المعطيات الشخصية', 'ⵉⵙⴼⴽⴰ ⵉⵎⴰⵏⵉⵏ'),
-  legalPrivacy: l('Le site mémorise uniquement la langue choisie dans votre navigateur. L’espace adhérent ne fonctionne pas encore et son formulaire ne transmet aucun identifiant. Aucun paiement ou réservation n’est effectué sur ce site.', 'يحتفظ الموقع فقط باللغة المختارة في متصفحكم. فضاء المنخرط غير مفعل بعد، واستمارة الدخول لا ترسل أي بيانات. لا تُنجز أي عملية أداء أو حجز على هذا الموقع.', 'ⴰⵙⵎⵍ ⵉⵙⵎⴰⵢⵏⵓ ⵜⵓⵜⵍⴰⵢⵜ ⵜⵉⵜⵜⵓⴼⵔⵏⵏ ⴳ ⵓⵎⵙⵙⴰⵔⴰ. ⴰⴷⵖⴰⵔ ⵏ ⵉⵎⵓⵏⵏ ⵓⵔ ⵉⵔⵎⵉ ⴰⵙⵙⴰ. ⵓⵔ ⵉⵍⵍⵉ ⵓⴷⴼⵓⵔ ⵏⵖ ⴰⵙⵓⴳⵔ.'),
-  legalMediaTitle: l('Contenus et visuels', 'المحتوى والصور', 'ⴰⴳⴱⵓⵔ ⴷ ⵜⵡⵍⴰⴼⵉⵏ'),
-  legalMedia: l('Les textes, visuels et traductions de cette présentation sont en cours de validation. Les droits de réutilisation des photographies doivent être confirmés avant la publication définitive.', 'نصوص وصور وترجمات هذه النسخة قيد المراجعة. يجب تأكيد حقوق إعادة استعمال الصور قبل النشر النهائي.', 'ⵉⴹⵕⵉⵚⵏ ⴷ ⵜⵡⵍⴰⴼⵉⵏ ⴷ ⵜⵓⵜⵜⵔⵊⵎⵉⵏ ⵜⵜⴰⵙⵙⵉⵜⵎⵏⵜ. ⵉⵣⵔⴼⴰⵏ ⵏ ⵜⵡⵍⴰⴼⵉⵏ ⵜⵔⴰⵏ ⴰⵙⵙⵉⵜⵎ.'),
-  pending: l('Les détails seront publiés après validation par le Club.', 'ستُنشر التفاصيل بعد موافقة النادي.', 'ⵔⴰⴷ ⴷ ⵏⴼⴼⵖ ⵜⵉⵍⵖⴰ ⴹⴰⵕⵜ ⵓⵙⵙⵉⵜⵎ ⵏ ⵓⵏⴰⴷⵉ.'),
-  sunday: l('Dimanche : circuit training. Horaire à préciser.', 'الأحد: تدريب دائري. الموعد سيحدد لاحقاً.', 'ⴰⵙⴰⵎⴰⵙ: ⴰⵙⵙⵍⵎⴷ ⴰⵎⴷⵡⵉⵔ. ⴰⵙⵔⴰⴳ ⴰⴷ ⵢⴰⵙ.')
+  legalPrivacy: l('Votre choix de langue est enregistré localement dans votre navigateur. Pour toute question relative au site, contactez le Club aux coordonnées ci-dessous.', 'يُحفظ اختيار اللغة محلياً في متصفحكم. للاستفسار عن الموقع، اتصلوا بالنادي عبر البيانات أدناه.', 'ⴰⴼⵔⴰⵏ ⵏ ⵜⵓⵜⵍⴰⵢⵜ ⵉⵜⵜⵓⵃⵔⴰⵣ ⴳ ⵓⵎⵙⵙⴰⵔⴰ ⵏⵏⵓⵏ. ⵉ ⵓⵙⵇⵙⵉ ⵖⴼ ⵓⵙⵎⵍ، ⵎⵢⴰⵡⴰⴹⴰⵜ ⴰⴽⴷ ⵓⵏⴰⴷⵉ.'),
+  sunday: l('Circuit training le dimanche : horaire auprès de l’accueil du Club.', 'التدريب الدائري يوم الأحد: التوقيت لدى استقبال النادي.', 'ⴰⵙⵙⵍⵎⴷ ⴰⵎⴷⵡⵉⵔ ⴰⵙⴰⵎⴰⵙ: ⴰⵙⵔⴰⴳ ⴳ ⵜⵉⴳⵎⵎⵉ ⵏ ⵓⵏⴰⴷⵉ.')
 };
 
 const range = (start, end, prefix) => Array.from({ length: end - start + 1 }, (_, i) => `${prefix}${i + 1}`);
@@ -134,8 +130,7 @@ function PackExperience({ tr }) {
 }
 
 function LoginPanel({ tr }) {
-  const [notice, setNotice] = useState(false);
-  return <section className="login-panel" data-reveal><span className="offer-icon"><i className="fa-solid fa-user-lock" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><form onSubmit={event=>{event.preventDefault();event.currentTarget.reset();setNotice(true)}}><label>{tr(words.email)}<input type="email" name="email" autoComplete="username" required/></label><label>{tr(words.password)}<input type="password" name="password" autoComplete="current-password" required/></label><button type="submit">{tr(data.navigation.find(item=>item.id==='login').label)}</button></form>{notice&&<p role="status">{tr(words.unavailable)}</p>}<p>{tr(data.text.loginPending)}</p><a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></section>;
+  return <section className="login-panel" data-reveal><span className="offer-icon"><i className="fa-solid fa-user-group" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><p>{tr(words.memberContact)}</p><p><a href="tel:+212537670016" dir="ltr">05 37 67 00 16</a></p><a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></section>;
 }
 
 function RulesPage({ tr }) {
@@ -162,8 +157,7 @@ function LegalPage({ tr }) {
   const sections = [
     [words.legalPublisherTitle, words.legalPublisher],
     [words.legalHostingTitle, words.legalHosting],
-    [words.legalPrivacyTitle, words.legalPrivacy],
-    [words.legalMediaTitle, words.legalMedia]
+    [words.legalPrivacyTitle, words.legalPrivacy]
   ];
   return <div className="legal-page"><div className="legal-grid">{sections.map(([title,body],index)=><section className="v2-block legal-card" key={index}><h2>{tr(title)}</h2><p>{tr(body)}</p></section>)}</div><section className="v2-block legal-contact"><h2>{tr(words.legalContactTitle)}</h2><p>{tr(data.text.addressPending)}</p><p><a href="tel:+212537670016" dir="ltr">05 37 67 00 16</a></p></section></div>;
 }
@@ -172,7 +166,7 @@ export function V2Page({page}) {
   const {tr}=useLanguage();
   const item=data.navigation.find(n=>n.id===page);
   if(!item) throw Error(`Unknown page ${page}`);
-  return <main id="main" className={`v2-page v2-page-${page}`}><div className="container"><div className="v2-intro" data-reveal><span className="eyebrow">Club AGRI</span><h1>{tr(item.label)}</h1><p>{tr(page==='packs'?words.packIntro:page==='schedules'?words.scheduleIntro:page==='news'?words.newsIntro:page==='offers'?words.offersIntro:page==='rules'?words.rulesIntro:page==='legal'?words.legalIntro:words.intro)}</p></div>
+  return <main id="main" className={`v2-page v2-page-${page}`}><div className="container"><div className="v2-intro" data-reveal><span className="eyebrow">Club AGRI</span><h1>{tr(item.label)}</h1><p>{tr(page==='packs'?words.packIntro:page==='schedules'?words.scheduleIntro:page==='news'?words.newsIntro:page==='offers'?words.offersIntro:page==='rules'?words.rulesIntro:page==='legal'?words.legalIntro:page==='login'?words.memberIntro:words.intro)}</p></div>
     {page==='schedules'?<Schedules tr={tr}/>:null}
     {page==='packs'?<PackExperience tr={tr}/>:null}
     {page==='news'?<div className="news-grid">{data.news.map((n,i)=><article className="news-article" id={n.id} key={n.id} data-reveal><img className="news-image" src={`assets/images/${n.image}`} alt="" loading="lazy" decoding="async"/><div className="news-copy"><span className="news-number"><bdi dir="ltr">0{i+1}</bdi></span><h2>{tr(n.title)}</h2><p>{tr(n.body)}</p><p>{tr(n.detail)}</p><a href={n.id==='ecoles'?'ecoles-enfants.html':'index.html#activites'}>{tr(words.discover)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></article>)}</div>:null}
