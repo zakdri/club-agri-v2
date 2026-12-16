@@ -262,10 +262,26 @@
     { id: 'fitness', file: 'club-fitness.webp', title: l('La salle de fitness', 'قاعة اللياقة البدنية', 'ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ ⵏ ⵜⴼⴳⴳⴰ') },
     { id: 'cafe', file: 'club-cafe.webp', title: l('La cafétéria de la piscine plein air', 'مقهى المسبح الخارجي', 'ⴰⵙⴰⵔⴰⵎ ⵏ ⵓⵎⵙⵙⵓⵙ ⴳ ⵓⴳⴰⵎⴰ') }
   ];
+  const clubStory = {
+    title: l('Un lieu de sport et de vie à Rabat', 'فضاء للرياضة والحياة في الرباط', 'ⴰⴷⵖⴰⵔ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵜⵓⴷⵔⵜ ⴳ ⵕⵕⴱⴰⵟ'),
+    intro: l('Rattaché à FOS-Agri, le Club de l’Agriculture réunit à Rabat des espaces pour bouger, nager, se retrouver et prendre une pause.', 'يجمع نادي الفلاحة التابع لـ FOS-Agri في الرباط فضاءات للحركة والسباحة واللقاء والاستراحة.', 'ⴰⵏⴰⴷⵉ ⵏ ⵜⴼⵍⴰⵃⵜ ⵉⵎⵓⵏ ⴳ ⵕⵕⴱⴰⵟ ⵉⴷⵖⴰⵔⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵓⵎⵙⵙⵓⵙ ⴷ ⵓⵎⵓⵏ.'),
+    historyTitle: l('Un Club réaménagé pour se retrouver', 'نادٍ جُدّد للقاء', 'ⴰⵏⴰⴷⵉ ⵉⵜⵜⵓⵙⵙⴰⵎⴰⵢⵏⵓ ⵉ ⵓⵎⵓⵏ'),
+    history: l('Le Club a été inauguré en mai 2022. Son projet de réaménagement associe la rénovation de bâtiments existants à de nouveaux espaces sportifs et de services, en accordant une place aux jardins et aux cheminements.', 'افتُتح النادي في ماي 2022. يجمع مشروع إعادة تهيئته بين تجديد المباني القائمة وإضافة فضاءات رياضية وخدمات جديدة، مع الاهتمام بالحدائق والممرات.', 'ⵉⵜⵜⵓⵕⵥⵎ ⵓⵏⴰⴷⵉ ⴳ ⵎⴰⵢⵢⵓ 2022. ⵉⵎⵓⵏ ⵓⵙⴳⴳⴷ ⵏ ⵉⴱⵏⴰⵢⵏ ⵉⵍⵍⴰⵏ ⴷ ⵉⴷⵖⴰⵔⵏ ⵉⵎⴰⵢⵏⵓⵜⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴷ ⵜⵎⵙⵙⵓⵔⵉⵏ.'),
+    placesTitle: l('Les espaces du Club, en images', 'فضاءات النادي بالصور', 'ⵉⴷⵖⴰⵔⵏ ⵏ ⵓⵏⴰⴷⵉ ⴳ ⵜⵡⵍⴰⴼⵉⵏ'),
+    places: [
+      {id:'entrance',image:'club-entrance.webp',title:l('Une arrivée ouverte sur le parc','مدخل يفتح على الحديقة','ⴰⵏⴳⴳⵯⵔ ⵖⵔ ⵓⵔⵜⵉ'),body:l('Le porche d’accueil relie l’entrée aux allées et aux différents espaces du Club.','يربط مدخل الاستقبال بين البوابة والممرات ومختلف فضاءات النادي.','ⵉⵙⵎⵓⵏ ⵓⵏⴳⴳⵯⵔ ⵓⵙⵏⵓⴱⴳ ⵉⴱⵔⵉⴷⵏ ⴷ ⵉⴷⵖⴰⵔⵏ ⵏ ⵓⵏⴰⴷⵉ.')},
+      {id:'pool',image:'club-pool.webp',title:l('La piscine couverte','المسبح المغطى','ⴰⵎⵙⵙⵓⵙ ⵉⵜⵜⵓⴷⵍⵏ'),body:l('Un bassin intérieur pour la natation et les activités aquatiques.','مسبح داخلي للسباحة والأنشطة المائية.','ⴰⵎⵙⵙⵓⵙ ⵏ ⵓⵅⵅⴰⵎ ⵉ ⵜⵏⴰⵢⵜ ⴷ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵏ ⵡⴰⵎⴰⵏ.')},
+      {id:'fitness',image:'club-fitness.webp',title:l('La salle de fitness','قاعة اللياقة البدنية','ⴰⴷⵖⴰⵔ ⵏ ⵜⴷⵓⵙⵉ ⵏ ⵜⴼⴳⴳⴰ'),body:l('Un espace équipé pour l’entraînement et le cardio.','فضاء مجهز للتدريب وتمارين القلب.','ⴰⴷⵖⴰⵔ ⵉⵙⵡⵓⵜⵜⴰⵏ ⵉ ⵓⵙⵙⵍⵎⴷ ⴷ ⵓⵎⵓⵙⵙⵓ.')},
+      {id:'cafe',image:'club-cafe.webp',title:l('La cafétéria','الكافيتيريا','ⴰⵙⴰⵔⴰⵎ'),body:l('Un lieu de pause près des espaces extérieurs.','مكان للاستراحة قرب الفضاءات الخارجية.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵙⵓⵏⴼⵓ ⴷⴰⵜ ⵉⴷⵖⴰⵔⵏ ⵏ ⴱⵕⵕⴰ.')}
+    ],
+    exploreTitle:l('Préparer votre visite','حضّروا زيارتكم','ⵙⵡⵊⴷⴰⵜ ⵜⵉⵔⵣⵉ ⵏⵏⵓⵏ'),
+    exploreIntro:l('Découvrez les installations, consultez les cours et renseignez-vous sur l’adhésion avant de venir.','تعرّفوا على المرافق واطّلعوا على الدروس واستفسروا عن الانخراط قبل الزيارة.','ⵙⵙⵏⴰⵜ ⵉⴷⵖⴰⵔⵏ ⴷ ⵜⵎⵙⵉⵔⵉⵏ ⴷ ⵓⵎⵓⵏ ⴷⴰⵜ ⵜⵉⵔⵣⵉ.'),
+    photoCredit:l('Photos du Club : Mouad Ouardassi / A+E Magazine','صور النادي: معاذ ورداسي / مجلة A+E','ⵜⵉⵡⵍⴰⴼⵉⵏ ⵏ ⵓⵏⴰⴷⵉ: Mouad Ouardassi / A+E Magazine')
+  };
   const steps = [
     l('Découvrir les packs', 'اكتشاف الباقات', 'ⴰⵙⵙⵏ ⵏ ⵜⴽⵎⵎⵉⵍⵉⵏ'),
     l('Se renseigner sur les conditions', 'الاستفسار عن الشروط', 'ⴰⵙⵇⵙⵉ ⵖⴼ ⵜⵉⵡⵜⵜⴰⵙ'),
     l('Préparer son inscription', 'الاستعداد للتسجيل', 'ⴰⵙⵡⵊⴷ ⵏ ⵓⵙⵙⵊⵍ')
   ];
-  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, packBenefits, packDetails, entranceFees, schools, serviceGroups, gallery, steps, news, offers, offerFacts, quickLinks, languages: ['fr','ar','zgh'] };
+  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, packBenefits, packDetails, entranceFees, schools, serviceGroups, gallery, clubStory, steps, news, offers, offerFacts, quickLinks, languages: ['fr','ar','zgh'] };
 })(globalThis);

@@ -147,7 +147,30 @@ function PackExperience({ tr }) {
 function LoginPanel({ tr }) {
   const [submitted,setSubmitted]=useState(false);
   const onSubmit=event=>{event.preventDefault();event.currentTarget.reset();setSubmitted(true)};
-  return <section className="login-panel" data-reveal><span className="offer-icon"><i className="fa-solid fa-user-lock" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><p className="login-notice">{tr(words.loginNotice)}</p><form onSubmit={onSubmit} autoComplete="off"><label htmlFor="member-email">{tr(words.loginEmail)}<input id="member-email" name="email" type="email" inputMode="email" autoComplete="off" required/></label><label htmlFor="member-password">{tr(words.loginPassword)}<input id="member-password" name="password" type="password" autoComplete="off" required/></label><button type="submit">{tr(words.loginSubmit)}</button></form>{submitted&&<p role="status" className="login-status">{tr(words.loginUnavailable)}</p>}<a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></section>;
+  return <section className="login-panel" data-reveal><div className="login-art" aria-hidden="true"><i className="fa-solid fa-user-lock"/></div><div className="login-content"><span className="offer-icon"><i className="fa-solid fa-user-lock" aria-hidden="true"/></span><h2>{tr(data.text.memberSpace)}</h2><p className="login-notice">{tr(words.loginNotice)}</p><form onSubmit={onSubmit} autoComplete="off"><label htmlFor="member-email">{tr(words.loginEmail)}<input id="member-email" name="email" type="email" inputMode="email" autoComplete="off" required/></label><label htmlFor="member-password">{tr(words.loginPassword)}<input id="member-password" name="password" type="password" autoComplete="off" required/></label><button type="submit">{tr(words.loginSubmit)}</button></form>{submitted&&<p role="status" className="login-status">{tr(words.loginUnavailable)}</p>}<a href="adhesion.html">{tr(data.text.joinClub)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></section>;
+}
+
+function ClubStory({tr}) {
+  const story=data.clubStory;
+  return <div className="club-story">
+    <section className="club-story-hero" data-reveal>
+      <img src="assets/images/club-entrance.webp" alt={tr(story.places[0].title)} width="1024" height="768" decoding="async"/>
+      <div><span className="eyebrow">Club AGRI · Rabat</span><h2>{tr(story.title)}</h2><p>{tr(story.intro)}</p></div>
+    </section>
+    <section className="club-story-history" data-reveal>
+      <div><span className="club-story-year"><bdi dir="ltr">2022</bdi></span><h2>{tr(story.historyTitle)}</h2></div>
+      <p>{tr(story.history)}</p>
+    </section>
+    <section className="club-story-places">
+      <div className="club-story-heading"><h2>{tr(story.placesTitle)}</h2><a href="galerie.html">{tr(data.navigation.find(item=>item.id==='gallery').label)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div>
+      <div className="club-story-grid">{story.places.slice(1).map(place=><figure key={place.id} data-reveal>
+        <img src={`assets/images/${place.image}`} alt={tr(place.title)} width="1024" height="768" loading="eager" decoding="async"/>
+        <figcaption><strong>{tr(place.title)}</strong><span>{tr(place.body)}</span></figcaption>
+      </figure>)}</div>
+      <p className="club-story-credit"><a href="https://aemagazine.ma/reamenagement-du-projet-club-dagriculture-a-rabat-aziza-lahrech-architecte/" target="_blank" rel="noopener noreferrer">{tr(story.photoCredit)} <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/></a></p>
+    </section>
+    <section className="club-story-explore" data-reveal><div><h2>{tr(story.exploreTitle)}</h2><p>{tr(story.exploreIntro)}</p></div><nav aria-label={tr(story.exploreTitle)}>{['infrastructures','schedules','membership'].map(id=>{const item=data.navigation.find(entry=>entry.id===id);return <a key={id} href={item.file}>{tr(item.label)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a>})}</nav></section>
+  </div>;
 }
 
 function RulesPage({ tr }) {
@@ -189,7 +212,7 @@ export function V2Page({page}) {
     {page==='news'?<div className="news-grid">{data.news.map((n,i)=><article className="news-article" id={n.id} key={n.id} data-reveal><img className="news-image" src={`assets/images/${n.image}`} alt="" loading="lazy" decoding="async"/><div className="news-copy"><span className="news-number"><bdi dir="ltr">0{i+1}</bdi></span><h2>{tr(n.title)}</h2><p>{tr(n.body)}</p><p>{tr(n.detail)}</p><a href={n.id==='ecoles'?'ecoles-enfants.html':'index.html#activites'}>{tr(words.discover)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></article>)}</div>:null}
     {page==='offers'?<div className="offers-grid">{data.offers.map(offer=><article className="offer-card" id={offer.id} key={offer.id} data-reveal><img src={`assets/images/${offer.image}`} alt="" loading="lazy" decoding="async"/><div className="offer-card-copy"><span className="offer-icon"><i className={`fa-solid ${offer.icon}`} aria-hidden="true"/></span><h2>{tr(offer.title)}</h2><p>{tr(offer.summary)}</p><ul>{data.offerFacts[offer.id].map((fact,i)=><li key={i}>{tr(fact)}</li>)}</ul><a href={offer.id==='aqua'?'packs.html#pack-aqua':offer.id==='packs-2027'?'packs.html#pack-aqua-fitness':'index.html#informations-pratiques'}>{tr(offer.id==='padel'?words.contactClub:words.discover)} <i className="fa-solid fa-arrow-right" aria-hidden="true"/></a></div></article>)}</div>:null}
     {page==='login'?<LoginPanel tr={tr}/>:null}
-    {page==='club'?<section className="v2-block" data-reveal><h2>{tr(data.text.natureTitle)}</h2><p>{tr(data.text.natureIntro)}</p><p>{tr(data.text.natureHistory)}</p></section>:null}
+    {page==='club'?<ClubStory tr={tr}/>:null}
     {page==='services'?<div className="service-groups">{data.serviceGroups.map(group=><section className="service-group" key={group.id} data-reveal><img className="service-group-image" src={`assets/images/${group.image}`} alt="" loading="lazy" decoding="async"/><div className="service-group-content"><span className="service-group-icon"><i className={`fa-solid ${group.icon}`} aria-hidden="true"/></span><h2>{tr(group.title)}</h2><ul>{group.items.map(item=><li key={item.id}>{tr(item.text)}</li>)}</ul></div></section>)}</div>:null}
     {page==='infrastructures'?<div className="infrastructure-groups">{[['outdoor',['tennis','padel','football','omnisport','outdoor-pools','playground','outdoor-gym']],['indoor',['covered-pool','fitness','spa']],['other',['chess','motel','meetings']]].map(([group,ids])=><section className="infrastructure-group" id={group} key={group}><h2>{tr(data.mainMenu.find(m=>m.id==='infrastructures').children.find(c=>c.id===group).label)}</h2><div className="infrastructure-grid">{ids.map(id=>{const activity=data.activities.find(a=>a.id===id);return <article key={id} className="infrastructure-card" data-reveal><img src={`assets/images/${id==='tennis'?'tennis-feature-v2.webp':`activity-${id}-v2.webp`}`} alt="" loading="lazy" decoding="async"/><div><i className={`fa-solid ${activity.icon}`} aria-hidden="true"/><h3>{tr(activity.title)}</h3><p>{tr(activity.description)}</p></div></article>})}</div>{group==='other'&&<p className="infrastructure-support"><i className="fa-solid fa-kit-medical" aria-hidden="true"/> {tr(data.text.infirmary)} <span aria-hidden="true">·</span> <i className="fa-solid fa-mosque" aria-hidden="true"/> {tr(data.text.mosque)}</p>}</section>)}</div>:null}
     {page==='children'?<><div className="v2-card-grid">{data.schools.map(a=><article className="v2-card" key={a.id} data-reveal><h2>{tr(a.title)}</h2><p>{tr(a.description)}</p></article>)}</div><section className="v2-block" data-reveal><p>{tr(words.schoolInfo)}</p><h2>{tr(words.eventsTitle)}</h2><p>{tr(words.eventsIntro)}</p><a href="actualites.html">{tr(data.navigation.find(n=>n.id==='news').label)}</a> · <a href="cours-plannings.html">{tr(data.navigation.find(n=>n.id==='schedules').label)}</a></section></>:null}
