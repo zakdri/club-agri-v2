@@ -23,6 +23,6 @@ for (const asset of ['club-react.js', 'club-react.js.LEGAL.txt', 'club-styles.cs
 const deployedVideos = path.join(output, 'assets', 'videos');
 fs.rmSync(deployedVideos, { recursive: true, force: true });
 fs.mkdirSync(deployedVideos, { recursive: true });
-fs.copyFileSync(path.join(root, 'assets', 'videos', 'club-agri-web.mp4'), path.join(deployedVideos, 'club-agri-web.mp4'));
+fs.copyFileSync(path.join(root, 'assets', 'videos', 'club-agri-hero-v2.mp4'), path.join(deployedVideos, 'club-agri-hero-v2.mp4'));
 fs.writeFileSync(path.join(output, '.nojekyll'), '');
 console.log(`Packaged static client preview in dist/ (${globalThis.ClubData.navigation.length} HTML files and local assets).`);

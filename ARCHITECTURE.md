@@ -38,7 +38,7 @@ src/video-background.jsx    Direct muted autoplay/loop hero video without contro
 src/main.jsx                Hydrates every prerendered React page using its stable ID
 assets/club-react.js         Generated production bundle, do not edit manually
 assets/homepage.css          V2 homepage and shared visual styles
-assets/videos/              Supplied hero video and retained football source
+assets/videos/              Approved stock-footage hero montage and retained video sources
 assets/club-view.js          Retired reference renderer, not built or deployed
 assets/club-app.js           Retired reference behavior, not built or deployed
 assets/club-styles.css       Independent responsive visual system
@@ -70,7 +70,7 @@ Use native dialog elements for menu/gallery, visible keyboard focus, minimum 44p
 
 ## Visual direction
 
-White backgrounds, Club green and gold accents. Typography uses Poppins, Tajawal and Noto Sans Tifinagh stored locally. The hero uses the user-supplied autoplaying, looping video; packs and activities use generated illustrative images after the 2026-12-14 revision. Section animations retain reduced-motion support. No unofficial Club emblem is invented.
+White backgrounds, Club green and gold accents. Typography uses Poppins, Tajawal and Noto Sans Tifinagh stored locally. The hero uses the client-approved stock-footage montage, autoplaying and looping; packs and activities use generated illustrative images after the 2026-12-14 revision. Section animations retain reduced-motion support. No unofficial Club emblem is invented.
 
 `DESIGN.md` expresses this implemented Club AGRI visual system as agent-readable guidance for the V2 workstream. It is based on the project's own components and CSS, using the structure of the user's supplied DESIGN.md collection; it is not a copied third-party brand design.
 

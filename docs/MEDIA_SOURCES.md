@@ -9,12 +9,18 @@ On 2026-10-12, the user explicitly confirmed permission to publish the current p
 | Local delivery file | User-supplied source | Use |
 | --- | --- | --- |
 | assets/videos/club-agri.mp4 | D:\Club Agri\Club AGRI.mp4 | Hero background |
-| assets/videos/club-agri-web.mp4 | Optimized, muted derivative of the supplied hero video | Published hero background |
+| assets/videos/club-agri-web.mp4 | Optimized, muted derivative of the supplied hero video | Retained former hero background |
 | assets/images/club-hero-poster.webp | Still frame from the supplied hero video | Immediate hero poster while video loads |
 | assets/videos/football.mp4 | D:\Club Agri\football.mp4 | Packs background |
 | assets/images/football-poster.jpg | Frame at 2 seconds from football.mp4 | Packs still-image fallback |
 
 The football clip and poster are retained as source assets but are no longer shown in the V2 packs section after the client's 2026-12-14 revision.
+
+## Hero montage approved for preview, 2026-12-17
+
+The client approved `assets/videos/club-agri-hero-v2.mp4` for the hero after reviewing the all-video montage in `tmp/hero-proposal/club-agri-hero-video-v2.mp4`. The optimized 720p MP4 is muted and about 3.4 MB; `assets/images/club-hero-v2-poster.webp` is its matching poster. The older supplied hero video is retained in the project but is no longer deployed.
+
+The montage uses stock footage, not footage of Club AGRI facilities or verified Club members. No claim is made about the nationality of people visible. Sources: [tennis, Mixkit](https://mixkit.co/free-stock-video/tennis-players-at-an-outdoor-court-869/), [padel, Pexels](https://www.pexels.com/video/aerial-view-of-exciting-padel-match-33444758/), [indoor swimming, Pexels](https://www.pexels.com/video/person-swimming-in-a-pool-8050296/), [garden, Pexels](https://www.pexels.com/video/a-pathway-with-palm-trees-and-flowers-in-the-background-19655513/), [family outdoors, Pexels](https://www.pexels.com/video/a-happy-family-playing-toys-at-the-park-8208424/), [outdoor pool, Pexels](https://www.pexels.com/video/fun-pool-day-with-kids-playing-at-resort-37917365/), [family sport, Pexels](https://www.pexels.com/video/family-playing-at-the-park-6300726/). License terms: [Mixkit Free Video](https://mixkit.co/license/modal/videoFree/), [Pexels](https://www.pexels.com/license/). Confirm no third-party brand or likeness concerns before any final production release.
 
 ## Generated V2 illustrations, 2026-12-14
 
