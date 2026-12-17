@@ -1,5 +1,7 @@
 # Homepage review
 
+On 2026-12-17, the client requested restoration of the previous testimonial carousel. The same previously approved sample quotes were restored without adding new ones; they remain unverified drafts and require genuine, consented replacements before production.
+
 ## Source
 
 Proposition maquette club.docx, provided by the client. The project follows the client's later instruction to remain wholly separate from FOS-Agri. The master prompt is a design/content reference, not authorization for registration, publication or secondary content.

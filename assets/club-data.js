@@ -282,5 +282,12 @@
     l('Se renseigner sur les conditions', 'الاستفسار عن الشروط', 'ⴰⵙⵇⵙⵉ ⵖⴼ ⵜⵉⵡⵜⵜⴰⵙ'),
     l('Préparer son inscription', 'الاستعداد للتسجيل', 'ⴰⵙⵡⵊⴷ ⵏ ⵓⵙⵙⵊⵍ')
   ];
-  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, packBenefits, packDetails, entranceFees, schools, serviceGroups, gallery, clubStory, steps, news, offers, offerFacts, quickLinks, languages: ['fr','ar','zgh'] };
+  const reviews = [
+    {id:'youssef', name:l('Youssef B.','يوسف ب.','ⵢⵓⵙⵙⴼ ⴱ.'), quote:l('Un lieu où l’on aime bouger et se retrouver.','مكان نحب فيه الحركة واللقاء.','ⴰⴷⵖⴰⵔ ⵏ ⵓⵎⵓⵙⵙⵓ ⴷ ⵓⵎⵓⵏ.')},
+    {id:'hamza', name:l('Hamza E.','حمزة إ.','ⵀⴰⵎⵣⴰ ⵉ.'), quote:l('Des moments sportifs à partager en famille.','لحظات رياضية نتقاسمها مع العائلة.','ⵜⵉⴳⴰⵡⵉⵏ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⴰⴽⴷ ⵜⵡⴰⵛⵓⵏⵜ.')},
+    {id:'amine', name:l('Amine T.','أمين ت.','ⴰⵎⵉⵏ ⵜ.'), quote:l('Chaque visite donne envie de revenir.','كل زيارة تجعلنا نرغب في العودة.','ⴽⵓ ⵜⵉⵔⵣⵉⵜ ⵜⵙⵙⴱⴷⴰⴷ ⴰⵏⵖ ⴰⴷ ⵏⵓⵖⴰⵍ.')},
+    {id:'rachid', name:l('Rachid M.','رشيد م.','ⵔⴰⵛⵉⴷ ⵎ.'), quote:l('Un cadre agréable pour découvrir de nouvelles activités.','فضاء جميل لاكتشاف أنشطة جديدة.','ⴰⴷⵖⴰⵔ ⵉⵥⵉⵍⵏ ⵉ ⵓⵙⵙⵏ ⵏ ⵜⵉⵔⵎⵉⵜⵉⵏ ⵜⵉⵎⴰⵢⵏⵓⵜⵉⵏ.')},
+    {id:'nabil', name:l('Nabil A.','نبيل أ.','ⵏⴰⴱⵉⵍ ⴰ.'), quote:l('Le plaisir de pratiquer à son rythme.','متعة ممارسة الرياضة على وتيرتنا.','ⴰⵙⵙⴼⵍⴷ ⵏ ⵜⵓⵏⵏⵓⵏⵜ ⵙ ⵓⵙⴰⵔⴰ ⵏⵏⵖ.')}
+  ];
+  root.ClubData = { navigation, mainMenu, footerMap, text, stats, filters, activities, packs, packBenefits, packDetails, entranceFees, schools, serviceGroups, gallery, clubStory, steps, news, offers, offerFacts, quickLinks, reviews, languages: ['fr','ar','zgh'] };
 })(globalThis);

@@ -41,7 +41,7 @@ for (const page of data.navigation) {
     '<link rel="stylesheet" href="assets/homepage.css?v=26">\n<link rel="icon" href="data:,">\n' +
     '<style>body.dialog-open{overflow:hidden}</style>\n</head>\n<body id="top" data-page="' + page.id + '">\n' + noscript +
     '\n<div id="site">' + content + '</div>\n' +
-    '<script src="assets/club-react.js?v=26" defer></script>\n</body>\n</html>\n';
+    '<script src="assets/club-react.js?v=27" defer></script>\n</body>\n</html>\n';
   fs.writeFileSync(path.join(root,page.file),html);
 }
 console.log('Prerendered ' + data.navigation.length + ' React pages with code-native V2 content.');
