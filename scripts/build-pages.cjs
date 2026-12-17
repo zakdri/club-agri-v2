@@ -38,10 +38,10 @@ for (const page of data.navigation) {
     '<meta name="description" content="' + french(data.text.description) + '">\n' +
     '<meta name="theme-color" content="#04423d">\n<link rel="preload" href="assets/fonts/poppins.ttf" as="font" type="font/ttf" crossorigin>\n' +
     '<link rel="stylesheet" href="assets/icons/css/all.min.css">\n<link rel="stylesheet" href="assets/club-styles.css?v=2">\n' +
-    '<link rel="stylesheet" href="assets/homepage.css?v=26">\n<link rel="icon" href="data:,">\n' +
+    '<link rel="stylesheet" href="assets/homepage.css?v=27">\n<link rel="icon" href="data:,">\n' +
     '<style>body.dialog-open{overflow:hidden}</style>\n</head>\n<body id="top" data-page="' + page.id + '">\n' + noscript +
     '\n<div id="site">' + content + '</div>\n' +
-    '<script src="assets/club-react.js?v=27" defer></script>\n</body>\n</html>\n';
+    '<script src="assets/club-react.js?v=28" defer></script>\n</body>\n</html>\n';
   fs.writeFileSync(path.join(root,page.file),html);
 }
 console.log('Prerendered ' + data.navigation.length + ' React pages with code-native V2 content.');

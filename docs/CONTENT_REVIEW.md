@@ -2,6 +2,8 @@
 
 On 2026-12-17, the client requested restoration of the previous testimonial carousel. The same previously approved sample quotes were restored without adding new ones; they remain unverified drafts and require genuine, consented replacements before production.
 
+The client subsequently requested continuous testimonial autoplay even under the cursor, and a visual schools page matching the infrastructure cards. The schools page reuses four existing lightweight images (three illustrative activity scenes and the Club pool photograph); it does not assert that the illustrated people or scenes are actual school participants.
+
 ## Source
 
 Proposition maquette club.docx, provided by the client. The project follows the client's later instruction to remain wholly separate from FOS-Agri. The master prompt is a design/content reference, not authorization for registration, publication or secondary content.
