@@ -16,8 +16,13 @@ for (const page of globalThis.ClubData.navigation) {
   fs.copyFileSync(path.join(root, page.file), path.join(output, page.file));
 }
 // Allowlist deployment files: never publish source briefs, QA, or project notes.
-for (const asset of ['club-react.js', 'club-react.js.LEGAL.txt', 'club-styles.css', 'homepage.css', 'fonts', 'icons', 'images', 'videos', 'logo', 'docs']) {
+for (const asset of ['club-react.js', 'club-react.js.LEGAL.txt', 'club-styles.css', 'homepage.css', 'fonts', 'icons', 'images', 'logo', 'docs']) {
   fs.cpSync(path.join(root, 'assets', asset), path.join(output, 'assets', asset), { recursive: true });
 }
+// Publish only the web-optimized hero; keep source videos in the project archive.
+const deployedVideos = path.join(output, 'assets', 'videos');
+fs.rmSync(deployedVideos, { recursive: true, force: true });
+fs.mkdirSync(deployedVideos, { recursive: true });
+fs.copyFileSync(path.join(root, 'assets', 'videos', 'club-agri-web.mp4'), path.join(deployedVideos, 'club-agri-web.mp4'));
 fs.writeFileSync(path.join(output, '.nojekyll'), '');
 console.log(`Packaged static client preview in dist/ (${globalThis.ClubData.navigation.length} HTML files and local assets).`);

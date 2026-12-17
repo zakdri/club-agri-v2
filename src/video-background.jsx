@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 
-export function VideoBackground({ id, file }) {
+export function VideoBackground({ id, file, poster }) {
   const video = useRef(null);
 
   useEffect(() => {
@@ -31,6 +31,6 @@ export function VideoBackground({ id, file }) {
   }, [file]);
 
   return <div className="video-background" aria-hidden="true">
-      <video id={id} ref={video} src={file} autoPlay muted loop playsInline preload="auto" tabIndex={-1} />
+      <video id={id} ref={video} src={file} poster={poster} autoPlay muted loop playsInline preload="auto" tabIndex={-1} />
     </div>;
 }

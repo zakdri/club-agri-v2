@@ -9,6 +9,8 @@ On 2026-10-12, the user explicitly confirmed permission to publish the current p
 | Local delivery file | User-supplied source | Use |
 | --- | --- | --- |
 | assets/videos/club-agri.mp4 | D:\Club Agri\Club AGRI.mp4 | Hero background |
+| assets/videos/club-agri-web.mp4 | Optimized, muted derivative of the supplied hero video | Published hero background |
+| assets/images/club-hero-poster.webp | Still frame from the supplied hero video | Immediate hero poster while video loads |
 | assets/videos/football.mp4 | D:\Club Agri\football.mp4 | Packs background |
 | assets/images/football-poster.jpg | Frame at 2 seconds from football.mp4 | Packs still-image fallback |
 
