@@ -130,8 +130,8 @@ body{background:#f0f1ee}
 .hero-heading{font-size:clamp(29px,3vw,42px);max-width:650px}
 .hero-kicker{background:#ffffff27;border:1px solid #ffffff60;border-radius:999px;padding:7px 15px;backdrop-filter:blur(8px);width:max-content}
 .hero-kicker:before{display:none}
-.hero-video-section .hero-shade{background:linear-gradient(0deg,rgba(1,27,23,.83),rgba(1,27,23,.17) 70%)}
-[dir=rtl] .hero-video-section .hero-shade{background:linear-gradient(0deg,rgba(1,27,23,.83),rgba(1,27,23,.17) 70%)}
+.hero-video-section .hero-shade{background:linear-gradient(0deg,rgba(0,40,34,.9),rgba(0,61,51,.65) 58%,rgba(0,61,51,.52))}
+[dir=rtl] .hero-video-section .hero-shade{background:linear-gradient(0deg,rgba(0,40,34,.9),rgba(0,61,51,.65) 58%,rgba(0,61,51,.52))}
 .stats-band{background:transparent;border:0;padding-block:26px 8px}
 .stats-grid{background:#fff;border-radius:24px;padding:24px 30px;box-shadow:0 16px 42px #133b3210}
 .stats-grid .stat strong{font-size:44px}
